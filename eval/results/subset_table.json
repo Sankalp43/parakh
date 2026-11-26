@@ -1,0 +1,52 @@
+{
+ "Ask the model to read the whole report (Gemma-3-1B)": {
+  "gt": 356,
+  "found": 158,
+  "value_ok": 150,
+  "range_ok": 136,
+  "flag_ok": 142,
+  "false_pos": 0,
+  "hallucinated": 1,
+  "sec": 117.33461538461538
+ },
+ "Ask the model to read the whole report (Qwen2.5-1.5B)": {
+  "gt": 356,
+  "found": 223,
+  "value_ok": 216,
+  "range_ok": 196,
+  "flag_ok": 200,
+  "false_pos": 0,
+  "hallucinated": 1,
+  "sec": 115.90923076923076
+ },
+ "Parakh, rules only (no model)": {
+  "gt": 356,
+  "found": 334,
+  "value_ok": 331,
+  "range_ok": 332,
+  "flag_ok": 332,
+  "false_pos": 0,
+  "hallucinated": 0,
+  "sec": 0.52
+ },
+ "Parakh, rules + Gemma-3-1B": {
+  "gt": 356,
+  "found": 338,
+  "value_ok": 335,
+  "range_ok": 334,
+  "flag_ok": 336,
+  "false_pos": 0,
+  "hallucinated": 0,
+  "sec": 5.477692307692307
+ },
+ "Parakh, rules + Qwen2.5-1.5B": {
+  "gt": 356,
+  "found": 338,
+  "value_ok": 335,
+  "range_ok": 334,
+  "flag_ok": 336,
+  "false_pos": 0,
+  "hallucinated": 0,
+  "sec": 5.293846153846153
+ }
+}

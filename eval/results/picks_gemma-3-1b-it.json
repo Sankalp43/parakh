@@ -1,0 +1,327 @@
+{
+ "model": "google_gemma-3-1b-it-Q4_K_M.gguf",
+ "lines": 49,
+ "model_right": 4,
+ "model_wrong": 45,
+ "wrong_pick_not_none": 45,
+ "wrong_pick_caught": 44,
+ "final_right": 48,
+ "final_wrong_test": 1,
+ "examples": [
+  {
+   "line": "Absolute Neutrophil Count 3808 /\u00b5L 2000 - 7000 -",
+   "truth": "none",
+   "model": "neutrophils",
+   "after_checks": "none",
+   "why": "rejected: printed name doesn't match Neutrophils"
+  },
+  {
+   "line": "Mean Platelet Volume (MPV) 8.5 fL 7.5 - 11.5 -",
+   "truth": "none",
+   "model": "mcv",
+   "after_checks": "none",
+   "why": "rejected: printed name doesn't match MCV"
+  },
+  {
+   "line": "Absolute Neutrophil Count 2337 /\u00b5L 2000 - 7000 Impedance",
+   "truth": "none",
+   "model": "neutrophils",
+   "after_checks": "none",
+   "why": "rejected: printed name doesn't match Neutrophils"
+  },
+  {
+   "line": "Mean Platelet Volume (MPV) 8.3 fL 7.5 - 11.5 Calculated",
+   "truth": "none",
+   "model": "hematocrit",
+   "after_checks": "none",
+   "why": "rejected: printed name doesn't match Hematocrit (PCV)"
+  },
+  {
+   "line": "Absolute Neutrophil Count 2094 /\u00b5L 2000 - 7000 Photometry",
+   "truth": "none",
+   "model": "neutrophils",
+   "after_checks": "none",
+   "why": "rejected: printed name doesn't match Neutrophils"
+  },
+  {
+   "line": "Mean Platelet Volume (MPV) 9.3 fL 7.5 - 11.5 -",
+   "truth": "none",
+   "model": "mcv",
+   "after_checks": "none",
+   "why": "rejected: printed name doesn't match MCV"
+  },
+  {
+   "line": "Absolute Neutrophil Count 5684 /cumm 2000 - 7000",
+   "truth": "none",
+   "model": "neutrophils",
+   "after_checks": "none",
+   "why": "rejected: printed name doesn't match Neutrophils"
+  },
+  {
+   "line": "Mean Platelet Volume (MPV) 8.5 fL 7.5 - 11.5",
+   "truth": "none",
+   "model": "mcv",
+   "after_checks": "none",
+   "why": "rejected: printed name doesn't match MCV"
+  },
+  {
+   "line": "Absolute Neutrophil Count 3718 /cumm 2000 - 7000",
+   "truth": "none",
+   "model": "neutrophils",
+   "after_checks": "none",
+   "why": "rejected: printed name doesn't match Neutrophils"
+  },
+  {
+   "line": "Mean Platelet Volume (MPV) 8.7 fL 7.5 - 11.5",
+   "truth": "none",
+   "model": "mcv",
+   "after_checks": "none",
+   "why": "rejected: printed name doesn't match MCV"
+  },
+  {
+   "line": "Absolute Neutrophil Count 4326 /cumm 2000 - 7000",
+   "truth": "none",
+   "model": "neutrophils",
+   "after_checks": "none",
+   "why": "rejected: printed name doesn't match Neutrophils"
+  },
+  {
+   "line": "Mean Platelet Volume (MPV) 8.6 fL 7.5 - 11.5",
+   "truth": "none",
+   "model": "mcv",
+   "after_checks": "none",
+   "why": "rejected: printed name doesn't match MCV"
+  },
+  {
+   "line": "Absolute Neutrophil Count ......... 2664 /cumm (Ref: 2000 - 7000)",
+   "truth": "none",
+   "model": "neutrophils",
+   "after_checks": "none",
+   "why": "rejected: printed name doesn't match Neutrophils"
+  },
+  {
+   "line": "Mean Platelet Volume (MPV) ........ 9.5 fL (Ref: 7.5 - 11.5)",
+   "truth": "none",
+   "model": "mcv",
+   "after_checks": "none",
+   "why": "rejected: printed name doesn't match Hematocrit (PCV)"
+  },
+  {
+   "line": "Absolute Neutrophil Count ......... 3561 /cumm (Ref: 2000 - 7000)",
+   "truth": "none",
+   "model": "neutrophils",
+   "after_checks": "none",
+   "why": "rejected: printed name doesn't match Neutrophils"
+  },
+  {
+   "line": "Mean Platelet Volume (MPV) ........ 8.3 fL (Ref: 7.5 - 11.5)",
+   "truth": "none",
+   "model": "hematocrit",
+   "after_checks": "none",
+   "why": "rejected: printed name doesn't match Hematocrit (PCV)"
+  },
+  {
+   "line": "Absolute Neutrophil Count ......... 3573 /cumm (Ref: 2000 - 7000)",
+   "truth": "none",
+   "model": "neutrophils",
+   "after_checks": "none",
+   "why": "rejected: printed name doesn't match Neutrophils"
+  },
+  {
+   "line": "Mean Platelet Volume (MPV) ........ 9.9 fL (Ref: 7.5 - 11.5)",
+   "truth": "none",
+   "model": "hematocrit",
+   "after_checks": "none",
+   "why": "rejected: printed name doesn't match Hematocrit (PCV)"
+  },
+  {
+   "line": "Absolute Neutrophil Count ......... 5760 /cumm (Ref: 2000 - 7000)",
+   "truth": "none",
+   "model": "neutrophils",
+   "after_checks": "none",
+   "why": "rejected: printed name doesn't match Neutrophils"
+  },
+  {
+   "line": "Mean Platelet Volume (MPV) ........ 11.1 fL (Ref: 7.5 - 11.5)",
+   "truth": "none",
+   "model": "mcv",
+   "after_checks": "none",
+   "why": "rejected: printed name doesn't match MCV"
+  },
+  {
+   "line": "Mean Corpuscular Hb 33.1 g/dL 32.4 - 35.4 Impedance",
+   "truth": "mchc",
+   "model": "mch",
+   "after_checks": "mchc",
+   "why": "ok"
+  },
+  {
+   "line": "Absolute Neutrophil Count 2154 /\u00b5L 2000 - 7000 Impedance",
+   "truth": "none",
+   "model": "neutrophils",
+   "after_checks": "none",
+   "why": "rejected: printed name doesn't match Neutrophils"
+  },
+  {
+   "line": "Mean Platelet Volume (MPV) 8.1 fL 7.5 - 11.5 Enzymatic",
+   "truth": "none",
+   "model": "mcv",
+   "after_checks": "none",
+   "why": "rejected: printed name doesn't match MCV"
+  },
+  {
+   "line": "Mean Corpuscular Hb 33.5 g/dL 30.5 - 33.4 Impedance",
+   "truth": "mchc",
+   "model": "mch",
+   "after_checks": "mchc",
+   "why": "ok"
+  },
+  {
+   "line": "Absolute Neutrophil Count 3067 /\u00b5L 2000 - 7000 Calculated",
+   "truth": "none",
+   "model": "neutrophils",
+   "after_checks": "none",
+   "why": "rejected: printed name doesn't match Neutrophils"
+  },
+  {
+   "line": "Mean Platelet Volume (MPV) 9.2 fL 7.5 - 11.5 Enzymatic",
+   "truth": "none",
+   "model": "mcv",
+   "after_checks": "none",
+   "why": "rejected: printed name doesn't match MCV"
+  },
+  {
+   "line": "Absolute Neutrophil Count 2299 /\u00b5L 2000 - 7000",
+   "truth": "none",
+   "model": "neutrophils",
+   "after_checks": "none",
+   "why": "rejected: printed name doesn't match Neutrophils"
+  },
+  {
+   "line": "Mean Platelet Volume (MPV) 9.0 fL 7.5 - 11.5",
+   "truth": "none",
+   "model": "mcv",
+   "after_checks": "none",
+   "why": "rejected: printed name doesn't match MCV"
+  },
+  {
+   "line": "Absolute Neutrophil Count 6336 /\u00b5L 2000 - 7000",
+   "truth": "none",
+   "model": "neutrophils",
+   "after_checks": "none",
+   "why": "rejected: printed name doesn't match Neutrophils"
+  },
+  {
+   "line": "Mean Platelet Volume (MPV) 9.8 fL 7.5 - 11.5",
+   "truth": "none",
+   "model": "hematocrit",
+   "after_checks": "none",
+   "why": "rejected: printed name doesn't match Hematocrit (PCV)"
+  },
+  {
+   "line": "Absolute Neutrophil Count 2745 /\u00b5L 2000 - 7000",
+   "truth": "none",
+   "model": "neutrophils",
+   "after_checks": "none",
+   "why": "rejected: printed name doesn't match Neutrophils"
+  },
+  {
+   "line": "Mean Platelet Volume (MPV) 7.7 fL 7.5 - 11.5",
+   "truth": "none",
+   "model": "hematocrit",
+   "after_checks": "none",
+   "why": "rejected: printed name doesn't match Hematocrit (PCV)"
+  },
+  {
+   "line": "Absolute Neutrophil Count 3108 /\u00b5L 2000 - 7000",
+   "truth": "none",
+   "model": "neutrophils",
+   "after_checks": "none",
+   "why": "rejected: printed name doesn't match Neutrophils"
+  },
+  {
+   "line": "Mean Platelet Volume (MPV) 7.7 fL 7.5 - 11.5",
+   "truth": "none",
+   "model": "hematocrit",
+   "after_checks": "none",
+   "why": "rejected: printed name doesn't match Hematocrit (PCV)"
+  },
+  {
+   "line": "Absolute Neutrophil Count 5654 /\u00b5L 2000 - 7000",
+   "truth": "none",
+   "model": "neutrophils",
+   "after_checks": "none",
+   "why": "rejected: printed name doesn't match Neutrophils"
+  },
+  {
+   "line": "Mean Platelet Volume (MPV) 10.5 fL 7.5 - 11.5",
+   "truth": "none",
+   "model": "mcv",
+   "after_checks": "none",
+   "why": "rejected: printed name doesn't match MCV"
+  },
+  {
+   "line": "Absolute Neutrophil Count 3808 /ul 2000 - 7000 .",
+   "truth": "none",
+   "model": "neutrophils",
+   "after_checks": "none",
+   "why": "rejected: printed name doesn't match Neutrophils"
+  },
+  {
+   "line": "Mean Platelet Volume (MPV) 8.5 fL 7.5-11.5 -",
+   "truth": "none",
+   "model": "mcv",
+   "after_checks": "none",
+   "why": "rejected: printed name doesn't match MCV"
+  },
+  {
+   "line": "lron 66 ug/dl 49-165",
+   "truth": "none",
+   "model": "iron",
+   "after_checks": "iron",
+   "why": "ok"
+  },
+  {
+   "line": "Basophils ........::..cc000 O% (Ref: 0 - 2)",
+   "truth": "none",
+   "model": "basophils",
+   "after_checks": "none",
+   "why": "rejected: printed name doesn't match Basophils"
+  },
+  {
+   "line": "Platelet Count ................. 2:41 lakhs/cumm (Ref: 1.49 - 4.09)",
+   "truth": "none",
+   "model": "platelets",
+   "after_checks": "none",
+   "why": "rejected: printed name doesn't match Platelet count"
+  },
+  {
+   "line": "Absolute Neutrophi! Count .........5760/cumm (Ref: 2000 - 7000)",
+   "truth": "none",
+   "model": "neutrophils",
+   "after_checks": "none",
+   "why": "rejected: printed name doesn't match Neutrophils"
+  },
+  {
+   "line": "Mean Platelet Volume (MPV) ........ LL.1fL (Ref: 7.5 - 11.5)",
+   "truth": "none",
+   "model": "mcv",
+   "after_checks": "none",
+   "why": "rejected: printed name doesn't match MCV"
+  },
+  {
+   "line": "Absolute Neutrophil Count 2299 /uL 2000 - 7000",
+   "truth": "none",
+   "model": "neutrophils",
+   "after_checks": "none",
+   "why": "rejected: printed name doesn't match Neutrophils"
+  },
+  {
+   "line": "Mean Platelet Volume (MPV) 9.0 fL 75 241,5",
+   "truth": "none",
+   "model": "mcv",
+   "after_checks": "none",
+   "why": "rejected: printed name doesn't match MCV"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+[
+ {
+  "file": "synth_001.pdf",
+  "seconds": 70.3,
+  "stats": {
+   "sentences": 14,
+   "model_ok": 13,
+   "replaced": 1,
+   "reasons": [
+    [
+     "alp",
+     "reassures about an out-of-range value",
+     "Your alkaline phosphatase (ALP) level is low, which is uncommon and usually not a concern."
+    ]
+   ]
+  },
+  "text": "26 of your 40 results are within range, and 14 are outside it. Some values are far outside the range, so please speak to a doctor soon.\n\n- **Vitamin D (25-OH) (high):** Your Vitamin D level is high, which means you may have taken too many supplements.\n- **Total cholesterol (high):** Your total cholesterol level is high, which increases your risk of heart disease.\n- **Hematocrit (PCV) (high):** Your hematocrit (PCV) is high, which often means you are dehydrated.\n- **MCV (high):** Your MCV is high, which can be a sign of low vitamin B12 or folate, or other health issues.\n- **MCHC (high):** Your MCHC is high, which may be due to a lab sample issue or a rare red cell condition.\n- **Monocytes (low):** Your monocytes level is low, which is rarely meaningful on its own.\n- **Total bilirubin (high):** Your total bilirubin level is high, which can cause yellow eyes and skin (jaundice) and may be due to liver problems.\n- **Indirect bilirubin (high):** Your indirect bilirubin level is high, which often comes from faster red cell breakdown or Gilbert's syndrome.\n- **Alkaline phosphatase (ALP) (low):** Low ALP is uncommon and rarely matters.\n- **Total protein (low):** Your total protein level is low, which can be a sign of poor nutrition, liver disease, or protein loss.\n- **A/G ratio (low):** Your A/G ratio is low, which means you have relatively low albumin or high globulin.\n- **Vitamin B12 (high):** Your Vitamin B12 level is high, which is usually from supplements or injections and is not typically a problem.\n- **Ferritin (low):** Your ferritin level is low, which means your body's iron stores are running low.\n- **TIBC (low):** Your TIBC level is low, which can be a sign of inflammation, liver disease, or iron overload."
+ },
+ {
+  "file": "synth_007.pdf",
+  "seconds": 22.7,
+  "stats": {
+   "sentences": 5,
+   "model_ok": 4,
+   "replaced": 1,
+   "reasons": [
+    [
+     "vldl",
+     "reassures about an out-of-range value",
+     "Your VLDL cholesterol is low, which is not a concern."
+    ]
+   ]
+  },
+  "text": "14 of your 19 results are within range, and 5 are outside it.\n\n- **VLDL cholesterol (low):** A low value is not a concern.\n- **Total T4 (low):** Your Total T4 is low, which suggests an underactive thyroid.\n- **TSH (high):** Your TSH is high, which usually means an underactive thyroid (hypothyroidism) and can cause tiredness, weight gain, and feeling cold.\n- **Blood urea nitrogen (BUN) (high):** Your Blood urea nitrogen (BUN) is high, which can rise with dehydration, high protein intake, or reduced kidney function.\n- **Sodium (high):** Your sodium is high, which usually means dehydration."
+ },
+ {
+  "file": "synth_013.pdf",
+  "seconds": 54.1,
+  "stats": {
+   "sentences": 10,
+   "model_ok": 10,
+   "replaced": 0,
+   "reasons": []
+  },
+  "text": "22 of your 32 results are within range, and 10 are outside it.\n\n- **Serum iron (high):** Your serum iron is high, which can be due to taking iron tablets or having an iron overload condition.\n- **Ferritin (high):** Your ferritin is high, which can be caused by inflammation, infection, liver disease, or iron overload, and should be read with your doctor.\n- **RBC count (low):** Your RBC count is low, which usually goes along with anaemia.\n- **Hematocrit (PCV) (low):** Your Hematocrit (PCV) is low, which usually goes along with anaemia.\n- **RDW (high):** Your RDW is high, which often indicates mixed cell sizes, often seen early in iron, B12, or folate deficiency.\n- **Lymphocytes (high):** Your lymphocytes are high, which is often seen during or after viral infections.\n- **Eosinophils (high):** Your eosinophils are high, which is often seen with allergies, asthma, or worm infections.\n- **Platelet count (low):** Your platelet count is low, which can be caused by dengue, viral fevers, medicines, or bone marrow problems, and very low counts raise bleeding risk.\n- **Triglycerides (high):** Your triglycerides are high, which adds to heart risk and can inflame the pancreas if not fasting before the test.\n- **VLDL cholesterol (high):** Your VLDL cholesterol is high, which rises with triglycerides and has the same meaning."
+ },
+ {
+  "file": "synth_018.pdf",
+  "seconds": 43.3,
+  "stats": {
+   "sentences": 8,
+   "model_ok": 8,
+   "replaced": 0,
+   "reasons": []
+  },
+  "text": "20 of your 28 results are within range, and 8 are outside it.\n\n- **Hemoglobin (high):** Your hemoglobin is high, which can be caused by dehydration, smoking, living at high altitude, or some lung and heart conditions.\n- **WBC count (TLC) (low):** Your white blood cell count is low, which can be a sign of a viral infection, some medicines, or bone marrow problems.\n- **Post-meal blood sugar (PP) (low):** Your blood sugar after eating is low, which is uncommon and you should mention it to your doctor if you had symptoms.\n- **Total cholesterol (high):** Your total cholesterol is high, which increases your risk of heart disease.\n- **VLDL cholesterol (high):** Your VLDL cholesterol is high, which means it rises with triglycerides and has the same meaning.\n- **Non-HDL cholesterol (high):** Your non-HDL cholesterol is high, which means it also increases your heart risk, similar to LDL.\n- **Total T3 (low):** Your total T3 is low, which can be a sign of an underactive thyroid or a serious illness.\n- **TSH (low):** Your TSH is low, which can mean you have an overactive thyroid or been taking too much thyroid medicine."
+ },
+ {
+  "file": "synth_024.pdf",
+  "seconds": 23.6,
+  "stats": {
+   "sentences": 5,
+   "model_ok": 5,
+   "replaced": 0,
+   "reasons": []
+  },
+  "text": "9 of your 14 results are within range, and 5 are outside it.\n\n- **Indirect bilirubin (low):** Your indirect bilirubin is low, which means it's not a cause for concern.\n- **Albumin (low):** Your albumin is low, which can be due to poor nutrition, liver disease, kidney protein loss, or a long illness.\n- **A/G ratio (high):** Your A/G ratio is high, which is rarely meaningful on its own.\n- **Total T4 (low):** Your total T4 is low, which may suggest an underactive thyroid.\n- **TSH (low):** Your TSH is low, which could mean you have an overactive thyroid or taken too much thyroid medicine."
+ },
+ {
+  "file": "synth_009.pdf",
+  "seconds": 13.0,
+  "stats": {
+   "sentences": 2,
+   "model_ok": 2,
+   "replaced": 0,
+   "reasons": []
+  },
+  "text": "21 of your 23 results are within range, and 2 are outside it.\n\n- **Potassium (high):** Your potassium is high, which can affect your heart's rhythm and may be caused by kidney problems, certain medicines, or a damaged blood sample.\n- **TSH (high):** Your TSH is high, which usually means your thyroid isn't working properly and can cause feelings of tiredness, weight gain, and feeling cold."
+ }
+]

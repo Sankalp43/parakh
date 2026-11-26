@@ -1,0 +1,10 @@
+.venv/
+models/
+__pycache__/
+*.pyc
+.pytest_cache/
+my_reports/
+*.db
+eval/results/log_*.txt
+eval/results/ALL_DONE
+eval/results/*_DONE

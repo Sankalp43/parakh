@@ -1,0 +1,68 @@
+[
+ {
+  "file": "synth_001.pdf",
+  "seconds": 35.1,
+  "stats": {
+   "sentences": 14,
+   "model_ok": 14,
+   "replaced": 0,
+   "reasons": []
+  },
+  "text": "26 of your 40 results are within range, and 14 are outside it. Some values are far outside the range, so please speak to a doctor soon.\n\n- **Vitamin D (25-OH) (high):** Your Vitamin D level is high. This means your body is absorbing more vitamin D than usual.\n- **Total cholesterol (high):** Your total cholesterol is high. This suggests your body is processing more cholesterol than usual.\n- **Hematocrit (PCV) (high):** Your Hematocrit is high. This indicates your red blood cells are larger than normal.\n- **MCV (high):** Your MCV is high. This suggests your red blood cells are larger than normal.\n- **MCHC (high):** Your MCHC is high. This indicates your red blood cells are larger than normal.\n- **Monocytes (low):** Your Monocytes are low. This suggests your body isn’t producing enough white blood cells.\n- **Total bilirubin (high):** Your Total Bilirubin is high. This indicates your liver is processing more bilirubin than usual.\n- **Indirect bilirubin (high):** Your Indirect Bilirubin is high. This suggests your liver is processing more bilirubin than usual.\n- **Alkaline phosphatase (ALP) (low):** Your Alkaline Phosphatase is low. This suggests your body isn’t processing bilirubin as efficiently.\n- **Total protein (low):** Your Total Protein is low. This could be due to a lack of nutrients or a problem with protein production.\n- **A/G ratio (low):** Your A/G ratio is low. This means your albumin levels are relatively low.\n- **Vitamin B12 (high):** Your Vitamin B12 is high. This is usually a result of taking supplements or injections.\n- **Ferritin (low):** Your Ferritin is low. This means your iron stores are running low, even before anaemia shows up.\n- **TIBC (low):** Your TIBC is low. This could be due to inflammation, liver disease, or iron overload."
+ },
+ {
+  "file": "synth_007.pdf",
+  "seconds": 12.0,
+  "stats": {
+   "sentences": 5,
+   "model_ok": 5,
+   "replaced": 0,
+   "reasons": []
+  },
+  "text": "14 of your 19 results are within range, and 5 are outside it.\n\n- **VLDL cholesterol (low):** Your LDL cholesterol is low. This indicates your body is processing cholesterol efficiently.\n- **Total T4 (low):** Your total T4 is low. This suggests your thyroid is not producing enough thyroid hormone.\n- **TSH (high):** Your TSH is high. This indicates your thyroid is not producing enough thyroid hormone.\n- **Blood urea nitrogen (BUN) (high):** Your BUN is high. This could be due to dehydration, increased protein intake, or a decrease in kidney function.\n- **Sodium (high):** Your sodium is high. This means your body is retaining more water, which can lead to dehydration."
+ },
+ {
+  "file": "synth_013.pdf",
+  "seconds": 21.7,
+  "stats": {
+   "sentences": 10,
+   "model_ok": 10,
+   "replaced": 0,
+   "reasons": []
+  },
+  "text": "22 of your 32 results are within range, and 10 are outside it.\n\n- **Serum iron (high):** Your serum iron is high, which suggests your body is retaining iron.\n- **Ferritin (high):** Your ferritin is high, potentially indicating inflammation or infection within your body.\n- **RBC count (low):** Your RBC count is low, which could be a sign of anaemia.\n- **Hematocrit (PCV) (low):** Your Hematocrit (PCV) is low, often linked to anaemia.\n- **RDW (high):** Your RDW is high, suggesting mixed cell sizes, possibly due to deficiencies.\n- **Lymphocytes (high):** Your Lymphocytes is high, frequently occurring after viral infections.\n- **Eosinophils (high):** Your Eosinophils is high, potentially indicating an allergic reaction or parasitic infection.\n- **Platelet count (low):** Your Platelet count is low, raising the risk of bleeding.\n- **Triglycerides (high):** Your Triglycerides is high, which can increase your risk of heart problems.\n- **VLDL cholesterol (high):** Your VLDL cholesterol is high, which can contribute to inflammation in the pancreas."
+ },
+ {
+  "file": "synth_018.pdf",
+  "seconds": 20.3,
+  "stats": {
+   "sentences": 8,
+   "model_ok": 8,
+   "replaced": 0,
+   "reasons": []
+  },
+  "text": "20 of your 28 results are within range, and 8 are outside it.\n\n- **Hemoglobin (high):** Your red blood cell count is high, which suggests your body is producing more blood cells.\n- **WBC count (TLC) (low):** Your white blood cell count is low, potentially indicating a mild infection or inflammation.\n- **Post-meal blood sugar (PP) (low):** Your blood sugar after eating is low, which could be a sign of your body needing a little extra fuel.\n- **Total cholesterol (high):** Your total cholesterol is high, which means your body is producing more cholesterol than it needs.\n- **VLDL cholesterol (high):** Your VLDL cholesterol is high, which is a sign of increased fat in your blood.\n- **Non-HDL cholesterol (high):** Your non-HDL cholesterol is high, indicating a higher risk of heart disease.\n- **Total T3 (low):** Your total T3 is low, which could be a sign of an underactive thyroid.\n- **TSH (low):** Your TSH is low, which could mean your thyroid is working a little too quickly."
+ },
+ {
+  "file": "synth_024.pdf",
+  "seconds": 13.9,
+  "stats": {
+   "sentences": 5,
+   "model_ok": 5,
+   "replaced": 0,
+   "reasons": []
+  },
+  "text": "9 of your 14 results are within range, and 5 are outside it.\n\n- **Indirect bilirubin (low):** Your indirect bilirubin is low, which means your body is processing bilirubin effectively.\n- **Albumin (low):** Your albumin is low, which could be due to poor nutrition, liver problems, or loss of protein in your body.\n- **A/G ratio (high):** Your A/G ratio is high, which doesn’t necessarily indicate anything significant.\n- **Total T4 (low):** Your total T4 is low, which suggests your thyroid is not producing enough thyroid hormone.\n- **TSH (low):** Your low TSH can mean an overactive thyroid (hyperthyroidism), or that you’re taking too much medication."
+ },
+ {
+  "file": "synth_009.pdf",
+  "seconds": 6.2,
+  "stats": {
+   "sentences": 2,
+   "model_ok": 2,
+   "replaced": 0,
+   "reasons": []
+  },
+  "text": "21 of your 23 results are within range, and 2 are outside it.\n\n- **Potassium (high):** Your cholesterol is high. This indicates your body is producing more cholesterol than is needed.\n- **TSH (high):** Your blood sugar is elevated. This suggests your body is processing sugar faster than usual."
+ }
+]

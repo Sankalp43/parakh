@@ -1,0 +1,1024 @@
+{
+ "summary": {
+  "mode": "pipeline",
+  "model": "Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+  "reports": 36,
+  "seconds_total": 247.8,
+  "seconds_per_report": 6.88,
+  "model_calls": 49,
+  "model_seconds": 219.1,
+  "peak_rss_mb": 3062,
+  "totals": {
+   "gt": 860,
+   "pred": 840,
+   "found": 840,
+   "value_ok": 833,
+   "unit_ok": 820,
+   "range_ok": 831,
+   "flag_ok": 836,
+   "false_pos": 0,
+   "hallucinated": 0,
+   "wrong_value_warned": 7,
+   "needs_review": 42
+  },
+  "by_layout": {
+   "L1": {
+    "gt": 140,
+    "pred": 140,
+    "found": 140,
+    "value_ok": 140,
+    "unit_ok": 140,
+    "range_ok": 140,
+    "flag_ok": 140,
+    "false_pos": 0,
+    "hallucinated": 0
+   },
+   "L2": {
+    "gt": 143,
+    "pred": 143,
+    "found": 143,
+    "value_ok": 143,
+    "unit_ok": 143,
+    "range_ok": 143,
+    "flag_ok": 143,
+    "false_pos": 0,
+    "hallucinated": 0
+   },
+   "L3": {
+    "gt": 166,
+    "pred": 166,
+    "found": 166,
+    "value_ok": 166,
+    "unit_ok": 166,
+    "range_ok": 166,
+    "flag_ok": 166,
+    "false_pos": 0,
+    "hallucinated": 0
+   },
+   "lipid_bands": {
+    "gt": 129,
+    "pred": 129,
+    "found": 129,
+    "value_ok": 129,
+    "unit_ok": 129,
+    "range_ok": 129,
+    "flag_ok": 129,
+    "false_pos": 0,
+    "hallucinated": 0
+   },
+   "SI": {
+    "gt": 155,
+    "pred": 155,
+    "found": 155,
+    "value_ok": 155,
+    "unit_ok": 155,
+    "range_ok": 155,
+    "flag_ok": 155,
+    "false_pos": 0,
+    "hallucinated": 0
+   },
+   "L1+scan": {
+    "gt": 35,
+    "pred": 33,
+    "found": 33,
+    "value_ok": 33,
+    "unit_ok": 29,
+    "range_ok": 33,
+    "flag_ok": 33,
+    "false_pos": 0,
+    "hallucinated": 0
+   },
+   "L2+scan": {
+    "gt": 10,
+    "pred": 10,
+    "found": 10,
+    "value_ok": 8,
+    "unit_ok": 8,
+    "range_ok": 9,
+    "flag_ok": 9,
+    "false_pos": 0,
+    "hallucinated": 0
+   },
+   "L3+scan": {
+    "gt": 35,
+    "pred": 19,
+    "found": 19,
+    "value_ok": 17,
+    "unit_ok": 17,
+    "range_ok": 18,
+    "flag_ok": 17,
+    "false_pos": 0,
+    "hallucinated": 0
+   },
+   "lipid_bands+scan": {
+    "gt": 18,
+    "pred": 18,
+    "found": 18,
+    "value_ok": 16,
+    "unit_ok": 13,
+    "range_ok": 12,
+    "flag_ok": 17,
+    "false_pos": 0,
+    "hallucinated": 0
+   },
+   "SI+scan": {
+    "gt": 29,
+    "pred": 27,
+    "found": 27,
+    "value_ok": 26,
+    "unit_ok": 20,
+    "range_ok": 26,
+    "flag_ok": 27,
+    "false_pos": 0,
+    "hallucinated": 0
+   }
+  }
+ },
+ "per_report": [
+  {
+   "file": "synth_000.pdf",
+   "layout": "L1",
+   "seconds": 14.12,
+   "gt": 25,
+   "pred": 25,
+   "found": 25,
+   "value_ok": 25,
+   "unit_ok": 25,
+   "range_ok": 25,
+   "flag_ok": 25,
+   "false_pos": 0,
+   "hallucinated": 0,
+   "errors": []
+  },
+  {
+   "file": "synth_001.pdf",
+   "layout": "L1",
+   "seconds": 9.91,
+   "gt": 40,
+   "pred": 40,
+   "found": 40,
+   "value_ok": 40,
+   "unit_ok": 40,
+   "range_ok": 40,
+   "flag_ok": 40,
+   "false_pos": 0,
+   "hallucinated": 0,
+   "errors": []
+  },
+  {
+   "file": "synth_002.pdf",
+   "layout": "L1",
+   "seconds": 9.88,
+   "gt": 34,
+   "pred": 34,
+   "found": 34,
+   "value_ok": 34,
+   "unit_ok": 34,
+   "range_ok": 34,
+   "flag_ok": 34,
+   "false_pos": 0,
+   "hallucinated": 0,
+   "errors": []
+  },
+  {
+   "file": "synth_003.pdf",
+   "layout": "L1",
+   "seconds": 0.05,
+   "gt": 21,
+   "pred": 21,
+   "found": 21,
+   "value_ok": 21,
+   "unit_ok": 21,
+   "range_ok": 21,
+   "flag_ok": 21,
+   "false_pos": 0,
+   "hallucinated": 0,
+   "errors": []
+  },
+  {
+   "file": "synth_004.pdf",
+   "layout": "L1",
+   "seconds": 0.03,
+   "gt": 10,
+   "pred": 10,
+   "found": 10,
+   "value_ok": 10,
+   "unit_ok": 10,
+   "range_ok": 10,
+   "flag_ok": 10,
+   "false_pos": 0,
+   "hallucinated": 0,
+   "errors": []
+  },
+  {
+   "file": "synth_005.pdf",
+   "layout": "L1",
+   "seconds": 0.04,
+   "gt": 10,
+   "pred": 10,
+   "found": 10,
+   "value_ok": 10,
+   "unit_ok": 10,
+   "range_ok": 10,
+   "flag_ok": 10,
+   "false_pos": 0,
+   "hallucinated": 0,
+   "errors": []
+  },
+  {
+   "file": "synth_006.pdf",
+   "layout": "L2",
+   "seconds": 12.59,
+   "gt": 35,
+   "pred": 35,
+   "found": 35,
+   "value_ok": 35,
+   "unit_ok": 35,
+   "range_ok": 35,
+   "flag_ok": 35,
+   "false_pos": 0,
+   "hallucinated": 0,
+   "errors": []
+  },
+  {
+   "file": "synth_007.pdf",
+   "layout": "L2",
+   "seconds": 0.04,
+   "gt": 19,
+   "pred": 19,
+   "found": 19,
+   "value_ok": 19,
+   "unit_ok": 19,
+   "range_ok": 19,
+   "flag_ok": 19,
+   "false_pos": 0,
+   "hallucinated": 0,
+   "errors": []
+  },
+  {
+   "file": "synth_008.pdf",
+   "layout": "L2",
+   "seconds": 13.74,
+   "gt": 18,
+   "pred": 18,
+   "found": 18,
+   "value_ok": 18,
+   "unit_ok": 18,
+   "range_ok": 18,
+   "flag_ok": 18,
+   "false_pos": 0,
+   "hallucinated": 0,
+   "errors": []
+  },
+  {
+   "file": "synth_009.pdf",
+   "layout": "L2",
+   "seconds": 0.04,
+   "gt": 23,
+   "pred": 23,
+   "found": 23,
+   "value_ok": 23,
+   "unit_ok": 23,
+   "range_ok": 23,
+   "flag_ok": 23,
+   "false_pos": 0,
+   "hallucinated": 0,
+   "errors": []
+  },
+  {
+   "file": "synth_010.pdf",
+   "layout": "L2",
+   "seconds": 0.03,
+   "gt": 10,
+   "pred": 10,
+   "found": 10,
+   "value_ok": 10,
+   "unit_ok": 10,
+   "range_ok": 10,
+   "flag_ok": 10,
+   "false_pos": 0,
+   "hallucinated": 0,
+   "errors": []
+  },
+  {
+   "file": "synth_011.pdf",
+   "layout": "L2",
+   "seconds": 14.05,
+   "gt": 38,
+   "pred": 38,
+   "found": 38,
+   "value_ok": 38,
+   "unit_ok": 38,
+   "range_ok": 38,
+   "flag_ok": 38,
+   "false_pos": 0,
+   "hallucinated": 0,
+   "errors": []
+  },
+  {
+   "file": "synth_012.pdf",
+   "layout": "L3",
+   "seconds": 9.16,
+   "gt": 29,
+   "pred": 29,
+   "found": 29,
+   "value_ok": 29,
+   "unit_ok": 29,
+   "range_ok": 29,
+   "flag_ok": 29,
+   "false_pos": 0,
+   "hallucinated": 0,
+   "errors": []
+  },
+  {
+   "file": "synth_013.pdf",
+   "layout": "L3",
+   "seconds": 9.19,
+   "gt": 32,
+   "pred": 32,
+   "found": 32,
+   "value_ok": 32,
+   "unit_ok": 32,
+   "range_ok": 32,
+   "flag_ok": 32,
+   "false_pos": 0,
+   "hallucinated": 0,
+   "errors": []
+  },
+  {
+   "file": "synth_014.pdf",
+   "layout": "L3",
+   "seconds": 8.89,
+   "gt": 25,
+   "pred": 25,
+   "found": 25,
+   "value_ok": 25,
+   "unit_ok": 25,
+   "range_ok": 25,
+   "flag_ok": 25,
+   "false_pos": 0,
+   "hallucinated": 0,
+   "errors": []
+  },
+  {
+   "file": "synth_015.pdf",
+   "layout": "L3",
+   "seconds": 9.29,
+   "gt": 35,
+   "pred": 35,
+   "found": 35,
+   "value_ok": 35,
+   "unit_ok": 35,
+   "range_ok": 35,
+   "flag_ok": 35,
+   "false_pos": 0,
+   "hallucinated": 0,
+   "errors": []
+  },
+  {
+   "file": "synth_016.pdf",
+   "layout": "L3",
+   "seconds": 0.05,
+   "gt": 30,
+   "pred": 30,
+   "found": 30,
+   "value_ok": 30,
+   "unit_ok": 30,
+   "range_ok": 30,
+   "flag_ok": 30,
+   "false_pos": 0,
+   "hallucinated": 0,
+   "errors": []
+  },
+  {
+   "file": "synth_017.pdf",
+   "layout": "L3",
+   "seconds": 0.03,
+   "gt": 15,
+   "pred": 15,
+   "found": 15,
+   "value_ok": 15,
+   "unit_ok": 15,
+   "range_ok": 15,
+   "flag_ok": 15,
+   "false_pos": 0,
+   "hallucinated": 0,
+   "errors": []
+  },
+  {
+   "file": "synth_018.pdf",
+   "layout": "lipid_bands",
+   "seconds": 14.33,
+   "gt": 28,
+   "pred": 28,
+   "found": 28,
+   "value_ok": 28,
+   "unit_ok": 28,
+   "range_ok": 28,
+   "flag_ok": 28,
+   "false_pos": 0,
+   "hallucinated": 0,
+   "errors": []
+  },
+  {
+   "file": "synth_019.pdf",
+   "layout": "lipid_bands",
+   "seconds": 0.12,
+   "gt": 16,
+   "pred": 16,
+   "found": 16,
+   "value_ok": 16,
+   "unit_ok": 16,
+   "range_ok": 16,
+   "flag_ok": 16,
+   "false_pos": 0,
+   "hallucinated": 0,
+   "errors": []
+  },
+  {
+   "file": "synth_020.pdf",
+   "layout": "lipid_bands",
+   "seconds": 0.05,
+   "gt": 18,
+   "pred": 18,
+   "found": 18,
+   "value_ok": 18,
+   "unit_ok": 18,
+   "range_ok": 18,
+   "flag_ok": 18,
+   "false_pos": 0,
+   "hallucinated": 0,
+   "errors": []
+  },
+  {
+   "file": "synth_021.pdf",
+   "layout": "lipid_bands",
+   "seconds": 0.04,
+   "gt": 14,
+   "pred": 14,
+   "found": 14,
+   "value_ok": 14,
+   "unit_ok": 14,
+   "range_ok": 14,
+   "flag_ok": 14,
+   "false_pos": 0,
+   "hallucinated": 0,
+   "errors": []
+  },
+  {
+   "file": "synth_022.pdf",
+   "layout": "lipid_bands",
+   "seconds": 0.05,
+   "gt": 20,
+   "pred": 20,
+   "found": 20,
+   "value_ok": 20,
+   "unit_ok": 20,
+   "range_ok": 20,
+   "flag_ok": 20,
+   "false_pos": 0,
+   "hallucinated": 0,
+   "errors": []
+  },
+  {
+   "file": "synth_023.pdf",
+   "layout": "lipid_bands",
+   "seconds": 12.83,
+   "gt": 33,
+   "pred": 33,
+   "found": 33,
+   "value_ok": 33,
+   "unit_ok": 33,
+   "range_ok": 33,
+   "flag_ok": 33,
+   "false_pos": 0,
+   "hallucinated": 0,
+   "errors": []
+  },
+  {
+   "file": "synth_024.pdf",
+   "layout": "SI",
+   "seconds": 0.03,
+   "gt": 14,
+   "pred": 14,
+   "found": 14,
+   "value_ok": 14,
+   "unit_ok": 14,
+   "range_ok": 14,
+   "flag_ok": 14,
+   "false_pos": 0,
+   "hallucinated": 0,
+   "errors": []
+  },
+  {
+   "file": "synth_025.pdf",
+   "layout": "SI",
+   "seconds": 8.11,
+   "gt": 29,
+   "pred": 29,
+   "found": 29,
+   "value_ok": 29,
+   "unit_ok": 29,
+   "range_ok": 29,
+   "flag_ok": 29,
+   "false_pos": 0,
+   "hallucinated": 0,
+   "errors": []
+  },
+  {
+   "file": "synth_026.pdf",
+   "layout": "SI",
+   "seconds": 8.07,
+   "gt": 18,
+   "pred": 18,
+   "found": 18,
+   "value_ok": 18,
+   "unit_ok": 18,
+   "range_ok": 18,
+   "flag_ok": 18,
+   "false_pos": 0,
+   "hallucinated": 0,
+   "errors": []
+  },
+  {
+   "file": "synth_027.pdf",
+   "layout": "SI",
+   "seconds": 8.32,
+   "gt": 38,
+   "pred": 38,
+   "found": 38,
+   "value_ok": 38,
+   "unit_ok": 38,
+   "range_ok": 38,
+   "flag_ok": 38,
+   "false_pos": 0,
+   "hallucinated": 0,
+   "errors": []
+  },
+  {
+   "file": "synth_028.pdf",
+   "layout": "SI",
+   "seconds": 8.3,
+   "gt": 31,
+   "pred": 31,
+   "found": 31,
+   "value_ok": 31,
+   "unit_ok": 31,
+   "range_ok": 31,
+   "flag_ok": 31,
+   "false_pos": 0,
+   "hallucinated": 0,
+   "errors": []
+  },
+  {
+   "file": "synth_029.pdf",
+   "layout": "SI",
+   "seconds": 8.5,
+   "gt": 25,
+   "pred": 25,
+   "found": 25,
+   "value_ok": 25,
+   "unit_ok": 25,
+   "range_ok": 25,
+   "flag_ok": 25,
+   "false_pos": 0,
+   "hallucinated": 0,
+   "errors": []
+  },
+  {
+   "file": "synth_000_scan.pdf",
+   "layout": "L1+scan",
+   "seconds": 11.34,
+   "gt": 25,
+   "pred": 23,
+   "found": 23,
+   "value_ok": 23,
+   "unit_ok": 19,
+   "range_ok": 23,
+   "flag_ok": 23,
+   "false_pos": 0,
+   "hallucinated": 0,
+   "errors": [
+    [
+     "unit",
+     "t3_total",
+     "ng/dL",
+     ""
+    ],
+    [
+     "missed",
+     "t4_total",
+     "T4 Total"
+    ],
+    [
+     "unit",
+     "tsh",
+     "\u00b5IU/mL",
+     ""
+    ],
+    [
+     "unit",
+     "wbc",
+     "10^3/\u00b5L",
+     ""
+    ],
+    [
+     "unit",
+     "platelets",
+     "10^3/\u00b5L",
+     ""
+    ],
+    [
+     "missed",
+     "crp",
+     "CRP"
+    ]
+   ]
+  },
+  {
+   "file": "synth_005_scan.pdf",
+   "layout": "L1+scan",
+   "seconds": 1.61,
+   "gt": 10,
+   "pred": 10,
+   "found": 10,
+   "value_ok": 10,
+   "unit_ok": 10,
+   "range_ok": 10,
+   "flag_ok": 10,
+   "false_pos": 0,
+   "hallucinated": 0,
+   "errors": []
+  },
+  {
+   "file": "synth_010_scan.pdf",
+   "layout": "L2+scan",
+   "seconds": 4.99,
+   "gt": 10,
+   "pred": 10,
+   "found": 10,
+   "value_ok": 8,
+   "unit_ok": 8,
+   "range_ok": 9,
+   "flag_ok": 9,
+   "false_pos": 0,
+   "hallucinated": 0,
+   "errors": [
+    [
+     "value",
+     "vitamin_d",
+     "21.3",
+     "29.2"
+    ],
+    [
+     "unit",
+     "vitamin_d",
+     "ng/ml",
+     ""
+    ],
+    [
+     "range",
+     "vitamin_d",
+     "(29.2, 97.2)",
+     "(None, None)"
+    ],
+    [
+     "flag",
+     "vitamin_d",
+     "low",
+     "normal"
+    ],
+    [
+     "value",
+     "vitamin_b12",
+     "177.0",
+     "2.0"
+    ],
+    [
+     "unit",
+     "vitamin_b12",
+     "pg/ml",
+     ""
+    ]
+   ]
+  },
+  {
+   "file": "synth_015_scan.pdf",
+   "layout": "L3+scan",
+   "seconds": 19.71,
+   "gt": 35,
+   "pred": 19,
+   "found": 19,
+   "value_ok": 17,
+   "unit_ok": 17,
+   "range_ok": 18,
+   "flag_ok": 17,
+   "false_pos": 0,
+   "hallucinated": 0,
+   "errors": [
+    [
+     "missed",
+     "mcv",
+     "MCV"
+    ],
+    [
+     "missed",
+     "mch",
+     "MCH"
+    ],
+    [
+     "missed",
+     "mchc",
+     "MCHC"
+    ],
+    [
+     "missed",
+     "rdw",
+     "RDW"
+    ],
+    [
+     "missed",
+     "basophils",
+     "Basophils"
+    ],
+    [
+     "missed",
+     "platelets",
+     "Platelet Count"
+    ],
+    [
+     "missed",
+     "esr",
+     "ESR"
+    ],
+    [
+     "unit",
+     "ast",
+     "IU/L",
+     ""
+    ],
+    [
+     "range",
+     "ast",
+     "(0.0, 50.0)",
+     "(None, None)"
+    ],
+    [
+     "missed",
+     "alt",
+     "SGPT (ALT)"
+    ],
+    [
+     "missed",
+     "ggt",
+     "GGT"
+    ],
+    [
+     "missed",
+     "albumin",
+     "Albumin"
+    ],
+    [
+     "value",
+     "ag_ratio",
+     "1.51",
+     "0.0"
+    ],
+    [
+     "flag",
+     "ag_ratio",
+     "normal",
+     "low"
+    ],
+    [
+     "missed",
+     "urea",
+     "Urea"
+    ],
+    [
+     "missed",
+     "bun",
+     "BUN"
+    ],
+    [
+     "missed",
+     "uric_acid",
+     "Uric Acid"
+    ],
+    [
+     "missed",
+     "sodium",
+     "Sodium"
+    ],
+    [
+     "value",
+     "chloride",
+     "105.0",
+     "0.0"
+    ],
+    [
+     "unit",
+     "chloride",
+     "mEq/L",
+     ""
+    ],
+    [
+     "flag",
+     "chloride",
+     "normal",
+     "low"
+    ],
+    [
+     "missed",
+     "calcium",
+     "Calcium"
+    ],
+    [
+     "missed",
+     "egfr",
+     "eGFR"
+    ]
+   ]
+  },
+  {
+   "file": "synth_020_scan.pdf",
+   "layout": "lipid_bands+scan",
+   "seconds": 1.82,
+   "gt": 18,
+   "pred": 18,
+   "found": 18,
+   "value_ok": 16,
+   "unit_ok": 13,
+   "range_ok": 12,
+   "flag_ok": 17,
+   "false_pos": 0,
+   "hallucinated": 0,
+   "errors": [
+    [
+     "unit",
+     "total_cholesterol",
+     "mg/dL",
+     ""
+    ],
+    [
+     "unit",
+     "hdl",
+     "mg/dL",
+     ""
+    ],
+    [
+     "range",
+     "non_hdl",
+     "(None, 131.0)",
+     "(None, 129.0)"
+    ],
+    [
+     "range",
+     "chol_hdl_ratio",
+     "(None, 5.1)",
+     "(None, 5.0)"
+    ],
+    [
+     "unit",
+     "bilirubin_total",
+     "mg/dL",
+     ""
+    ],
+    [
+     "range",
+     "bilirubin_total",
+     "(0.3, 1.22)",
+     "(30.0, 1.22)"
+    ],
+    [
+     "range",
+     "alt",
+     "(0.0, 35.0)",
+     "(9.0, 35.0)"
+    ],
+    [
+     "flag",
+     "alt",
+     "normal",
+     "low"
+    ],
+    [
+     "value",
+     "total_protein",
+     "7.7",
+     "6.5"
+    ],
+    [
+     "unit",
+     "total_protein",
+     "g/dL",
+     ""
+    ],
+    [
+     "range",
+     "total_protein",
+     "(6.5, 8.4)",
+     "(None, None)"
+    ],
+    [
+     "value",
+     "globulin",
+     "2.3",
+     "2.0"
+    ],
+    [
+     "unit",
+     "globulin",
+     "g/dL",
+     ""
+    ],
+    [
+     "range",
+     "globulin",
+     "(2.0, 3.5)",
+     "(None, None)"
+    ]
+   ]
+  },
+  {
+   "file": "synth_025_scan.pdf",
+   "layout": "SI+scan",
+   "seconds": 15.8,
+   "gt": 29,
+   "pred": 27,
+   "found": 27,
+   "value_ok": 26,
+   "unit_ok": 20,
+   "range_ok": 26,
+   "flag_ok": 27,
+   "false_pos": 0,
+   "hallucinated": 0,
+   "errors": [
+    [
+     "missed",
+     "hba1c",
+     "HbA1c"
+    ],
+    [
+     "unit",
+     "bilirubin_direct",
+     "\u00b5mol/L",
+     ""
+    ],
+    [
+     "value",
+     "bilirubin_indirect",
+     "3.0",
+     "247.0"
+    ],
+    [
+     "unit",
+     "bilirubin_indirect",
+     "\u00b5mol/L",
+     ""
+    ],
+    [
+     "range",
+     "bilirubin_indirect",
+     "(2.0, 17.0)",
+     "(None, None)"
+    ],
+    [
+     "missed",
+     "alt",
+     "SGPT (ALT)"
+    ],
+    [
+     "unit",
+     "albumin",
+     "g/L",
+     ""
+    ],
+    [
+     "unit",
+     "rbc_count",
+     "10^6/\u00b5L",
+     ""
+    ],
+    [
+     "unit",
+     "rdw",
+     "%",
+     ""
+    ],
+    [
+     "unit",
+     "wbc",
+     "10^9/L",
+     ""
+    ],
+    [
+     "unit",
+     "platelets",
+     "10^9/L",
+     ""
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,8138 @@
+{
+ "synth_000.pdf": {
+  "meta": {
+   "id": "synth_000",
+   "layout": "L1",
+   "sex": "female",
+   "age": 28,
+   "date": "2026-11-03"
+  },
+  "results": [
+   {
+    "test_id": "t3_total",
+    "printed_name": "T3 Total",
+    "value": 61.0,
+    "unit": "ng/dL",
+    "ref_low": 82.0,
+    "ref_high": 205.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "t4_total",
+    "printed_name": "T4 Total",
+    "value": 7.5,
+    "unit": "\u00b5g/dL",
+    "ref_low": 5.2,
+    "ref_high": 14.5,
+    "flag": ""
+   },
+   {
+    "test_id": "tsh",
+    "printed_name": "TSH",
+    "value": 0.32,
+    "unit": "\u00b5IU/mL",
+    "ref_low": 0.41,
+    "ref_high": 4.62,
+    "flag": "L"
+   },
+   {
+    "test_id": "hemoglobin",
+    "printed_name": "Hemoglobin",
+    "value": 16.7,
+    "unit": "g/dL",
+    "ref_low": 12.3,
+    "ref_high": 15.4,
+    "flag": "H"
+   },
+   {
+    "test_id": "rbc_count",
+    "printed_name": "RBC Count",
+    "value": 2.92,
+    "unit": "10^6/\u00b5L",
+    "ref_low": 3.9,
+    "ref_high": 4.92,
+    "flag": "L"
+   },
+   {
+    "test_id": "hematocrit",
+    "printed_name": "Hematocrit",
+    "value": 42.0,
+    "unit": "%",
+    "ref_low": 36.9,
+    "ref_high": 47.2,
+    "flag": ""
+   },
+   {
+    "test_id": "mcv",
+    "printed_name": "MCV",
+    "value": 85.7,
+    "unit": "fL",
+    "ref_low": 85.1,
+    "ref_high": 103.6,
+    "flag": ""
+   },
+   {
+    "test_id": "mch",
+    "printed_name": "MCH",
+    "value": 27.7,
+    "unit": "pg",
+    "ref_low": 27.7,
+    "ref_high": 32.8,
+    "flag": ""
+   },
+   {
+    "test_id": "mchc",
+    "printed_name": "MCHC",
+    "value": 36.2,
+    "unit": "g/dL",
+    "ref_low": 32.3,
+    "ref_high": 35.4,
+    "flag": "H"
+   },
+   {
+    "test_id": "rdw",
+    "printed_name": "RDW",
+    "value": 9.4,
+    "unit": "%",
+    "ref_low": 11.9,
+    "ref_high": 14.4,
+    "flag": "L"
+   },
+   {
+    "test_id": "wbc",
+    "printed_name": "WBC Count",
+    "value": 7.34,
+    "unit": "10^3/\u00b5L",
+    "ref_low": 4.1,
+    "ref_high": 10.26,
+    "flag": ""
+   },
+   {
+    "test_id": "neutrophils",
+    "printed_name": "Neutrophils",
+    "value": 66.0,
+    "unit": "%",
+    "ref_low": 41.0,
+    "ref_high": 82.0,
+    "flag": ""
+   },
+   {
+    "test_id": "lymphocytes",
+    "printed_name": "Lymphocytes",
+    "value": 15.0,
+    "unit": "%",
+    "ref_low": 21.0,
+    "ref_high": 41.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "monocytes",
+    "printed_name": "Monocytes",
+    "value": 12.0,
+    "unit": "%",
+    "ref_low": 2.0,
+    "ref_high": 10.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "eosinophils",
+    "printed_name": "Eosinophils",
+    "value": 4.0,
+    "unit": "%",
+    "ref_low": 1.0,
+    "ref_high": 6.0,
+    "flag": ""
+   },
+   {
+    "test_id": "basophils",
+    "printed_name": "Basophils",
+    "value": 1.0,
+    "unit": "%",
+    "ref_low": 0.0,
+    "ref_high": 2.0,
+    "flag": ""
+   },
+   {
+    "test_id": "platelets",
+    "printed_name": "Platelet Count",
+    "value": 338.0,
+    "unit": "10^3/\u00b5L",
+    "ref_low": 154.0,
+    "ref_high": 421.0,
+    "flag": ""
+   },
+   {
+    "test_id": "esr",
+    "printed_name": "ESR",
+    "value": 17.0,
+    "unit": "mm/hr",
+    "ref_low": 0.0,
+    "ref_high": 21.0,
+    "flag": ""
+   },
+   {
+    "test_id": "vitamin_d",
+    "printed_name": "Vitamin D (25-OH)",
+    "value": 151.4,
+    "unit": "ng/mL",
+    "ref_low": 30.8,
+    "ref_high": 102.6,
+    "flag": "H"
+   },
+   {
+    "test_id": "vitamin_b12",
+    "printed_name": "Vitamin B12",
+    "value": 168.0,
+    "unit": "pg/mL",
+    "ref_low": 205.0,
+    "ref_high": 923.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "iron",
+    "printed_name": "Serum Iron",
+    "value": 95.0,
+    "unit": "\u00b5g/dL",
+    "ref_low": 51.0,
+    "ref_high": 174.0,
+    "flag": ""
+   },
+   {
+    "test_id": "ferritin",
+    "printed_name": "Ferritin",
+    "value": 94.0,
+    "unit": "ng/mL",
+    "ref_low": 15.0,
+    "ref_high": 154.0,
+    "flag": ""
+   },
+   {
+    "test_id": "tibc",
+    "printed_name": "TIBC",
+    "value": 195.0,
+    "unit": "\u00b5g/dL",
+    "ref_low": 256.0,
+    "ref_high": 462.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "transferrin_saturation",
+    "printed_name": "Transferrin Saturation",
+    "value": 62.0,
+    "unit": "%",
+    "ref_low": 21.0,
+    "ref_high": 51.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "crp",
+    "printed_name": "CRP",
+    "value": 2.2,
+    "unit": "mg/L",
+    "ref_low": 0.0,
+    "ref_high": 5.1,
+    "flag": ""
+   }
+  ]
+ },
+ "synth_001.pdf": {
+  "meta": {
+   "id": "synth_001",
+   "layout": "L1",
+   "sex": "female",
+   "age": 75,
+   "date": "2026-06-06"
+  },
+  "results": [
+   {
+    "test_id": "total_cholesterol",
+    "printed_name": "Total Cholesterol",
+    "value": 220.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 194.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "triglycerides",
+    "printed_name": "Triglycerides",
+    "value": 84.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 145.0,
+    "flag": ""
+   },
+   {
+    "test_id": "hdl",
+    "printed_name": "HDL Cholesterol",
+    "value": 108.0,
+    "unit": "mg/dL",
+    "ref_low": 49.0,
+    "ref_high": null,
+    "flag": ""
+   },
+   {
+    "test_id": "ldl",
+    "printed_name": "LDL Cholesterol",
+    "value": 54.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 96.0,
+    "flag": ""
+   },
+   {
+    "test_id": "vldl",
+    "printed_name": "VLDL Cholesterol",
+    "value": 24.0,
+    "unit": "mg/dL",
+    "ref_low": 5.0,
+    "ref_high": 39.0,
+    "flag": ""
+   },
+   {
+    "test_id": "non_hdl",
+    "printed_name": "Non-HDL Cholesterol",
+    "value": 112.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 126.0,
+    "flag": ""
+   },
+   {
+    "test_id": "chol_hdl_ratio",
+    "printed_name": "Chol/HDL Ratio",
+    "value": 3.1,
+    "unit": "",
+    "ref_low": null,
+    "ref_high": 4.9,
+    "flag": ""
+   },
+   {
+    "test_id": "hemoglobin",
+    "printed_name": "Hemoglobin",
+    "value": 13.2,
+    "unit": "g/dL",
+    "ref_low": 11.7,
+    "ref_high": 14.6,
+    "flag": ""
+   },
+   {
+    "test_id": "rbc_count",
+    "printed_name": "RBC Count",
+    "value": 4.67,
+    "unit": "10^6/\u00b5L",
+    "ref_low": 3.7,
+    "ref_high": 4.67,
+    "flag": ""
+   },
+   {
+    "test_id": "hematocrit",
+    "printed_name": "Hematocrit",
+    "value": 48.8,
+    "unit": "%",
+    "ref_low": 35.0,
+    "ref_high": 44.8,
+    "flag": "H"
+   },
+   {
+    "test_id": "mcv",
+    "printed_name": "MCV",
+    "value": 106.9,
+    "unit": "fL",
+    "ref_low": 80.8,
+    "ref_high": 98.3,
+    "flag": "H"
+   },
+   {
+    "test_id": "mch",
+    "printed_name": "MCH",
+    "value": 29.9,
+    "unit": "pg",
+    "ref_low": 26.3,
+    "ref_high": 31.2,
+    "flag": ""
+   },
+   {
+    "test_id": "mchc",
+    "printed_name": "MCHC",
+    "value": 35.0,
+    "unit": "g/dL",
+    "ref_low": 30.7,
+    "ref_high": 33.6,
+    "flag": "H"
+   },
+   {
+    "test_id": "rdw",
+    "printed_name": "RDW",
+    "value": 12.5,
+    "unit": "%",
+    "ref_low": 11.3,
+    "ref_high": 13.6,
+    "flag": ""
+   },
+   {
+    "test_id": "wbc",
+    "printed_name": "WBC Count",
+    "value": 9.17,
+    "unit": "10^3/\u00b5L",
+    "ref_low": 3.89,
+    "ref_high": 9.73,
+    "flag": ""
+   },
+   {
+    "test_id": "neutrophils",
+    "printed_name": "Neutrophils",
+    "value": 60.0,
+    "unit": "%",
+    "ref_low": 39.0,
+    "ref_high": 78.0,
+    "flag": ""
+   },
+   {
+    "test_id": "lymphocytes",
+    "printed_name": "Lymphocytes",
+    "value": 33.0,
+    "unit": "%",
+    "ref_low": 19.0,
+    "ref_high": 39.0,
+    "flag": ""
+   },
+   {
+    "test_id": "monocytes",
+    "printed_name": "Monocytes",
+    "value": 1.0,
+    "unit": "%",
+    "ref_low": 2.0,
+    "ref_high": 10.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "eosinophils",
+    "printed_name": "Eosinophils",
+    "value": 5.0,
+    "unit": "%",
+    "ref_low": 1.0,
+    "ref_high": 6.0,
+    "flag": ""
+   },
+   {
+    "test_id": "basophils",
+    "printed_name": "Basophils",
+    "value": 1.0,
+    "unit": "%",
+    "ref_low": 0.0,
+    "ref_high": 2.0,
+    "flag": ""
+   },
+   {
+    "test_id": "platelets",
+    "printed_name": "Platelet Count",
+    "value": 198.0,
+    "unit": "10^3/\u00b5L",
+    "ref_low": 146.0,
+    "ref_high": 399.0,
+    "flag": ""
+   },
+   {
+    "test_id": "esr",
+    "printed_name": "ESR",
+    "value": 3.0,
+    "unit": "mm/hr",
+    "ref_low": 0.0,
+    "ref_high": 19.0,
+    "flag": ""
+   },
+   {
+    "test_id": "bilirubin_total",
+    "printed_name": "Bilirubin Total",
+    "value": 1.56,
+    "unit": "mg/dL",
+    "ref_low": 0.29,
+    "ref_high": 1.17,
+    "flag": "H"
+   },
+   {
+    "test_id": "bilirubin_direct",
+    "printed_name": "Bilirubin Direct",
+    "value": 0.01,
+    "unit": "mg/dL",
+    "ref_low": 0.0,
+    "ref_high": 0.29,
+    "flag": ""
+   },
+   {
+    "test_id": "bilirubin_indirect",
+    "printed_name": "Bilirubin Indirect",
+    "value": 1.2,
+    "unit": "mg/dL",
+    "ref_low": 0.1,
+    "ref_high": 0.97,
+    "flag": "H"
+   },
+   {
+    "test_id": "ast",
+    "printed_name": "SGOT (AST)",
+    "value": 4.0,
+    "unit": "U/L",
+    "ref_low": 0.0,
+    "ref_high": 34.0,
+    "flag": ""
+   },
+   {
+    "test_id": "alt",
+    "printed_name": "SGPT (ALT)",
+    "value": 21.0,
+    "unit": "U/L",
+    "ref_low": 0.0,
+    "ref_high": 34.0,
+    "flag": ""
+   },
+   {
+    "test_id": "alp",
+    "printed_name": "Alkaline Phosphatase",
+    "value": 26.0,
+    "unit": "U/L",
+    "ref_low": 29.0,
+    "ref_high": 117.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "ggt",
+    "printed_name": "GGT",
+    "value": 15.0,
+    "unit": "U/L",
+    "ref_low": 0.0,
+    "ref_high": 37.0,
+    "flag": ""
+   },
+   {
+    "test_id": "total_protein",
+    "printed_name": "Total Protein",
+    "value": 4.4,
+    "unit": "g/dL",
+    "ref_low": 6.2,
+    "ref_high": 8.1,
+    "flag": "L"
+   },
+   {
+    "test_id": "albumin",
+    "printed_name": "Albumin",
+    "value": 4.3,
+    "unit": "g/dL",
+    "ref_low": 3.4,
+    "ref_high": 5.1,
+    "flag": ""
+   },
+   {
+    "test_id": "globulin",
+    "printed_name": "Globulin",
+    "value": 2.3,
+    "unit": "g/dL",
+    "ref_low": 1.9,
+    "ref_high": 3.4,
+    "flag": ""
+   },
+   {
+    "test_id": "ag_ratio",
+    "printed_name": "A/G Ratio",
+    "value": 0.83,
+    "unit": "",
+    "ref_low": 0.97,
+    "ref_high": 2.04,
+    "flag": "L"
+   },
+   {
+    "test_id": "vitamin_d",
+    "printed_name": "Vitamin D (25-OH)",
+    "value": 154.0,
+    "unit": "ng/mL",
+    "ref_low": 29.2,
+    "ref_high": 97.3,
+    "flag": "H"
+   },
+   {
+    "test_id": "vitamin_b12",
+    "printed_name": "Vitamin B12",
+    "value": 1017.0,
+    "unit": "pg/mL",
+    "ref_low": 195.0,
+    "ref_high": 876.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "iron",
+    "printed_name": "Serum Iron",
+    "value": 113.0,
+    "unit": "\u00b5g/dL",
+    "ref_low": 49.0,
+    "ref_high": 165.0,
+    "flag": ""
+   },
+   {
+    "test_id": "ferritin",
+    "printed_name": "Ferritin",
+    "value": 12.0,
+    "unit": "ng/mL",
+    "ref_low": 15.0,
+    "ref_high": 146.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "tibc",
+    "printed_name": "TIBC",
+    "value": 194.0,
+    "unit": "\u00b5g/dL",
+    "ref_low": 243.0,
+    "ref_high": 438.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "transferrin_saturation",
+    "printed_name": "Transferrin Saturation",
+    "value": 44.0,
+    "unit": "%",
+    "ref_low": 19.0,
+    "ref_high": 49.0,
+    "flag": ""
+   },
+   {
+    "test_id": "crp",
+    "printed_name": "CRP",
+    "value": 1.5,
+    "unit": "mg/L",
+    "ref_low": 0.0,
+    "ref_high": 4.9,
+    "flag": ""
+   }
+  ]
+ },
+ "synth_002.pdf": {
+  "meta": {
+   "id": "synth_002",
+   "layout": "L1",
+   "sex": "male",
+   "age": 49,
+   "date": "2026-02-15"
+  },
+  "results": [
+   {
+    "test_id": "total_cholesterol",
+    "printed_name": "Total Cholesterol",
+    "value": 166.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 206.0,
+    "flag": ""
+   },
+   {
+    "test_id": "triglycerides",
+    "printed_name": "Triglycerides",
+    "value": 87.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 154.0,
+    "flag": ""
+   },
+   {
+    "test_id": "hdl",
+    "printed_name": "HDL Cholesterol",
+    "value": 52.0,
+    "unit": "mg/dL",
+    "ref_low": 41.0,
+    "ref_high": null,
+    "flag": ""
+   },
+   {
+    "test_id": "ldl",
+    "printed_name": "LDL Cholesterol",
+    "value": 92.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 102.0,
+    "flag": ""
+   },
+   {
+    "test_id": "vldl",
+    "printed_name": "VLDL Cholesterol",
+    "value": 20.0,
+    "unit": "mg/dL",
+    "ref_low": 5.0,
+    "ref_high": 41.0,
+    "flag": ""
+   },
+   {
+    "test_id": "non_hdl",
+    "printed_name": "Non-HDL Cholesterol",
+    "value": 106.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 133.0,
+    "flag": ""
+   },
+   {
+    "test_id": "chol_hdl_ratio",
+    "printed_name": "Chol/HDL Ratio",
+    "value": 5.7,
+    "unit": "",
+    "ref_low": null,
+    "ref_high": 5.2,
+    "flag": "H"
+   },
+   {
+    "test_id": "t3_total",
+    "printed_name": "T3 Total",
+    "value": 299.0,
+    "unit": "ng/dL",
+    "ref_low": 83.0,
+    "ref_high": 207.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "t4_total",
+    "printed_name": "T4 Total",
+    "value": 7.1,
+    "unit": "\u00b5g/dL",
+    "ref_low": 5.3,
+    "ref_high": 14.6,
+    "flag": ""
+   },
+   {
+    "test_id": "tsh",
+    "printed_name": "TSH",
+    "value": 4.03,
+    "unit": "\u00b5IU/mL",
+    "ref_low": 0.41,
+    "ref_high": 4.65,
+    "flag": ""
+   },
+   {
+    "test_id": "hemoglobin",
+    "printed_name": "Hemoglobin",
+    "value": 14.5,
+    "unit": "g/dL",
+    "ref_low": 13.4,
+    "ref_high": 17.6,
+    "flag": ""
+   },
+   {
+    "test_id": "rbc_count",
+    "printed_name": "RBC Count",
+    "value": 4.7,
+    "unit": "10^6/\u00b5L",
+    "ref_low": 4.65,
+    "ref_high": 5.68,
+    "flag": ""
+   },
+   {
+    "test_id": "hematocrit",
+    "printed_name": "Hematocrit",
+    "value": 26.3,
+    "unit": "%",
+    "ref_low": 41.3,
+    "ref_high": 51.6,
+    "flag": "L"
+   },
+   {
+    "test_id": "mcv",
+    "printed_name": "MCV",
+    "value": 92.4,
+    "unit": "fL",
+    "ref_low": 85.7,
+    "ref_high": 104.3,
+    "flag": ""
+   },
+   {
+    "test_id": "mch",
+    "printed_name": "MCH",
+    "value": 29.2,
+    "unit": "pg",
+    "ref_low": 27.9,
+    "ref_high": 33.0,
+    "flag": ""
+   },
+   {
+    "test_id": "mchc",
+    "printed_name": "MCHC",
+    "value": 33.8,
+    "unit": "g/dL",
+    "ref_low": 32.5,
+    "ref_high": 35.6,
+    "flag": ""
+   },
+   {
+    "test_id": "rdw",
+    "printed_name": "RDW",
+    "value": 14.8,
+    "unit": "%",
+    "ref_low": 12.0,
+    "ref_high": 14.5,
+    "flag": "H"
+   },
+   {
+    "test_id": "wbc",
+    "printed_name": "WBC Count",
+    "value": 11.98,
+    "unit": "10^3/\u00b5L",
+    "ref_low": 4.13,
+    "ref_high": 10.33,
+    "flag": "H"
+   },
+   {
+    "test_id": "neutrophils",
+    "printed_name": "Neutrophils",
+    "value": 52.0,
+    "unit": "%",
+    "ref_low": 41.0,
+    "ref_high": 83.0,
+    "flag": ""
+   },
+   {
+    "test_id": "lymphocytes",
+    "printed_name": "Lymphocytes",
+    "value": 24.0,
+    "unit": "%",
+    "ref_low": 21.0,
+    "ref_high": 41.0,
+    "flag": ""
+   },
+   {
+    "test_id": "monocytes",
+    "printed_name": "Monocytes",
+    "value": 5.0,
+    "unit": "%",
+    "ref_low": 2.0,
+    "ref_high": 10.0,
+    "flag": ""
+   },
+   {
+    "test_id": "eosinophils",
+    "printed_name": "Eosinophils",
+    "value": 4.0,
+    "unit": "%",
+    "ref_low": 1.0,
+    "ref_high": 6.0,
+    "flag": ""
+   },
+   {
+    "test_id": "basophils",
+    "printed_name": "Basophils",
+    "value": 1.0,
+    "unit": "%",
+    "ref_low": 0.0,
+    "ref_high": 2.0,
+    "flag": ""
+   },
+   {
+    "test_id": "platelets",
+    "printed_name": "Platelet Count",
+    "value": 280.0,
+    "unit": "10^3/\u00b5L",
+    "ref_low": 155.0,
+    "ref_high": 423.0,
+    "flag": ""
+   },
+   {
+    "test_id": "esr",
+    "printed_name": "ESR",
+    "value": 8.0,
+    "unit": "mm/hr",
+    "ref_low": 0.0,
+    "ref_high": 15.0,
+    "flag": ""
+   },
+   {
+    "test_id": "urea",
+    "printed_name": "Urea",
+    "value": 50.0,
+    "unit": "mg/dL",
+    "ref_low": 15.0,
+    "ref_high": 46.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "bun",
+    "printed_name": "BUN",
+    "value": 10.1,
+    "unit": "mg/dL",
+    "ref_low": 7.2,
+    "ref_high": 20.7,
+    "flag": ""
+   },
+   {
+    "test_id": "creatinine",
+    "printed_name": "Creatinine",
+    "value": 1.11,
+    "unit": "mg/dL",
+    "ref_low": 0.72,
+    "ref_high": 1.34,
+    "flag": ""
+   },
+   {
+    "test_id": "uric_acid",
+    "printed_name": "Uric Acid",
+    "value": 4.8,
+    "unit": "mg/dL",
+    "ref_low": 3.6,
+    "ref_high": 7.4,
+    "flag": ""
+   },
+   {
+    "test_id": "sodium",
+    "printed_name": "Sodium",
+    "value": 140.0,
+    "unit": "mmol/L",
+    "ref_low": 139.0,
+    "ref_high": 150.0,
+    "flag": ""
+   },
+   {
+    "test_id": "potassium",
+    "printed_name": "Potassium",
+    "value": 3.8,
+    "unit": "mmol/L",
+    "ref_low": 3.6,
+    "ref_high": 5.3,
+    "flag": ""
+   },
+   {
+    "test_id": "chloride",
+    "printed_name": "Chloride",
+    "value": 101.0,
+    "unit": "mmol/L",
+    "ref_low": 101.0,
+    "ref_high": 111.0,
+    "flag": ""
+   },
+   {
+    "test_id": "calcium",
+    "printed_name": "Calcium",
+    "value": 12.0,
+    "unit": "mg/dL",
+    "ref_low": 8.8,
+    "ref_high": 10.8,
+    "flag": "H"
+   },
+   {
+    "test_id": "egfr",
+    "printed_name": "eGFR",
+    "value": 130.0,
+    "unit": "mL/min/1.73m\u00b2",
+    "ref_low": 93.0,
+    "ref_high": null,
+    "flag": ""
+   }
+  ]
+ },
+ "synth_003.pdf": {
+  "meta": {
+   "id": "synth_003",
+   "layout": "L1",
+   "sex": "female",
+   "age": 28,
+   "date": "2026-01-21"
+  },
+  "results": [
+   {
+    "test_id": "glucose_fasting",
+    "printed_name": "Glucose Fasting",
+    "value": 48.0,
+    "unit": "mg/dL",
+    "ref_low": 71.0,
+    "ref_high": 101.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "glucose_pp",
+    "printed_name": "Glucose PP",
+    "value": 184.0,
+    "unit": "mg/dL",
+    "ref_low": 71.0,
+    "ref_high": 142.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "hba1c",
+    "printed_name": "HbA1c",
+    "value": 6.7,
+    "unit": "%",
+    "ref_low": 4.1,
+    "ref_high": 5.7,
+    "flag": "H"
+   },
+   {
+    "test_id": "bilirubin_total",
+    "printed_name": "Bilirubin Total",
+    "value": 0.68,
+    "unit": "mg/dL",
+    "ref_low": 0.31,
+    "ref_high": 1.22,
+    "flag": ""
+   },
+   {
+    "test_id": "bilirubin_direct",
+    "printed_name": "Bilirubin Direct",
+    "value": 0.12,
+    "unit": "mg/dL",
+    "ref_low": 0.0,
+    "ref_high": 0.31,
+    "flag": ""
+   },
+   {
+    "test_id": "bilirubin_indirect",
+    "printed_name": "Bilirubin Indirect",
+    "value": 0.08,
+    "unit": "mg/dL",
+    "ref_low": 0.1,
+    "ref_high": 1.02,
+    "flag": "L"
+   },
+   {
+    "test_id": "ast",
+    "printed_name": "SGOT (AST)",
+    "value": 16.0,
+    "unit": "U/L",
+    "ref_low": 0.0,
+    "ref_high": 36.0,
+    "flag": ""
+   },
+   {
+    "test_id": "alt",
+    "printed_name": "SGPT (ALT)",
+    "value": 14.0,
+    "unit": "U/L",
+    "ref_low": 0.0,
+    "ref_high": 36.0,
+    "flag": ""
+   },
+   {
+    "test_id": "alp",
+    "printed_name": "Alkaline Phosphatase",
+    "value": 60.0,
+    "unit": "U/L",
+    "ref_low": 31.0,
+    "ref_high": 122.0,
+    "flag": ""
+   },
+   {
+    "test_id": "ggt",
+    "printed_name": "GGT",
+    "value": 7.0,
+    "unit": "U/L",
+    "ref_low": 0.0,
+    "ref_high": 39.0,
+    "flag": ""
+   },
+   {
+    "test_id": "total_protein",
+    "printed_name": "Total Protein",
+    "value": 6.9,
+    "unit": "g/dL",
+    "ref_low": 6.5,
+    "ref_high": 8.5,
+    "flag": ""
+   },
+   {
+    "test_id": "albumin",
+    "printed_name": "Albumin",
+    "value": 3.8,
+    "unit": "g/dL",
+    "ref_low": 3.6,
+    "ref_high": 5.3,
+    "flag": ""
+   },
+   {
+    "test_id": "globulin",
+    "printed_name": "Globulin",
+    "value": 4.7,
+    "unit": "g/dL",
+    "ref_low": 2.0,
+    "ref_high": 3.6,
+    "flag": "H"
+   },
+   {
+    "test_id": "ag_ratio",
+    "printed_name": "A/G Ratio",
+    "value": 2.89,
+    "unit": "",
+    "ref_low": 1.02,
+    "ref_high": 2.14,
+    "flag": "H"
+   },
+   {
+    "test_id": "vitamin_d",
+    "printed_name": "Vitamin D (25-OH)",
+    "value": 84.6,
+    "unit": "ng/mL",
+    "ref_low": 30.6,
+    "ref_high": 102.0,
+    "flag": ""
+   },
+   {
+    "test_id": "vitamin_b12",
+    "printed_name": "Vitamin B12",
+    "value": 800.0,
+    "unit": "pg/mL",
+    "ref_low": 204.0,
+    "ref_high": 918.0,
+    "flag": ""
+   },
+   {
+    "test_id": "iron",
+    "printed_name": "Serum Iron",
+    "value": 114.0,
+    "unit": "\u00b5g/dL",
+    "ref_low": 51.0,
+    "ref_high": 173.0,
+    "flag": ""
+   },
+   {
+    "test_id": "ferritin",
+    "printed_name": "Ferritin",
+    "value": 82.0,
+    "unit": "ng/mL",
+    "ref_low": 15.0,
+    "ref_high": 153.0,
+    "flag": ""
+   },
+   {
+    "test_id": "tibc",
+    "printed_name": "TIBC",
+    "value": 315.0,
+    "unit": "\u00b5g/dL",
+    "ref_low": 255.0,
+    "ref_high": 459.0,
+    "flag": ""
+   },
+   {
+    "test_id": "transferrin_saturation",
+    "printed_name": "Transferrin Saturation",
+    "value": 27.0,
+    "unit": "%",
+    "ref_low": 20.0,
+    "ref_high": 51.0,
+    "flag": ""
+   },
+   {
+    "test_id": "crp",
+    "printed_name": "CRP",
+    "value": 1.6,
+    "unit": "mg/L",
+    "ref_low": 0.0,
+    "ref_high": 5.1,
+    "flag": ""
+   }
+  ]
+ },
+ "synth_004.pdf": {
+  "meta": {
+   "id": "synth_004",
+   "layout": "L1",
+   "sex": "female",
+   "age": 22,
+   "date": "2026-05-23"
+  },
+  "results": [
+   {
+    "test_id": "glucose_fasting",
+    "printed_name": "Glucose Fasting",
+    "value": 78.0,
+    "unit": "mg/dL",
+    "ref_low": 71.0,
+    "ref_high": 100.0,
+    "flag": ""
+   },
+   {
+    "test_id": "glucose_pp",
+    "printed_name": "Glucose PP",
+    "value": 114.0,
+    "unit": "mg/dL",
+    "ref_low": 71.0,
+    "ref_high": 140.0,
+    "flag": ""
+   },
+   {
+    "test_id": "hba1c",
+    "printed_name": "HbA1c",
+    "value": 6.8,
+    "unit": "%",
+    "ref_low": 4.0,
+    "ref_high": 5.7,
+    "flag": "H"
+   },
+   {
+    "test_id": "total_cholesterol",
+    "printed_name": "Total Cholesterol",
+    "value": 104.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 201.0,
+    "flag": ""
+   },
+   {
+    "test_id": "triglycerides",
+    "printed_name": "Triglycerides",
+    "value": 192.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 151.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "hdl",
+    "printed_name": "HDL Cholesterol",
+    "value": 70.0,
+    "unit": "mg/dL",
+    "ref_low": 51.0,
+    "ref_high": null,
+    "flag": ""
+   },
+   {
+    "test_id": "ldl",
+    "printed_name": "LDL Cholesterol",
+    "value": 125.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 100.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "vldl",
+    "printed_name": "VLDL Cholesterol",
+    "value": 27.0,
+    "unit": "mg/dL",
+    "ref_low": 5.0,
+    "ref_high": 40.0,
+    "flag": ""
+   },
+   {
+    "test_id": "non_hdl",
+    "printed_name": "Non-HDL Cholesterol",
+    "value": 96.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 130.0,
+    "flag": ""
+   },
+   {
+    "test_id": "chol_hdl_ratio",
+    "printed_name": "Chol/HDL Ratio",
+    "value": 4.7,
+    "unit": "",
+    "ref_low": null,
+    "ref_high": 5.1,
+    "flag": ""
+   }
+  ]
+ },
+ "synth_005.pdf": {
+  "meta": {
+   "id": "synth_005",
+   "layout": "L1",
+   "sex": "male",
+   "age": 19,
+   "date": "2026-06-13"
+  },
+  "results": [
+   {
+    "test_id": "t3_total",
+    "printed_name": "T3 Total",
+    "value": 97.0,
+    "unit": "ng/dL",
+    "ref_low": 82.0,
+    "ref_high": 206.0,
+    "flag": ""
+   },
+   {
+    "test_id": "t4_total",
+    "printed_name": "T4 Total",
+    "value": 8.7,
+    "unit": "\u00b5g/dL",
+    "ref_low": 5.3,
+    "ref_high": 14.5,
+    "flag": ""
+   },
+   {
+    "test_id": "tsh",
+    "printed_name": "TSH",
+    "value": 3.99,
+    "unit": "\u00b5IU/mL",
+    "ref_low": 0.41,
+    "ref_high": 4.64,
+    "flag": ""
+   },
+   {
+    "test_id": "vitamin_d",
+    "printed_name": "Vitamin D (25-OH)",
+    "value": 75.8,
+    "unit": "ng/mL",
+    "ref_low": 30.9,
+    "ref_high": 103.0,
+    "flag": ""
+   },
+   {
+    "test_id": "vitamin_b12",
+    "printed_name": "Vitamin B12",
+    "value": 174.0,
+    "unit": "pg/mL",
+    "ref_low": 206.0,
+    "ref_high": 927.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "iron",
+    "printed_name": "Serum Iron",
+    "value": 192.0,
+    "unit": "\u00b5g/dL",
+    "ref_low": 67.0,
+    "ref_high": 180.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "ferritin",
+    "printed_name": "Ferritin",
+    "value": 164.0,
+    "unit": "ng/mL",
+    "ref_low": 31.0,
+    "ref_high": 412.0,
+    "flag": ""
+   },
+   {
+    "test_id": "tibc",
+    "printed_name": "TIBC",
+    "value": 322.0,
+    "unit": "\u00b5g/dL",
+    "ref_low": 258.0,
+    "ref_high": 464.0,
+    "flag": ""
+   },
+   {
+    "test_id": "transferrin_saturation",
+    "printed_name": "Transferrin Saturation",
+    "value": 14.0,
+    "unit": "%",
+    "ref_low": 21.0,
+    "ref_high": 52.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "crp",
+    "printed_name": "CRP",
+    "value": 6.4,
+    "unit": "mg/L",
+    "ref_low": 0.0,
+    "ref_high": 5.2,
+    "flag": "H"
+   }
+  ]
+ },
+ "synth_006.pdf": {
+  "meta": {
+   "id": "synth_006",
+   "layout": "L2",
+   "sex": "male",
+   "age": 28,
+   "date": "2026-11-04"
+  },
+  "results": [
+   {
+    "test_id": "urea",
+    "printed_name": "Blood Urea",
+    "value": 24.0,
+    "unit": "mg/dl",
+    "ref_low": 14.0,
+    "ref_high": 43.0,
+    "flag": ""
+   },
+   {
+    "test_id": "bun",
+    "printed_name": "Blood Urea Nitrogen (BUN)",
+    "value": 13.8,
+    "unit": "mg/dl",
+    "ref_low": 6.7,
+    "ref_high": 19.2,
+    "flag": ""
+   },
+   {
+    "test_id": "creatinine",
+    "printed_name": "Serum Creatinine",
+    "value": 1.08,
+    "unit": "mg/dl",
+    "ref_low": 0.67,
+    "ref_high": 1.25,
+    "flag": ""
+   },
+   {
+    "test_id": "uric_acid",
+    "printed_name": "Serum Uric Acid",
+    "value": 6.5,
+    "unit": "mg/dl",
+    "ref_low": 3.4,
+    "ref_high": 6.9,
+    "flag": ""
+   },
+   {
+    "test_id": "sodium",
+    "printed_name": "Sodium (Na+)",
+    "value": 139.0,
+    "unit": "mEq/L",
+    "ref_low": 130.0,
+    "ref_high": 139.0,
+    "flag": ""
+   },
+   {
+    "test_id": "potassium",
+    "printed_name": "Potassium (K+)",
+    "value": 3.9,
+    "unit": "mEq/L",
+    "ref_low": 3.4,
+    "ref_high": 4.9,
+    "flag": ""
+   },
+   {
+    "test_id": "chloride",
+    "printed_name": "Chloride (Cl-)",
+    "value": 104.0,
+    "unit": "mEq/L",
+    "ref_low": 94.0,
+    "ref_high": 103.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "calcium",
+    "printed_name": "Serum Calcium",
+    "value": 5.9,
+    "unit": "mg/dl",
+    "ref_low": 8.2,
+    "ref_high": 10.1,
+    "flag": "L"
+   },
+   {
+    "test_id": "egfr",
+    "printed_name": "eGFR (CKD-EPI)",
+    "value": 133.0,
+    "unit": "ml/min/1.73m2",
+    "ref_low": 87.0,
+    "ref_high": null,
+    "flag": ""
+   },
+   {
+    "test_id": "hemoglobin",
+    "printed_name": "Haemoglobin (Hb)",
+    "value": 16.0,
+    "unit": "gm/dl",
+    "ref_low": 12.5,
+    "ref_high": 16.4,
+    "flag": ""
+   },
+   {
+    "test_id": "rbc_count",
+    "printed_name": "Total RBC Count",
+    "value": 3.5,
+    "unit": "mill/cumm",
+    "ref_low": 4.33,
+    "ref_high": 5.29,
+    "flag": "L"
+   },
+   {
+    "test_id": "hematocrit",
+    "printed_name": "Packed Cell Volume (PCV)",
+    "value": 47.7,
+    "unit": "%",
+    "ref_low": 38.5,
+    "ref_high": 48.1,
+    "flag": ""
+   },
+   {
+    "test_id": "mcv",
+    "printed_name": "Mean Corpuscular Volume (MCV)",
+    "value": 96.7,
+    "unit": "fl",
+    "ref_low": 79.8,
+    "ref_high": 97.1,
+    "flag": ""
+   },
+   {
+    "test_id": "mch",
+    "printed_name": "Mean Corpuscular Hemoglobin (MCH)",
+    "value": 31.1,
+    "unit": "pg",
+    "ref_low": 26.0,
+    "ref_high": 30.8,
+    "flag": "H"
+   },
+   {
+    "test_id": "mchc",
+    "printed_name": "Mean Corpuscular Hb Concentration",
+    "value": 33.5,
+    "unit": "gm/dl",
+    "ref_low": 30.3,
+    "ref_high": 33.2,
+    "flag": "H"
+   },
+   {
+    "test_id": "rdw",
+    "printed_name": "RDW-CV",
+    "value": 14.4,
+    "unit": "%",
+    "ref_low": 11.2,
+    "ref_high": 13.5,
+    "flag": "H"
+   },
+   {
+    "test_id": "wbc",
+    "printed_name": "Total Leucocyte Count (TLC)",
+    "value": 3290.0,
+    "unit": "/cumm",
+    "ref_low": 3847.0,
+    "ref_high": 9618.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "neutrophils",
+    "printed_name": "Neutrophils",
+    "value": 28.0,
+    "unit": "%",
+    "ref_low": 38.0,
+    "ref_high": 77.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "lymphocytes",
+    "printed_name": "Lymphocytes",
+    "value": 32.0,
+    "unit": "%",
+    "ref_low": 19.0,
+    "ref_high": 38.0,
+    "flag": ""
+   },
+   {
+    "test_id": "monocytes",
+    "printed_name": "Monocytes",
+    "value": 7.0,
+    "unit": "%",
+    "ref_low": 2.0,
+    "ref_high": 10.0,
+    "flag": ""
+   },
+   {
+    "test_id": "eosinophils",
+    "printed_name": "Eosinophils",
+    "value": 2.0,
+    "unit": "%",
+    "ref_low": 1.0,
+    "ref_high": 6.0,
+    "flag": ""
+   },
+   {
+    "test_id": "basophils",
+    "printed_name": "Basophils",
+    "value": 1.0,
+    "unit": "%",
+    "ref_low": 0.0,
+    "ref_high": 2.0,
+    "flag": ""
+   },
+   {
+    "test_id": "platelets",
+    "printed_name": "Platelet Count (PLT)",
+    "value": 2.87,
+    "unit": "lakhs/cumm",
+    "ref_low": 1.44,
+    "ref_high": 3.94,
+    "flag": ""
+   },
+   {
+    "test_id": "esr",
+    "printed_name": "ESR (Westergren)",
+    "value": 2.0,
+    "unit": "mm/1st hr",
+    "ref_low": 0.0,
+    "ref_high": 14.0,
+    "flag": ""
+   },
+   {
+    "test_id": "bilirubin_total",
+    "printed_name": "Serum Bilirubin Total",
+    "value": 0.25,
+    "unit": "mg/dl",
+    "ref_low": 0.29,
+    "ref_high": 1.15,
+    "flag": "L"
+   },
+   {
+    "test_id": "bilirubin_direct",
+    "printed_name": "Bilirubin - Direct",
+    "value": 0.08,
+    "unit": "mg/dl",
+    "ref_low": 0.0,
+    "ref_high": 0.29,
+    "flag": ""
+   },
+   {
+    "test_id": "bilirubin_indirect",
+    "printed_name": "Bilirubin - Indirect",
+    "value": 0.89,
+    "unit": "mg/dl",
+    "ref_low": 0.1,
+    "ref_high": 0.96,
+    "flag": ""
+   },
+   {
+    "test_id": "ast",
+    "printed_name": "Aspartate Aminotransferase (AST)",
+    "value": 20.0,
+    "unit": "IU/L",
+    "ref_low": 0.0,
+    "ref_high": 48.0,
+    "flag": ""
+   },
+   {
+    "test_id": "alt",
+    "printed_name": "Alanine Aminotransferase (ALT)",
+    "value": 32.0,
+    "unit": "IU/L",
+    "ref_low": 0.0,
+    "ref_high": 48.0,
+    "flag": ""
+   },
+   {
+    "test_id": "alp",
+    "printed_name": "Alkaline Phosphatase (ALP)",
+    "value": 83.0,
+    "unit": "IU/L",
+    "ref_low": 29.0,
+    "ref_high": 115.0,
+    "flag": ""
+   },
+   {
+    "test_id": "ggt",
+    "printed_name": "Gamma Glutamyl Transferase",
+    "value": 9.0,
+    "unit": "IU/L",
+    "ref_low": 0.0,
+    "ref_high": 53.0,
+    "flag": ""
+   },
+   {
+    "test_id": "total_protein",
+    "printed_name": "Serum Total Protein",
+    "value": 5.4,
+    "unit": "gm/dl",
+    "ref_low": 6.2,
+    "ref_high": 8.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "albumin",
+    "printed_name": "Serum Albumin",
+    "value": 4.1,
+    "unit": "gm/dl",
+    "ref_low": 3.4,
+    "ref_high": 5.0,
+    "flag": ""
+   },
+   {
+    "test_id": "globulin",
+    "printed_name": "Globulin",
+    "value": 2.2,
+    "unit": "gm/dl",
+    "ref_low": 1.9,
+    "ref_high": 3.4,
+    "flag": ""
+   },
+   {
+    "test_id": "ag_ratio",
+    "printed_name": "Albumin/Globulin Ratio",
+    "value": 0.85,
+    "unit": "Ratio",
+    "ref_low": 0.96,
+    "ref_high": 2.02,
+    "flag": "L"
+   }
+  ]
+ },
+ "synth_007.pdf": {
+  "meta": {
+   "id": "synth_007",
+   "layout": "L2",
+   "sex": "male",
+   "age": 62,
+   "date": "2026-06-27"
+  },
+  "results": [
+   {
+    "test_id": "total_cholesterol",
+    "printed_name": "Cholesterol, Total",
+    "value": 168.0,
+    "unit": "mg/dl",
+    "ref_low": null,
+    "ref_high": 196.0,
+    "flag": ""
+   },
+   {
+    "test_id": "triglycerides",
+    "printed_name": "Serum Triglycerides",
+    "value": 111.0,
+    "unit": "mg/dl",
+    "ref_low": null,
+    "ref_high": 146.0,
+    "flag": ""
+   },
+   {
+    "test_id": "hdl",
+    "printed_name": "HDL Cholesterol - Direct",
+    "value": 45.0,
+    "unit": "mg/dl",
+    "ref_low": 39.0,
+    "ref_high": null,
+    "flag": ""
+   },
+   {
+    "test_id": "ldl",
+    "printed_name": "LDL Cholesterol (Calculated)",
+    "value": 63.0,
+    "unit": "mg/dl",
+    "ref_low": null,
+    "ref_high": 97.0,
+    "flag": ""
+   },
+   {
+    "test_id": "vldl",
+    "printed_name": "VLDL (Calculated)",
+    "value": 4.0,
+    "unit": "mg/dl",
+    "ref_low": 5.0,
+    "ref_high": 39.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "non_hdl",
+    "printed_name": "Non HDL Cholesterol",
+    "value": 122.0,
+    "unit": "mg/dl",
+    "ref_low": null,
+    "ref_high": 127.0,
+    "flag": ""
+   },
+   {
+    "test_id": "chol_hdl_ratio",
+    "printed_name": "Total Cholesterol / HDL Ratio",
+    "value": 4.5,
+    "unit": "Ratio",
+    "ref_low": null,
+    "ref_high": 4.9,
+    "flag": ""
+   },
+   {
+    "test_id": "t3_total",
+    "printed_name": "Triiodothyronine (T3)",
+    "value": 99.0,
+    "unit": "ng/dl",
+    "ref_low": 79.0,
+    "ref_high": 197.0,
+    "flag": ""
+   },
+   {
+    "test_id": "t4_total",
+    "printed_name": "Thyroxine (T4)",
+    "value": 3.7,
+    "unit": "ug/dl",
+    "ref_low": 5.0,
+    "ref_high": 13.9,
+    "flag": "L"
+   },
+   {
+    "test_id": "tsh",
+    "printed_name": "TSH - Ultrasensitive",
+    "value": 6.22,
+    "unit": "uIU/ml",
+    "ref_low": 0.39,
+    "ref_high": 4.42,
+    "flag": "H"
+   },
+   {
+    "test_id": "urea",
+    "printed_name": "Blood Urea",
+    "value": 33.0,
+    "unit": "mg/dl",
+    "ref_low": 15.0,
+    "ref_high": 44.0,
+    "flag": ""
+   },
+   {
+    "test_id": "bun",
+    "printed_name": "Blood Urea Nitrogen (BUN)",
+    "value": 23.0,
+    "unit": "mg/dl",
+    "ref_low": 6.9,
+    "ref_high": 19.7,
+    "flag": "H"
+   },
+   {
+    "test_id": "creatinine",
+    "printed_name": "Serum Creatinine",
+    "value": 1.0,
+    "unit": "mg/dl",
+    "ref_low": 0.69,
+    "ref_high": 1.28,
+    "flag": ""
+   },
+   {
+    "test_id": "uric_acid",
+    "printed_name": "Serum Uric Acid",
+    "value": 5.0,
+    "unit": "mg/dl",
+    "ref_low": 3.4,
+    "ref_high": 7.1,
+    "flag": ""
+   },
+   {
+    "test_id": "sodium",
+    "printed_name": "Sodium (Na+)",
+    "value": 154.0,
+    "unit": "mEq/L",
+    "ref_low": 133.0,
+    "ref_high": 143.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "potassium",
+    "printed_name": "Potassium (K+)",
+    "value": 4.2,
+    "unit": "mEq/L",
+    "ref_low": 3.4,
+    "ref_high": 5.0,
+    "flag": ""
+   },
+   {
+    "test_id": "chloride",
+    "printed_name": "Chloride (Cl-)",
+    "value": 102.0,
+    "unit": "mEq/L",
+    "ref_low": 96.0,
+    "ref_high": 105.0,
+    "flag": ""
+   },
+   {
+    "test_id": "calcium",
+    "printed_name": "Serum Calcium",
+    "value": 8.9,
+    "unit": "mg/dl",
+    "ref_low": 8.4,
+    "ref_high": 10.3,
+    "flag": ""
+   },
+   {
+    "test_id": "egfr",
+    "printed_name": "eGFR (CKD-EPI)",
+    "value": 116.0,
+    "unit": "ml/min/1.73m2",
+    "ref_low": 88.0,
+    "ref_high": null,
+    "flag": ""
+   }
+  ]
+ },
+ "synth_008.pdf": {
+  "meta": {
+   "id": "synth_008",
+   "layout": "L2",
+   "sex": "male",
+   "age": 78,
+   "date": "2026-11-09"
+  },
+  "results": [
+   {
+    "test_id": "t3_total",
+    "printed_name": "Triiodothyronine (T3)",
+    "value": 251.0,
+    "unit": "ng/dl",
+    "ref_low": 83.0,
+    "ref_high": 206.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "t4_total",
+    "printed_name": "Thyroxine (T4)",
+    "value": 13.2,
+    "unit": "ug/dl",
+    "ref_low": 5.3,
+    "ref_high": 14.6,
+    "flag": ""
+   },
+   {
+    "test_id": "tsh",
+    "printed_name": "TSH - Ultrasensitive",
+    "value": 1.99,
+    "unit": "uIU/ml",
+    "ref_low": 0.41,
+    "ref_high": 4.64,
+    "flag": ""
+   },
+   {
+    "test_id": "hemoglobin",
+    "printed_name": "Haemoglobin (Hb)",
+    "value": 14.3,
+    "unit": "gm/dl",
+    "ref_low": 13.4,
+    "ref_high": 17.5,
+    "flag": ""
+   },
+   {
+    "test_id": "rbc_count",
+    "printed_name": "Total RBC Count",
+    "value": 4.02,
+    "unit": "mill/cumm",
+    "ref_low": 4.64,
+    "ref_high": 5.68,
+    "flag": "L"
+   },
+   {
+    "test_id": "hematocrit",
+    "printed_name": "Packed Cell Volume (PCV)",
+    "value": 43.3,
+    "unit": "%",
+    "ref_low": 41.3,
+    "ref_high": 51.6,
+    "flag": ""
+   },
+   {
+    "test_id": "mcv",
+    "printed_name": "Mean Corpuscular Volume (MCV)",
+    "value": 88.4,
+    "unit": "fl",
+    "ref_low": 85.7,
+    "ref_high": 104.2,
+    "flag": ""
+   },
+   {
+    "test_id": "mch",
+    "printed_name": "Mean Corpuscular Hemoglobin (MCH)",
+    "value": 34.7,
+    "unit": "pg",
+    "ref_low": 27.9,
+    "ref_high": 33.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "mchc",
+    "printed_name": "Mean Corpuscular Hb Concentration",
+    "value": 35.8,
+    "unit": "gm/dl",
+    "ref_low": 32.5,
+    "ref_high": 35.6,
+    "flag": "H"
+   },
+   {
+    "test_id": "rdw",
+    "printed_name": "RDW-CV",
+    "value": 13.5,
+    "unit": "%",
+    "ref_low": 12.0,
+    "ref_high": 14.4,
+    "flag": ""
+   },
+   {
+    "test_id": "wbc",
+    "printed_name": "Total Leucocyte Count (TLC)",
+    "value": 7628.0,
+    "unit": "/cumm",
+    "ref_low": 4129.0,
+    "ref_high": 10321.0,
+    "flag": ""
+   },
+   {
+    "test_id": "neutrophils",
+    "printed_name": "Neutrophils",
+    "value": 74.0,
+    "unit": "%",
+    "ref_low": 41.0,
+    "ref_high": 83.0,
+    "flag": ""
+   },
+   {
+    "test_id": "lymphocytes",
+    "printed_name": "Lymphocytes",
+    "value": 34.0,
+    "unit": "%",
+    "ref_low": 21.0,
+    "ref_high": 41.0,
+    "flag": ""
+   },
+   {
+    "test_id": "monocytes",
+    "printed_name": "Monocytes",
+    "value": 1.0,
+    "unit": "%",
+    "ref_low": 2.0,
+    "ref_high": 10.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "eosinophils",
+    "printed_name": "Eosinophils",
+    "value": 5.0,
+    "unit": "%",
+    "ref_low": 1.0,
+    "ref_high": 6.0,
+    "flag": ""
+   },
+   {
+    "test_id": "basophils",
+    "printed_name": "Basophils",
+    "value": 1.0,
+    "unit": "%",
+    "ref_low": 0.0,
+    "ref_high": 2.0,
+    "flag": ""
+   },
+   {
+    "test_id": "platelets",
+    "printed_name": "Platelet Count (PLT)",
+    "value": 1.0,
+    "unit": "lakhs/cumm",
+    "ref_low": 1.55,
+    "ref_high": 4.23,
+    "flag": "L"
+   },
+   {
+    "test_id": "esr",
+    "printed_name": "ESR (Westergren)",
+    "value": 0.0,
+    "unit": "mm/1st hr",
+    "ref_low": 0.0,
+    "ref_high": 15.0,
+    "flag": ""
+   }
+  ]
+ },
+ "synth_009.pdf": {
+  "meta": {
+   "id": "synth_009",
+   "layout": "L2",
+   "sex": "male",
+   "age": 38,
+   "date": "2026-09-28"
+  },
+  "results": [
+   {
+    "test_id": "urea",
+    "printed_name": "Blood Urea",
+    "value": 20.0,
+    "unit": "mg/dl",
+    "ref_low": 15.0,
+    "ref_high": 44.0,
+    "flag": ""
+   },
+   {
+    "test_id": "bun",
+    "printed_name": "Blood Urea Nitrogen (BUN)",
+    "value": 16.7,
+    "unit": "mg/dl",
+    "ref_low": 6.8,
+    "ref_high": 19.4,
+    "flag": ""
+   },
+   {
+    "test_id": "creatinine",
+    "printed_name": "Serum Creatinine",
+    "value": 0.98,
+    "unit": "mg/dl",
+    "ref_low": 0.68,
+    "ref_high": 1.26,
+    "flag": ""
+   },
+   {
+    "test_id": "uric_acid",
+    "printed_name": "Serum Uric Acid",
+    "value": 6.1,
+    "unit": "mg/dl",
+    "ref_low": 3.4,
+    "ref_high": 7.0,
+    "flag": ""
+   },
+   {
+    "test_id": "sodium",
+    "printed_name": "Sodium (Na+)",
+    "value": 140.0,
+    "unit": "mEq/L",
+    "ref_low": 131.0,
+    "ref_high": 141.0,
+    "flag": ""
+   },
+   {
+    "test_id": "potassium",
+    "printed_name": "Potassium (K+)",
+    "value": 5.5,
+    "unit": "mEq/L",
+    "ref_low": 3.4,
+    "ref_high": 4.9,
+    "flag": "H"
+   },
+   {
+    "test_id": "chloride",
+    "printed_name": "Chloride (Cl-)",
+    "value": 101.0,
+    "unit": "mEq/L",
+    "ref_low": 95.0,
+    "ref_high": 104.0,
+    "flag": ""
+   },
+   {
+    "test_id": "calcium",
+    "printed_name": "Serum Calcium",
+    "value": 10.0,
+    "unit": "mg/dl",
+    "ref_low": 8.2,
+    "ref_high": 10.2,
+    "flag": ""
+   },
+   {
+    "test_id": "egfr",
+    "printed_name": "eGFR (CKD-EPI)",
+    "value": 174.0,
+    "unit": "ml/min/1.73m2",
+    "ref_low": 87.0,
+    "ref_high": null,
+    "flag": ""
+   },
+   {
+    "test_id": "t3_total",
+    "printed_name": "Triiodothyronine (T3)",
+    "value": 129.0,
+    "unit": "ng/dl",
+    "ref_low": 78.0,
+    "ref_high": 194.0,
+    "flag": ""
+   },
+   {
+    "test_id": "t4_total",
+    "printed_name": "Thyroxine (T4)",
+    "value": 7.5,
+    "unit": "ug/dl",
+    "ref_low": 4.9,
+    "ref_high": 13.7,
+    "flag": ""
+   },
+   {
+    "test_id": "tsh",
+    "printed_name": "TSH - Ultrasensitive",
+    "value": 7.43,
+    "unit": "uIU/ml",
+    "ref_low": 0.39,
+    "ref_high": 4.36,
+    "flag": "H"
+   },
+   {
+    "test_id": "bilirubin_total",
+    "printed_name": "Serum Bilirubin Total",
+    "value": 0.8,
+    "unit": "mg/dl",
+    "ref_low": 0.29,
+    "ref_high": 1.16,
+    "flag": ""
+   },
+   {
+    "test_id": "bilirubin_direct",
+    "printed_name": "Bilirubin - Direct",
+    "value": 0.19,
+    "unit": "mg/dl",
+    "ref_low": 0.0,
+    "ref_high": 0.29,
+    "flag": ""
+   },
+   {
+    "test_id": "bilirubin_indirect",
+    "printed_name": "Bilirubin - Indirect",
+    "value": 0.76,
+    "unit": "mg/dl",
+    "ref_low": 0.1,
+    "ref_high": 0.97,
+    "flag": ""
+   },
+   {
+    "test_id": "ast",
+    "printed_name": "Aspartate Aminotransferase (AST)",
+    "value": 9.0,
+    "unit": "IU/L",
+    "ref_low": 0.0,
+    "ref_high": 48.0,
+    "flag": ""
+   },
+   {
+    "test_id": "alt",
+    "printed_name": "Alanine Aminotransferase (ALT)",
+    "value": 20.0,
+    "unit": "IU/L",
+    "ref_low": 0.0,
+    "ref_high": 48.0,
+    "flag": ""
+   },
+   {
+    "test_id": "alp",
+    "printed_name": "Alkaline Phosphatase (ALP)",
+    "value": 70.0,
+    "unit": "IU/L",
+    "ref_low": 29.0,
+    "ref_high": 116.0,
+    "flag": ""
+   },
+   {
+    "test_id": "ggt",
+    "printed_name": "Gamma Glutamyl Transferase",
+    "value": 41.0,
+    "unit": "IU/L",
+    "ref_low": 0.0,
+    "ref_high": 53.0,
+    "flag": ""
+   },
+   {
+    "test_id": "total_protein",
+    "printed_name": "Serum Total Protein",
+    "value": 6.8,
+    "unit": "gm/dl",
+    "ref_low": 6.2,
+    "ref_high": 8.0,
+    "flag": ""
+   },
+   {
+    "test_id": "albumin",
+    "printed_name": "Serum Albumin",
+    "value": 4.7,
+    "unit": "gm/dl",
+    "ref_low": 3.4,
+    "ref_high": 5.0,
+    "flag": ""
+   },
+   {
+    "test_id": "globulin",
+    "printed_name": "Globulin",
+    "value": 3.3,
+    "unit": "gm/dl",
+    "ref_low": 1.9,
+    "ref_high": 3.4,
+    "flag": ""
+   },
+   {
+    "test_id": "ag_ratio",
+    "printed_name": "Albumin/Globulin Ratio",
+    "value": 1.17,
+    "unit": "Ratio",
+    "ref_low": 0.97,
+    "ref_high": 2.04,
+    "flag": ""
+   }
+  ]
+ },
+ "synth_010.pdf": {
+  "meta": {
+   "id": "synth_010",
+   "layout": "L2",
+   "sex": "female",
+   "age": 34,
+   "date": "2026-10-07"
+  },
+  "results": [
+   {
+    "test_id": "glucose_fasting",
+    "printed_name": "Fasting Plasma Glucose",
+    "value": 75.0,
+    "unit": "mg/dl",
+    "ref_low": 68.0,
+    "ref_high": 96.0,
+    "flag": ""
+   },
+   {
+    "test_id": "glucose_pp",
+    "printed_name": "Post Prandial Blood Sugar",
+    "value": 116.0,
+    "unit": "mg/dl",
+    "ref_low": 68.0,
+    "ref_high": 135.0,
+    "flag": ""
+   },
+   {
+    "test_id": "hba1c",
+    "printed_name": "Glycated Hemoglobin (HbA1c)",
+    "value": 5.3,
+    "unit": "%",
+    "ref_low": 3.9,
+    "ref_high": 5.4,
+    "flag": ""
+   },
+   {
+    "test_id": "vitamin_d",
+    "printed_name": "25-OH Vitamin D Total",
+    "value": 21.3,
+    "unit": "ng/ml",
+    "ref_low": 29.2,
+    "ref_high": 97.2,
+    "flag": "L"
+   },
+   {
+    "test_id": "vitamin_b12",
+    "printed_name": "Vitamin B12 (Cyanocobalamin)",
+    "value": 177.0,
+    "unit": "pg/ml",
+    "ref_low": 194.0,
+    "ref_high": 875.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "iron",
+    "printed_name": "Iron",
+    "value": 66.0,
+    "unit": "ug/dl",
+    "ref_low": 49.0,
+    "ref_high": 165.0,
+    "flag": ""
+   },
+   {
+    "test_id": "ferritin",
+    "printed_name": "Serum Ferritin",
+    "value": 132.0,
+    "unit": "ng/ml",
+    "ref_low": 15.0,
+    "ref_high": 146.0,
+    "flag": ""
+   },
+   {
+    "test_id": "tibc",
+    "printed_name": "Total Iron Binding Capacity",
+    "value": 355.0,
+    "unit": "ug/dl",
+    "ref_low": 243.0,
+    "ref_high": 437.0,
+    "flag": ""
+   },
+   {
+    "test_id": "transferrin_saturation",
+    "printed_name": "% Transferrin Saturation",
+    "value": 41.0,
+    "unit": "%",
+    "ref_low": 19.0,
+    "ref_high": 49.0,
+    "flag": ""
+   },
+   {
+    "test_id": "crp",
+    "printed_name": "C-Reactive Protein (CRP)",
+    "value": 0.0,
+    "unit": "mg/L",
+    "ref_low": 0.0,
+    "ref_high": 4.9,
+    "flag": ""
+   }
+  ]
+ },
+ "synth_011.pdf": {
+  "meta": {
+   "id": "synth_011",
+   "layout": "L2",
+   "sex": "female",
+   "age": 33,
+   "date": "2026-08-07"
+  },
+  "results": [
+   {
+    "test_id": "hemoglobin",
+    "printed_name": "Haemoglobin (Hb)",
+    "value": 16.2,
+    "unit": "gm/dl",
+    "ref_low": 12.5,
+    "ref_high": 15.6,
+    "flag": "H"
+   },
+   {
+    "test_id": "rbc_count",
+    "printed_name": "Total RBC Count",
+    "value": 4.09,
+    "unit": "mill/cumm",
+    "ref_low": 3.95,
+    "ref_high": 4.99,
+    "flag": ""
+   },
+   {
+    "test_id": "hematocrit",
+    "printed_name": "Packed Cell Volume (PCV)",
+    "value": 41.4,
+    "unit": "%",
+    "ref_low": 37.4,
+    "ref_high": 47.8,
+    "flag": ""
+   },
+   {
+    "test_id": "mcv",
+    "printed_name": "Mean Corpuscular Volume (MCV)",
+    "value": 67.1,
+    "unit": "fl",
+    "ref_low": 86.3,
+    "ref_high": 105.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "mch",
+    "printed_name": "Mean Corpuscular Hemoglobin (MCH)",
+    "value": 27.7,
+    "unit": "pg",
+    "ref_low": 28.1,
+    "ref_high": 33.3,
+    "flag": "L"
+   },
+   {
+    "test_id": "mchc",
+    "printed_name": "Mean Corpuscular Hb Concentration",
+    "value": 36.9,
+    "unit": "gm/dl",
+    "ref_low": 32.8,
+    "ref_high": 35.9,
+    "flag": "H"
+   },
+   {
+    "test_id": "rdw",
+    "printed_name": "RDW-CV",
+    "value": 12.0,
+    "unit": "%",
+    "ref_low": 12.1,
+    "ref_high": 14.6,
+    "flag": "L"
+   },
+   {
+    "test_id": "wbc",
+    "printed_name": "Total Leucocyte Count (TLC)",
+    "value": 12809.0,
+    "unit": "/cumm",
+    "ref_low": 4159.0,
+    "ref_high": 10397.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "neutrophils",
+    "printed_name": "Neutrophils",
+    "value": 60.0,
+    "unit": "%",
+    "ref_low": 42.0,
+    "ref_high": 83.0,
+    "flag": ""
+   },
+   {
+    "test_id": "lymphocytes",
+    "printed_name": "Lymphocytes",
+    "value": 33.0,
+    "unit": "%",
+    "ref_low": 21.0,
+    "ref_high": 42.0,
+    "flag": ""
+   },
+   {
+    "test_id": "monocytes",
+    "printed_name": "Monocytes",
+    "value": 5.0,
+    "unit": "%",
+    "ref_low": 2.0,
+    "ref_high": 10.0,
+    "flag": ""
+   },
+   {
+    "test_id": "eosinophils",
+    "printed_name": "Eosinophils",
+    "value": 1.0,
+    "unit": "%",
+    "ref_low": 1.0,
+    "ref_high": 6.0,
+    "flag": ""
+   },
+   {
+    "test_id": "basophils",
+    "printed_name": "Basophils",
+    "value": 0.0,
+    "unit": "%",
+    "ref_low": 0.0,
+    "ref_high": 2.0,
+    "flag": ""
+   },
+   {
+    "test_id": "platelets",
+    "printed_name": "Platelet Count (PLT)",
+    "value": 2.18,
+    "unit": "lakhs/cumm",
+    "ref_low": 1.56,
+    "ref_high": 4.26,
+    "flag": ""
+   },
+   {
+    "test_id": "esr",
+    "printed_name": "ESR (Westergren)",
+    "value": 5.0,
+    "unit": "mm/1st hr",
+    "ref_low": 0.0,
+    "ref_high": 21.0,
+    "flag": ""
+   },
+   {
+    "test_id": "vitamin_d",
+    "printed_name": "25-OH Vitamin D Total",
+    "value": 43.1,
+    "unit": "ng/ml",
+    "ref_low": 31.2,
+    "ref_high": 104.0,
+    "flag": ""
+   },
+   {
+    "test_id": "vitamin_b12",
+    "printed_name": "Vitamin B12 (Cyanocobalamin)",
+    "value": 612.0,
+    "unit": "pg/ml",
+    "ref_low": 208.0,
+    "ref_high": 936.0,
+    "flag": ""
+   },
+   {
+    "test_id": "iron",
+    "printed_name": "Iron",
+    "value": 109.0,
+    "unit": "ug/dl",
+    "ref_low": 52.0,
+    "ref_high": 177.0,
+    "flag": ""
+   },
+   {
+    "test_id": "ferritin",
+    "printed_name": "Serum Ferritin",
+    "value": 35.0,
+    "unit": "ng/ml",
+    "ref_low": 16.0,
+    "ref_high": 156.0,
+    "flag": ""
+   },
+   {
+    "test_id": "tibc",
+    "printed_name": "Total Iron Binding Capacity",
+    "value": 418.0,
+    "unit": "ug/dl",
+    "ref_low": 260.0,
+    "ref_high": 468.0,
+    "flag": ""
+   },
+   {
+    "test_id": "transferrin_saturation",
+    "printed_name": "% Transferrin Saturation",
+    "value": 18.0,
+    "unit": "%",
+    "ref_low": 21.0,
+    "ref_high": 52.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "crp",
+    "printed_name": "C-Reactive Protein (CRP)",
+    "value": 2.2,
+    "unit": "mg/L",
+    "ref_low": 0.0,
+    "ref_high": 5.2,
+    "flag": ""
+   },
+   {
+    "test_id": "urea",
+    "printed_name": "Blood Urea",
+    "value": 22.0,
+    "unit": "mg/dl",
+    "ref_low": 16.0,
+    "ref_high": 47.0,
+    "flag": ""
+   },
+   {
+    "test_id": "bun",
+    "printed_name": "Blood Urea Nitrogen (BUN)",
+    "value": 15.7,
+    "unit": "mg/dl",
+    "ref_low": 7.3,
+    "ref_high": 20.8,
+    "flag": ""
+   },
+   {
+    "test_id": "creatinine",
+    "printed_name": "Serum Creatinine",
+    "value": 0.7,
+    "unit": "mg/dl",
+    "ref_low": 0.62,
+    "ref_high": 1.14,
+    "flag": ""
+   },
+   {
+    "test_id": "uric_acid",
+    "printed_name": "Serum Uric Acid",
+    "value": 2.3,
+    "unit": "mg/dl",
+    "ref_low": 2.7,
+    "ref_high": 6.2,
+    "flag": "L"
+   },
+   {
+    "test_id": "sodium",
+    "printed_name": "Sodium (Na+)",
+    "value": 151.0,
+    "unit": "mEq/L",
+    "ref_low": 140.0,
+    "ref_high": 151.0,
+    "flag": ""
+   },
+   {
+    "test_id": "potassium",
+    "printed_name": "Potassium (K+)",
+    "value": 4.3,
+    "unit": "mEq/L",
+    "ref_low": 3.6,
+    "ref_high": 5.3,
+    "flag": ""
+   },
+   {
+    "test_id": "chloride",
+    "printed_name": "Chloride (Cl-)",
+    "value": 104.0,
+    "unit": "mEq/L",
+    "ref_low": 102.0,
+    "ref_high": 111.0,
+    "flag": ""
+   },
+   {
+    "test_id": "calcium",
+    "printed_name": "Serum Calcium",
+    "value": 10.3,
+    "unit": "mg/dl",
+    "ref_low": 8.8,
+    "ref_high": 10.9,
+    "flag": ""
+   },
+   {
+    "test_id": "egfr",
+    "printed_name": "eGFR (CKD-EPI)",
+    "value": 103.0,
+    "unit": "ml/min/1.73m2",
+    "ref_low": 94.0,
+    "ref_high": null,
+    "flag": ""
+   },
+   {
+    "test_id": "total_cholesterol",
+    "printed_name": "Cholesterol, Total",
+    "value": 222.0,
+    "unit": "mg/dl",
+    "ref_low": null,
+    "ref_high": 207.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "triglycerides",
+    "printed_name": "Serum Triglycerides",
+    "value": 133.0,
+    "unit": "mg/dl",
+    "ref_low": null,
+    "ref_high": 155.0,
+    "flag": ""
+   },
+   {
+    "test_id": "hdl",
+    "printed_name": "HDL Cholesterol - Direct",
+    "value": 78.0,
+    "unit": "mg/dl",
+    "ref_low": 52.0,
+    "ref_high": null,
+    "flag": ""
+   },
+   {
+    "test_id": "ldl",
+    "printed_name": "LDL Cholesterol (Calculated)",
+    "value": 83.0,
+    "unit": "mg/dl",
+    "ref_low": null,
+    "ref_high": 103.0,
+    "flag": ""
+   },
+   {
+    "test_id": "vldl",
+    "printed_name": "VLDL (Calculated)",
+    "value": 31.0,
+    "unit": "mg/dl",
+    "ref_low": 5.0,
+    "ref_high": 42.0,
+    "flag": ""
+   },
+   {
+    "test_id": "non_hdl",
+    "printed_name": "Non HDL Cholesterol",
+    "value": 177.0,
+    "unit": "mg/dl",
+    "ref_low": null,
+    "ref_high": 134.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "chol_hdl_ratio",
+    "printed_name": "Total Cholesterol / HDL Ratio",
+    "value": 6.5,
+    "unit": "Ratio",
+    "ref_low": null,
+    "ref_high": 5.2,
+    "flag": "H"
+   }
+  ]
+ },
+ "synth_012.pdf": {
+  "meta": {
+   "id": "synth_012",
+   "layout": "L3",
+   "sex": "female",
+   "age": 66,
+   "date": "2026-08-20"
+  },
+  "results": [
+   {
+    "test_id": "hemoglobin",
+    "printed_name": "Hemoglobin",
+    "value": 13.3,
+    "unit": "gm/dl",
+    "ref_low": 11.8,
+    "ref_high": 14.7,
+    "flag": ""
+   },
+   {
+    "test_id": "rbc_count",
+    "printed_name": "RBC Count",
+    "value": 4.27,
+    "unit": "mill/cumm",
+    "ref_low": 3.72,
+    "ref_high": 4.7,
+    "flag": ""
+   },
+   {
+    "test_id": "hematocrit",
+    "printed_name": "Hematocrit",
+    "value": 37.5,
+    "unit": "%",
+    "ref_low": 35.3,
+    "ref_high": 45.1,
+    "flag": ""
+   },
+   {
+    "test_id": "mcv",
+    "printed_name": "MCV",
+    "value": 104.5,
+    "unit": "fl",
+    "ref_low": 81.3,
+    "ref_high": 99.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "mch",
+    "printed_name": "MCH",
+    "value": 29.0,
+    "unit": "pg",
+    "ref_low": 26.5,
+    "ref_high": 31.4,
+    "flag": ""
+   },
+   {
+    "test_id": "mchc",
+    "printed_name": "MCHC",
+    "value": 34.1,
+    "unit": "gm/dl",
+    "ref_low": 30.9,
+    "ref_high": 33.8,
+    "flag": "H"
+   },
+   {
+    "test_id": "rdw",
+    "printed_name": "RDW",
+    "value": 8.3,
+    "unit": "%",
+    "ref_low": 11.4,
+    "ref_high": 13.7,
+    "flag": "L"
+   },
+   {
+    "test_id": "wbc",
+    "printed_name": "WBC Count",
+    "value": 9036.0,
+    "unit": "/cumm",
+    "ref_low": 3919.0,
+    "ref_high": 9798.0,
+    "flag": ""
+   },
+   {
+    "test_id": "neutrophils",
+    "printed_name": "Neutrophils",
+    "value": 108.0,
+    "unit": "%",
+    "ref_low": 39.0,
+    "ref_high": 78.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "lymphocytes",
+    "printed_name": "Lymphocytes",
+    "value": 35.0,
+    "unit": "%",
+    "ref_low": 20.0,
+    "ref_high": 39.0,
+    "flag": ""
+   },
+   {
+    "test_id": "monocytes",
+    "printed_name": "Monocytes",
+    "value": 3.0,
+    "unit": "%",
+    "ref_low": 2.0,
+    "ref_high": 10.0,
+    "flag": ""
+   },
+   {
+    "test_id": "eosinophils",
+    "printed_name": "Eosinophils",
+    "value": 2.0,
+    "unit": "%",
+    "ref_low": 1.0,
+    "ref_high": 6.0,
+    "flag": ""
+   },
+   {
+    "test_id": "basophils",
+    "printed_name": "Basophils",
+    "value": 1.0,
+    "unit": "%",
+    "ref_low": 0.0,
+    "ref_high": 2.0,
+    "flag": ""
+   },
+   {
+    "test_id": "platelets",
+    "printed_name": "Platelet Count",
+    "value": 3.4,
+    "unit": "lakhs/cumm",
+    "ref_low": 1.47,
+    "ref_high": 4.02,
+    "flag": ""
+   },
+   {
+    "test_id": "esr",
+    "printed_name": "ESR",
+    "value": 15.0,
+    "unit": "mm/1st hr",
+    "ref_low": 0.0,
+    "ref_high": 20.0,
+    "flag": ""
+   },
+   {
+    "test_id": "t3_total",
+    "printed_name": "T3 Total",
+    "value": 53.0,
+    "unit": "ng/dl",
+    "ref_low": 78.0,
+    "ref_high": 196.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "t4_total",
+    "printed_name": "T4 Total",
+    "value": 11.0,
+    "unit": "ug/dl",
+    "ref_low": 5.0,
+    "ref_high": 13.8,
+    "flag": ""
+   },
+   {
+    "test_id": "tsh",
+    "printed_name": "TSH",
+    "value": 5.84,
+    "unit": "uIU/ml",
+    "ref_low": 0.39,
+    "ref_high": 4.41,
+    "flag": "H"
+   },
+   {
+    "test_id": "bilirubin_total",
+    "printed_name": "Bilirubin Total",
+    "value": 0.72,
+    "unit": "mg/dl",
+    "ref_low": 0.29,
+    "ref_high": 1.18,
+    "flag": ""
+   },
+   {
+    "test_id": "bilirubin_direct",
+    "printed_name": "Bilirubin Direct",
+    "value": 0.17,
+    "unit": "mg/dl",
+    "ref_low": 0.0,
+    "ref_high": 0.29,
+    "flag": ""
+   },
+   {
+    "test_id": "bilirubin_indirect",
+    "printed_name": "Bilirubin Indirect",
+    "value": 0.47,
+    "unit": "mg/dl",
+    "ref_low": 0.1,
+    "ref_high": 0.98,
+    "flag": ""
+   },
+   {
+    "test_id": "ast",
+    "printed_name": "SGOT (AST)",
+    "value": 51.0,
+    "unit": "IU/L",
+    "ref_low": 0.0,
+    "ref_high": 34.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "alt",
+    "printed_name": "SGPT (ALT)",
+    "value": 17.0,
+    "unit": "IU/L",
+    "ref_low": 0.0,
+    "ref_high": 34.0,
+    "flag": ""
+   },
+   {
+    "test_id": "alp",
+    "printed_name": "Alkaline Phosphatase",
+    "value": 51.0,
+    "unit": "IU/L",
+    "ref_low": 29.0,
+    "ref_high": 118.0,
+    "flag": ""
+   },
+   {
+    "test_id": "ggt",
+    "printed_name": "GGT",
+    "value": 7.0,
+    "unit": "IU/L",
+    "ref_low": 0.0,
+    "ref_high": 37.0,
+    "flag": ""
+   },
+   {
+    "test_id": "total_protein",
+    "printed_name": "Total Protein",
+    "value": 4.8,
+    "unit": "gm/dl",
+    "ref_low": 6.3,
+    "ref_high": 8.1,
+    "flag": "L"
+   },
+   {
+    "test_id": "albumin",
+    "printed_name": "Albumin",
+    "value": 6.0,
+    "unit": "gm/dl",
+    "ref_low": 3.4,
+    "ref_high": 5.1,
+    "flag": "H"
+   },
+   {
+    "test_id": "globulin",
+    "printed_name": "Globulin",
+    "value": 3.3,
+    "unit": "gm/dl",
+    "ref_low": 2.0,
+    "ref_high": 3.4,
+    "flag": ""
+   },
+   {
+    "test_id": "ag_ratio",
+    "printed_name": "A/G Ratio",
+    "value": 2.37,
+    "unit": "Ratio",
+    "ref_low": 0.98,
+    "ref_high": 2.06,
+    "flag": "H"
+   }
+  ]
+ },
+ "synth_013.pdf": {
+  "meta": {
+   "id": "synth_013",
+   "layout": "L3",
+   "sex": "male",
+   "age": 66,
+   "date": "2026-05-24"
+  },
+  "results": [
+   {
+    "test_id": "vitamin_d",
+    "printed_name": "Vitamin D (25-OH)",
+    "value": 57.9,
+    "unit": "ng/ml",
+    "ref_low": 29.5,
+    "ref_high": 98.4,
+    "flag": ""
+   },
+   {
+    "test_id": "vitamin_b12",
+    "printed_name": "Vitamin B12",
+    "value": 382.0,
+    "unit": "pg/ml",
+    "ref_low": 197.0,
+    "ref_high": 885.0,
+    "flag": ""
+   },
+   {
+    "test_id": "iron",
+    "printed_name": "Serum Iron",
+    "value": 212.0,
+    "unit": "ug/dl",
+    "ref_low": 64.0,
+    "ref_high": 172.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "ferritin",
+    "printed_name": "Ferritin",
+    "value": 701.0,
+    "unit": "ng/ml",
+    "ref_low": 30.0,
+    "ref_high": 393.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "tibc",
+    "printed_name": "TIBC",
+    "value": 322.0,
+    "unit": "ug/dl",
+    "ref_low": 246.0,
+    "ref_high": 443.0,
+    "flag": ""
+   },
+   {
+    "test_id": "transferrin_saturation",
+    "printed_name": "Transferrin Saturation",
+    "value": 47.0,
+    "unit": "%",
+    "ref_low": 20.0,
+    "ref_high": 49.0,
+    "flag": ""
+   },
+   {
+    "test_id": "crp",
+    "printed_name": "CRP",
+    "value": 1.4,
+    "unit": "mg/L",
+    "ref_low": 0.0,
+    "ref_high": 4.9,
+    "flag": ""
+   },
+   {
+    "test_id": "t3_total",
+    "printed_name": "T3 Total",
+    "value": 155.0,
+    "unit": "ng/dl",
+    "ref_low": 79.0,
+    "ref_high": 197.0,
+    "flag": ""
+   },
+   {
+    "test_id": "t4_total",
+    "printed_name": "T4 Total",
+    "value": 6.7,
+    "unit": "ug/dl",
+    "ref_low": 5.0,
+    "ref_high": 13.9,
+    "flag": ""
+   },
+   {
+    "test_id": "tsh",
+    "printed_name": "TSH",
+    "value": 3.5,
+    "unit": "uIU/ml",
+    "ref_low": 0.39,
+    "ref_high": 4.43,
+    "flag": ""
+   },
+   {
+    "test_id": "hemoglobin",
+    "printed_name": "Hemoglobin",
+    "value": 16.3,
+    "unit": "gm/dl",
+    "ref_low": 12.8,
+    "ref_high": 16.7,
+    "flag": ""
+   },
+   {
+    "test_id": "rbc_count",
+    "printed_name": "RBC Count",
+    "value": 3.78,
+    "unit": "mill/cumm",
+    "ref_low": 4.43,
+    "ref_high": 5.41,
+    "flag": "L"
+   },
+   {
+    "test_id": "hematocrit",
+    "printed_name": "Hematocrit",
+    "value": 34.8,
+    "unit": "%",
+    "ref_low": 39.3,
+    "ref_high": 49.2,
+    "flag": "L"
+   },
+   {
+    "test_id": "mcv",
+    "printed_name": "MCV",
+    "value": 93.2,
+    "unit": "fl",
+    "ref_low": 81.6,
+    "ref_high": 99.3,
+    "flag": ""
+   },
+   {
+    "test_id": "mch",
+    "printed_name": "MCH",
+    "value": 29.0,
+    "unit": "pg",
+    "ref_low": 26.6,
+    "ref_high": 31.5,
+    "flag": ""
+   },
+   {
+    "test_id": "mchc",
+    "printed_name": "MCHC",
+    "value": 32.9,
+    "unit": "gm/dl",
+    "ref_low": 31.0,
+    "ref_high": 33.9,
+    "flag": ""
+   },
+   {
+    "test_id": "rdw",
+    "printed_name": "RDW",
+    "value": 15.8,
+    "unit": "%",
+    "ref_low": 11.4,
+    "ref_high": 13.8,
+    "flag": "H"
+   },
+   {
+    "test_id": "wbc",
+    "printed_name": "WBC Count",
+    "value": 5108.0,
+    "unit": "/cumm",
+    "ref_low": 3934.0,
+    "ref_high": 9835.0,
+    "flag": ""
+   },
+   {
+    "test_id": "neutrophils",
+    "printed_name": "Neutrophils",
+    "value": 64.0,
+    "unit": "%",
+    "ref_low": 39.0,
+    "ref_high": 79.0,
+    "flag": ""
+   },
+   {
+    "test_id": "lymphocytes",
+    "printed_name": "Lymphocytes",
+    "value": 49.0,
+    "unit": "%",
+    "ref_low": 20.0,
+    "ref_high": 39.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "monocytes",
+    "printed_name": "Monocytes",
+    "value": 2.0,
+    "unit": "%",
+    "ref_low": 2.0,
+    "ref_high": 10.0,
+    "flag": ""
+   },
+   {
+    "test_id": "eosinophils",
+    "printed_name": "Eosinophils",
+    "value": 9.0,
+    "unit": "%",
+    "ref_low": 1.0,
+    "ref_high": 6.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "basophils",
+    "printed_name": "Basophils",
+    "value": 1.0,
+    "unit": "%",
+    "ref_low": 0.0,
+    "ref_high": 2.0,
+    "flag": ""
+   },
+   {
+    "test_id": "platelets",
+    "printed_name": "Platelet Count",
+    "value": 1.25,
+    "unit": "lakhs/cumm",
+    "ref_low": 1.48,
+    "ref_high": 4.03,
+    "flag": "L"
+   },
+   {
+    "test_id": "esr",
+    "printed_name": "ESR",
+    "value": 4.0,
+    "unit": "mm/1st hr",
+    "ref_low": 0.0,
+    "ref_high": 15.0,
+    "flag": ""
+   },
+   {
+    "test_id": "total_cholesterol",
+    "printed_name": "Total Cholesterol",
+    "value": 148.0,
+    "unit": "mg/dl",
+    "ref_low": null,
+    "ref_high": 196.0,
+    "flag": ""
+   },
+   {
+    "test_id": "triglycerides",
+    "printed_name": "Triglycerides",
+    "value": 168.0,
+    "unit": "mg/dl",
+    "ref_low": null,
+    "ref_high": 147.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "hdl",
+    "printed_name": "HDL Cholesterol",
+    "value": 57.0,
+    "unit": "mg/dl",
+    "ref_low": 39.0,
+    "ref_high": null,
+    "flag": ""
+   },
+   {
+    "test_id": "ldl",
+    "printed_name": "LDL Cholesterol",
+    "value": 54.0,
+    "unit": "mg/dl",
+    "ref_low": null,
+    "ref_high": 97.0,
+    "flag": ""
+   },
+   {
+    "test_id": "vldl",
+    "printed_name": "VLDL Cholesterol",
+    "value": 64.0,
+    "unit": "mg/dl",
+    "ref_low": 5.0,
+    "ref_high": 39.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "non_hdl",
+    "printed_name": "Non-HDL Cholesterol",
+    "value": 81.0,
+    "unit": "mg/dl",
+    "ref_low": null,
+    "ref_high": 127.0,
+    "flag": ""
+   },
+   {
+    "test_id": "chol_hdl_ratio",
+    "printed_name": "Chol/HDL Ratio",
+    "value": 4.6,
+    "unit": "Ratio",
+    "ref_low": null,
+    "ref_high": 4.9,
+    "flag": ""
+   }
+  ]
+ },
+ "synth_014.pdf": {
+  "meta": {
+   "id": "synth_014",
+   "layout": "L3",
+   "sex": "female",
+   "age": 45,
+   "date": "2026-09-27"
+  },
+  "results": [
+   {
+    "test_id": "hemoglobin",
+    "printed_name": "Hemoglobin",
+    "value": 14.6,
+    "unit": "gm/dl",
+    "ref_low": 11.9,
+    "ref_high": 14.9,
+    "flag": ""
+   },
+   {
+    "test_id": "rbc_count",
+    "printed_name": "RBC Count",
+    "value": 4.03,
+    "unit": "mill/cumm",
+    "ref_low": 3.77,
+    "ref_high": 4.76,
+    "flag": ""
+   },
+   {
+    "test_id": "hematocrit",
+    "printed_name": "Hematocrit",
+    "value": 32.2,
+    "unit": "%",
+    "ref_low": 35.7,
+    "ref_high": 45.6,
+    "flag": "L"
+   },
+   {
+    "test_id": "mcv",
+    "printed_name": "MCV",
+    "value": 90.1,
+    "unit": "fl",
+    "ref_low": 82.3,
+    "ref_high": 100.1,
+    "flag": ""
+   },
+   {
+    "test_id": "mch",
+    "printed_name": "MCH",
+    "value": 28.0,
+    "unit": "pg",
+    "ref_low": 26.8,
+    "ref_high": 31.7,
+    "flag": ""
+   },
+   {
+    "test_id": "mchc",
+    "printed_name": "MCHC",
+    "value": 27.8,
+    "unit": "gm/dl",
+    "ref_low": 31.2,
+    "ref_high": 34.2,
+    "flag": "L"
+   },
+   {
+    "test_id": "rdw",
+    "printed_name": "RDW",
+    "value": 12.6,
+    "unit": "%",
+    "ref_low": 11.5,
+    "ref_high": 13.9,
+    "flag": ""
+   },
+   {
+    "test_id": "wbc",
+    "printed_name": "WBC Count",
+    "value": 9051.0,
+    "unit": "/cumm",
+    "ref_low": 3965.0,
+    "ref_high": 9913.0,
+    "flag": ""
+   },
+   {
+    "test_id": "neutrophils",
+    "printed_name": "Neutrophils",
+    "value": 49.0,
+    "unit": "%",
+    "ref_low": 40.0,
+    "ref_high": 79.0,
+    "flag": ""
+   },
+   {
+    "test_id": "lymphocytes",
+    "printed_name": "Lymphocytes",
+    "value": 25.0,
+    "unit": "%",
+    "ref_low": 20.0,
+    "ref_high": 40.0,
+    "flag": ""
+   },
+   {
+    "test_id": "monocytes",
+    "printed_name": "Monocytes",
+    "value": 12.0,
+    "unit": "%",
+    "ref_low": 2.0,
+    "ref_high": 10.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "eosinophils",
+    "printed_name": "Eosinophils",
+    "value": 5.0,
+    "unit": "%",
+    "ref_low": 1.0,
+    "ref_high": 6.0,
+    "flag": ""
+   },
+   {
+    "test_id": "basophils",
+    "printed_name": "Basophils",
+    "value": 1.0,
+    "unit": "%",
+    "ref_low": 0.0,
+    "ref_high": 2.0,
+    "flag": ""
+   },
+   {
+    "test_id": "platelets",
+    "printed_name": "Platelet Count",
+    "value": 3.5,
+    "unit": "lakhs/cumm",
+    "ref_low": 1.49,
+    "ref_high": 4.06,
+    "flag": ""
+   },
+   {
+    "test_id": "esr",
+    "printed_name": "ESR",
+    "value": 0.0,
+    "unit": "mm/1st hr",
+    "ref_low": 0.0,
+    "ref_high": 20.0,
+    "flag": ""
+   },
+   {
+    "test_id": "total_cholesterol",
+    "printed_name": "Total Cholesterol",
+    "value": 108.0,
+    "unit": "mg/dl",
+    "ref_low": null,
+    "ref_high": 197.0,
+    "flag": ""
+   },
+   {
+    "test_id": "triglycerides",
+    "printed_name": "Triglycerides",
+    "value": 120.0,
+    "unit": "mg/dl",
+    "ref_low": null,
+    "ref_high": 148.0,
+    "flag": ""
+   },
+   {
+    "test_id": "hdl",
+    "printed_name": "HDL Cholesterol",
+    "value": 74.0,
+    "unit": "mg/dl",
+    "ref_low": 50.0,
+    "ref_high": null,
+    "flag": ""
+   },
+   {
+    "test_id": "ldl",
+    "printed_name": "LDL Cholesterol",
+    "value": 77.0,
+    "unit": "mg/dl",
+    "ref_low": null,
+    "ref_high": 98.0,
+    "flag": ""
+   },
+   {
+    "test_id": "vldl",
+    "printed_name": "VLDL Cholesterol",
+    "value": 14.0,
+    "unit": "mg/dl",
+    "ref_low": 5.0,
+    "ref_high": 40.0,
+    "flag": ""
+   },
+   {
+    "test_id": "non_hdl",
+    "printed_name": "Non-HDL Cholesterol",
+    "value": 97.0,
+    "unit": "mg/dl",
+    "ref_low": null,
+    "ref_high": 128.0,
+    "flag": ""
+   },
+   {
+    "test_id": "chol_hdl_ratio",
+    "printed_name": "Chol/HDL Ratio",
+    "value": 7.3,
+    "unit": "Ratio",
+    "ref_low": null,
+    "ref_high": 5.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "glucose_fasting",
+    "printed_name": "Glucose Fasting",
+    "value": 111.0,
+    "unit": "mg/dl",
+    "ref_low": 69.0,
+    "ref_high": 98.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "glucose_pp",
+    "printed_name": "Glucose PP",
+    "value": 46.0,
+    "unit": "mg/dl",
+    "ref_low": 69.0,
+    "ref_high": 138.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "hba1c",
+    "printed_name": "HbA1c",
+    "value": 4.4,
+    "unit": "%",
+    "ref_low": 4.0,
+    "ref_high": 5.6,
+    "flag": ""
+   }
+  ]
+ },
+ "synth_015.pdf": {
+  "meta": {
+   "id": "synth_015",
+   "layout": "L3",
+   "sex": "male",
+   "age": 61,
+   "date": "2026-08-18"
+  },
+  "results": [
+   {
+    "test_id": "hemoglobin",
+    "printed_name": "Hemoglobin",
+    "value": 15.9,
+    "unit": "gm/dl",
+    "ref_low": 13.0,
+    "ref_high": 16.9,
+    "flag": ""
+   },
+   {
+    "test_id": "rbc_count",
+    "printed_name": "RBC Count",
+    "value": 4.85,
+    "unit": "mill/cumm",
+    "ref_low": 4.48,
+    "ref_high": 5.48,
+    "flag": ""
+   },
+   {
+    "test_id": "hematocrit",
+    "printed_name": "Hematocrit",
+    "value": 54.4,
+    "unit": "%",
+    "ref_low": 39.9,
+    "ref_high": 49.8,
+    "flag": "H"
+   },
+   {
+    "test_id": "mcv",
+    "printed_name": "MCV",
+    "value": 92.1,
+    "unit": "fl",
+    "ref_low": 82.7,
+    "ref_high": 100.6,
+    "flag": ""
+   },
+   {
+    "test_id": "mch",
+    "printed_name": "MCH",
+    "value": 32.8,
+    "unit": "pg",
+    "ref_low": 26.9,
+    "ref_high": 31.9,
+    "flag": "H"
+   },
+   {
+    "test_id": "mchc",
+    "printed_name": "MCHC",
+    "value": 32.9,
+    "unit": "gm/dl",
+    "ref_low": 31.4,
+    "ref_high": 34.4,
+    "flag": ""
+   },
+   {
+    "test_id": "rdw",
+    "printed_name": "RDW",
+    "value": 13.0,
+    "unit": "%",
+    "ref_low": 11.6,
+    "ref_high": 14.0,
+    "flag": ""
+   },
+   {
+    "test_id": "wbc",
+    "printed_name": "WBC Count",
+    "value": 8615.0,
+    "unit": "/cumm",
+    "ref_low": 3986.0,
+    "ref_high": 9965.0,
+    "flag": ""
+   },
+   {
+    "test_id": "neutrophils",
+    "printed_name": "Neutrophils",
+    "value": 57.0,
+    "unit": "%",
+    "ref_low": 40.0,
+    "ref_high": 80.0,
+    "flag": ""
+   },
+   {
+    "test_id": "lymphocytes",
+    "printed_name": "Lymphocytes",
+    "value": 16.0,
+    "unit": "%",
+    "ref_low": 20.0,
+    "ref_high": 40.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "monocytes",
+    "printed_name": "Monocytes",
+    "value": 8.0,
+    "unit": "%",
+    "ref_low": 2.0,
+    "ref_high": 10.0,
+    "flag": ""
+   },
+   {
+    "test_id": "eosinophils",
+    "printed_name": "Eosinophils",
+    "value": 4.0,
+    "unit": "%",
+    "ref_low": 1.0,
+    "ref_high": 6.0,
+    "flag": ""
+   },
+   {
+    "test_id": "basophils",
+    "printed_name": "Basophils",
+    "value": 0.0,
+    "unit": "%",
+    "ref_low": 0.0,
+    "ref_high": 2.0,
+    "flag": ""
+   },
+   {
+    "test_id": "platelets",
+    "printed_name": "Platelet Count",
+    "value": 2.41,
+    "unit": "lakhs/cumm",
+    "ref_low": 1.49,
+    "ref_high": 4.09,
+    "flag": ""
+   },
+   {
+    "test_id": "esr",
+    "printed_name": "ESR",
+    "value": 2.0,
+    "unit": "mm/1st hr",
+    "ref_low": 0.0,
+    "ref_high": 15.0,
+    "flag": ""
+   },
+   {
+    "test_id": "bilirubin_total",
+    "printed_name": "Bilirubin Total",
+    "value": 0.95,
+    "unit": "mg/dl",
+    "ref_low": 0.3,
+    "ref_high": 1.2,
+    "flag": ""
+   },
+   {
+    "test_id": "bilirubin_direct",
+    "printed_name": "Bilirubin Direct",
+    "value": 0.01,
+    "unit": "mg/dl",
+    "ref_low": 0.0,
+    "ref_high": 0.3,
+    "flag": ""
+   },
+   {
+    "test_id": "bilirubin_indirect",
+    "printed_name": "Bilirubin Indirect",
+    "value": 0.69,
+    "unit": "mg/dl",
+    "ref_low": 0.1,
+    "ref_high": 1.0,
+    "flag": ""
+   },
+   {
+    "test_id": "ast",
+    "printed_name": "SGOT (AST)",
+    "value": 0.0,
+    "unit": "IU/L",
+    "ref_low": 0.0,
+    "ref_high": 50.0,
+    "flag": ""
+   },
+   {
+    "test_id": "alt",
+    "printed_name": "SGPT (ALT)",
+    "value": 17.0,
+    "unit": "IU/L",
+    "ref_low": 0.0,
+    "ref_high": 50.0,
+    "flag": ""
+   },
+   {
+    "test_id": "alp",
+    "printed_name": "Alkaline Phosphatase",
+    "value": 96.0,
+    "unit": "IU/L",
+    "ref_low": 30.0,
+    "ref_high": 120.0,
+    "flag": ""
+   },
+   {
+    "test_id": "ggt",
+    "printed_name": "GGT",
+    "value": 37.0,
+    "unit": "IU/L",
+    "ref_low": 0.0,
+    "ref_high": 55.0,
+    "flag": ""
+   },
+   {
+    "test_id": "total_protein",
+    "printed_name": "Total Protein",
+    "value": 9.8,
+    "unit": "gm/dl",
+    "ref_low": 6.4,
+    "ref_high": 8.3,
+    "flag": "H"
+   },
+   {
+    "test_id": "albumin",
+    "printed_name": "Albumin",
+    "value": 4.0,
+    "unit": "gm/dl",
+    "ref_low": 3.5,
+    "ref_high": 5.2,
+    "flag": ""
+   },
+   {
+    "test_id": "globulin",
+    "printed_name": "Globulin",
+    "value": 2.9,
+    "unit": "gm/dl",
+    "ref_low": 2.0,
+    "ref_high": 3.5,
+    "flag": ""
+   },
+   {
+    "test_id": "ag_ratio",
+    "printed_name": "A/G Ratio",
+    "value": 1.51,
+    "unit": "Ratio",
+    "ref_low": 1.0,
+    "ref_high": 2.09,
+    "flag": ""
+   },
+   {
+    "test_id": "urea",
+    "printed_name": "Urea",
+    "value": 71.0,
+    "unit": "mg/dl",
+    "ref_low": 15.0,
+    "ref_high": 45.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "bun",
+    "printed_name": "BUN",
+    "value": 14.5,
+    "unit": "mg/dl",
+    "ref_low": 7.0,
+    "ref_high": 19.9,
+    "flag": ""
+   },
+   {
+    "test_id": "creatinine",
+    "printed_name": "Creatinine",
+    "value": 0.87,
+    "unit": "mg/dl",
+    "ref_low": 0.7,
+    "ref_high": 1.3,
+    "flag": ""
+   },
+   {
+    "test_id": "uric_acid",
+    "printed_name": "Uric Acid",
+    "value": 4.5,
+    "unit": "mg/dl",
+    "ref_low": 3.5,
+    "ref_high": 7.2,
+    "flag": ""
+   },
+   {
+    "test_id": "sodium",
+    "printed_name": "Sodium",
+    "value": 141.0,
+    "unit": "mEq/L",
+    "ref_low": 135.0,
+    "ref_high": 144.0,
+    "flag": ""
+   },
+   {
+    "test_id": "potassium",
+    "printed_name": "Potassium",
+    "value": 5.7,
+    "unit": "mEq/L",
+    "ref_low": 3.5,
+    "ref_high": 5.1,
+    "flag": "H"
+   },
+   {
+    "test_id": "chloride",
+    "printed_name": "Chloride",
+    "value": 105.0,
+    "unit": "mEq/L",
+    "ref_low": 98.0,
+    "ref_high": 107.0,
+    "flag": ""
+   },
+   {
+    "test_id": "calcium",
+    "printed_name": "Calcium",
+    "value": 12.0,
+    "unit": "mg/dl",
+    "ref_low": 8.5,
+    "ref_high": 10.5,
+    "flag": "H"
+   },
+   {
+    "test_id": "egfr",
+    "printed_name": "eGFR",
+    "value": 62.0,
+    "unit": "ml/min/1.73m2",
+    "ref_low": 90.0,
+    "ref_high": null,
+    "flag": "L"
+   }
+  ]
+ },
+ "synth_016.pdf": {
+  "meta": {
+   "id": "synth_016",
+   "layout": "L3",
+   "sex": "male",
+   "age": 35,
+   "date": "2026-02-01"
+  },
+  "results": [
+   {
+    "test_id": "t3_total",
+    "printed_name": "T3 Total",
+    "value": 106.0,
+    "unit": "ng/dl",
+    "ref_low": 79.0,
+    "ref_high": 198.0,
+    "flag": ""
+   },
+   {
+    "test_id": "t4_total",
+    "printed_name": "T4 Total",
+    "value": 6.6,
+    "unit": "ug/dl",
+    "ref_low": 5.0,
+    "ref_high": 14.0,
+    "flag": ""
+   },
+   {
+    "test_id": "tsh",
+    "printed_name": "TSH",
+    "value": 7.01,
+    "unit": "uIU/ml",
+    "ref_low": 0.4,
+    "ref_high": 4.46,
+    "flag": "H"
+   },
+   {
+    "test_id": "bilirubin_total",
+    "printed_name": "Bilirubin Total",
+    "value": 0.6,
+    "unit": "mg/dl",
+    "ref_low": 0.3,
+    "ref_high": 1.19,
+    "flag": ""
+   },
+   {
+    "test_id": "bilirubin_direct",
+    "printed_name": "Bilirubin Direct",
+    "value": 0.1,
+    "unit": "mg/dl",
+    "ref_low": 0.0,
+    "ref_high": 0.3,
+    "flag": ""
+   },
+   {
+    "test_id": "bilirubin_indirect",
+    "printed_name": "Bilirubin Indirect",
+    "value": 0.82,
+    "unit": "mg/dl",
+    "ref_low": 0.1,
+    "ref_high": 0.99,
+    "flag": ""
+   },
+   {
+    "test_id": "ast",
+    "printed_name": "SGOT (AST)",
+    "value": 41.0,
+    "unit": "IU/L",
+    "ref_low": 0.0,
+    "ref_high": 50.0,
+    "flag": ""
+   },
+   {
+    "test_id": "alt",
+    "printed_name": "SGPT (ALT)",
+    "value": 35.0,
+    "unit": "IU/L",
+    "ref_low": 0.0,
+    "ref_high": 50.0,
+    "flag": ""
+   },
+   {
+    "test_id": "alp",
+    "printed_name": "Alkaline Phosphatase",
+    "value": 153.0,
+    "unit": "IU/L",
+    "ref_low": 30.0,
+    "ref_high": 119.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "ggt",
+    "printed_name": "GGT",
+    "value": 24.0,
+    "unit": "IU/L",
+    "ref_low": 0.0,
+    "ref_high": 54.0,
+    "flag": ""
+   },
+   {
+    "test_id": "total_protein",
+    "printed_name": "Total Protein",
+    "value": 6.7,
+    "unit": "gm/dl",
+    "ref_low": 6.3,
+    "ref_high": 8.2,
+    "flag": ""
+   },
+   {
+    "test_id": "albumin",
+    "printed_name": "Albumin",
+    "value": 4.5,
+    "unit": "gm/dl",
+    "ref_low": 3.5,
+    "ref_high": 5.1,
+    "flag": ""
+   },
+   {
+    "test_id": "globulin",
+    "printed_name": "Globulin",
+    "value": 1.8,
+    "unit": "gm/dl",
+    "ref_low": 2.0,
+    "ref_high": 3.5,
+    "flag": "L"
+   },
+   {
+    "test_id": "ag_ratio",
+    "printed_name": "A/G Ratio",
+    "value": 1.38,
+    "unit": "Ratio",
+    "ref_low": 0.99,
+    "ref_high": 2.08,
+    "flag": ""
+   },
+   {
+    "test_id": "total_cholesterol",
+    "printed_name": "Total Cholesterol",
+    "value": 147.0,
+    "unit": "mg/dl",
+    "ref_low": null,
+    "ref_high": 197.0,
+    "flag": ""
+   },
+   {
+    "test_id": "triglycerides",
+    "printed_name": "Triglycerides",
+    "value": 95.0,
+    "unit": "mg/dl",
+    "ref_low": null,
+    "ref_high": 148.0,
+    "flag": ""
+   },
+   {
+    "test_id": "hdl",
+    "printed_name": "HDL Cholesterol",
+    "value": 33.0,
+    "unit": "mg/dl",
+    "ref_low": 40.0,
+    "ref_high": null,
+    "flag": "L"
+   },
+   {
+    "test_id": "ldl",
+    "printed_name": "LDL Cholesterol",
+    "value": 57.0,
+    "unit": "mg/dl",
+    "ref_low": null,
+    "ref_high": 98.0,
+    "flag": ""
+   },
+   {
+    "test_id": "vldl",
+    "printed_name": "VLDL Cholesterol",
+    "value": 4.0,
+    "unit": "mg/dl",
+    "ref_low": 5.0,
+    "ref_high": 40.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "non_hdl",
+    "printed_name": "Non-HDL Cholesterol",
+    "value": 91.0,
+    "unit": "mg/dl",
+    "ref_low": null,
+    "ref_high": 128.0,
+    "flag": ""
+   },
+   {
+    "test_id": "chol_hdl_ratio",
+    "printed_name": "Chol/HDL Ratio",
+    "value": 5.7,
+    "unit": "Ratio",
+    "ref_low": null,
+    "ref_high": 5.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "urea",
+    "printed_name": "Urea",
+    "value": 24.0,
+    "unit": "mg/dl",
+    "ref_low": 15.0,
+    "ref_high": 45.0,
+    "flag": ""
+   },
+   {
+    "test_id": "bun",
+    "printed_name": "BUN",
+    "value": 18.4,
+    "unit": "mg/dl",
+    "ref_low": 6.9,
+    "ref_high": 19.8,
+    "flag": ""
+   },
+   {
+    "test_id": "creatinine",
+    "printed_name": "Creatinine",
+    "value": 0.49,
+    "unit": "mg/dl",
+    "ref_low": 0.69,
+    "ref_high": 1.29,
+    "flag": "L"
+   },
+   {
+    "test_id": "uric_acid",
+    "printed_name": "Uric Acid",
+    "value": 5.6,
+    "unit": "mg/dl",
+    "ref_low": 3.5,
+    "ref_high": 7.1,
+    "flag": ""
+   },
+   {
+    "test_id": "sodium",
+    "printed_name": "Sodium",
+    "value": 141.0,
+    "unit": "mEq/L",
+    "ref_low": 134.0,
+    "ref_high": 144.0,
+    "flag": ""
+   },
+   {
+    "test_id": "potassium",
+    "printed_name": "Potassium",
+    "value": 4.3,
+    "unit": "mEq/L",
+    "ref_low": 3.5,
+    "ref_high": 5.0,
+    "flag": ""
+   },
+   {
+    "test_id": "chloride",
+    "printed_name": "Chloride",
+    "value": 108.0,
+    "unit": "mEq/L",
+    "ref_low": 97.0,
+    "ref_high": 106.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "calcium",
+    "printed_name": "Calcium",
+    "value": 7.8,
+    "unit": "mg/dl",
+    "ref_low": 8.4,
+    "ref_high": 10.4,
+    "flag": "L"
+   },
+   {
+    "test_id": "egfr",
+    "printed_name": "eGFR",
+    "value": 181.0,
+    "unit": "ml/min/1.73m2",
+    "ref_low": 89.0,
+    "ref_high": null,
+    "flag": ""
+   }
+  ]
+ },
+ "synth_017.pdf": {
+  "meta": {
+   "id": "synth_017",
+   "layout": "L3",
+   "sex": "male",
+   "age": 28,
+   "date": "2026-05-21"
+  },
+  "results": [
+   {
+    "test_id": "glucose_fasting",
+    "printed_name": "Glucose Fasting",
+    "value": 83.0,
+    "unit": "mg/dl",
+    "ref_low": 71.0,
+    "ref_high": 100.0,
+    "flag": ""
+   },
+   {
+    "test_id": "glucose_pp",
+    "printed_name": "Glucose PP",
+    "value": 105.0,
+    "unit": "mg/dl",
+    "ref_low": 71.0,
+    "ref_high": 141.0,
+    "flag": ""
+   },
+   {
+    "test_id": "hba1c",
+    "printed_name": "HbA1c",
+    "value": 3.0,
+    "unit": "%",
+    "ref_low": 4.0,
+    "ref_high": 5.7,
+    "flag": "L"
+   },
+   {
+    "test_id": "urea",
+    "printed_name": "Urea",
+    "value": 35.0,
+    "unit": "mg/dl",
+    "ref_low": 15.0,
+    "ref_high": 46.0,
+    "flag": ""
+   },
+   {
+    "test_id": "bun",
+    "printed_name": "BUN",
+    "value": 13.9,
+    "unit": "mg/dl",
+    "ref_low": 7.1,
+    "ref_high": 20.2,
+    "flag": ""
+   },
+   {
+    "test_id": "creatinine",
+    "printed_name": "Creatinine",
+    "value": 0.97,
+    "unit": "mg/dl",
+    "ref_low": 0.71,
+    "ref_high": 1.31,
+    "flag": ""
+   },
+   {
+    "test_id": "uric_acid",
+    "printed_name": "Uric Acid",
+    "value": 4.1,
+    "unit": "mg/dl",
+    "ref_low": 3.5,
+    "ref_high": 7.3,
+    "flag": ""
+   },
+   {
+    "test_id": "sodium",
+    "printed_name": "Sodium",
+    "value": 137.0,
+    "unit": "mEq/L",
+    "ref_low": 137.0,
+    "ref_high": 147.0,
+    "flag": ""
+   },
+   {
+    "test_id": "potassium",
+    "printed_name": "Potassium",
+    "value": 4.0,
+    "unit": "mEq/L",
+    "ref_low": 3.5,
+    "ref_high": 5.2,
+    "flag": ""
+   },
+   {
+    "test_id": "chloride",
+    "printed_name": "Chloride",
+    "value": 100.0,
+    "unit": "mEq/L",
+    "ref_low": 99.0,
+    "ref_high": 108.0,
+    "flag": ""
+   },
+   {
+    "test_id": "calcium",
+    "printed_name": "Calcium",
+    "value": 10.2,
+    "unit": "mg/dl",
+    "ref_low": 8.6,
+    "ref_high": 10.6,
+    "flag": ""
+   },
+   {
+    "test_id": "egfr",
+    "printed_name": "eGFR",
+    "value": 112.0,
+    "unit": "ml/min/1.73m2",
+    "ref_low": 91.0,
+    "ref_high": null,
+    "flag": ""
+   },
+   {
+    "test_id": "t3_total",
+    "printed_name": "T3 Total",
+    "value": 60.0,
+    "unit": "ng/dl",
+    "ref_low": 81.0,
+    "ref_high": 202.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "t4_total",
+    "printed_name": "T4 Total",
+    "value": 10.9,
+    "unit": "ug/dl",
+    "ref_low": 5.2,
+    "ref_high": 14.3,
+    "flag": ""
+   },
+   {
+    "test_id": "tsh",
+    "printed_name": "TSH",
+    "value": 4.0,
+    "unit": "uIU/ml",
+    "ref_low": 0.4,
+    "ref_high": 4.55,
+    "flag": ""
+   }
+  ]
+ },
+ "synth_018.pdf": {
+  "meta": {
+   "id": "synth_018",
+   "layout": "lipid_bands",
+   "sex": "male",
+   "age": 75,
+   "date": "2026-11-07"
+  },
+  "results": [
+   {
+    "test_id": "hemoglobin",
+    "printed_name": "Haemoglobin (Hb)",
+    "value": 18.1,
+    "unit": "g/dL",
+    "ref_low": 13.4,
+    "ref_high": 17.5,
+    "flag": "H"
+   },
+   {
+    "test_id": "rbc_count",
+    "printed_name": "Total RBC Count",
+    "value": 4.75,
+    "unit": "10^6/\u00b5L",
+    "ref_low": 4.62,
+    "ref_high": 5.65,
+    "flag": ""
+   },
+   {
+    "test_id": "hematocrit",
+    "printed_name": "Packed Cell Volume (PCV)",
+    "value": 45.8,
+    "unit": "%",
+    "ref_low": 41.1,
+    "ref_high": 51.4,
+    "flag": ""
+   },
+   {
+    "test_id": "mcv",
+    "printed_name": "Mean Corpuscular Volume (MCV)",
+    "value": 97.1,
+    "unit": "fL",
+    "ref_low": 85.3,
+    "ref_high": 103.8,
+    "flag": ""
+   },
+   {
+    "test_id": "mch",
+    "printed_name": "Mean Corpuscular Hemoglobin (MCH)",
+    "value": 31.4,
+    "unit": "pg",
+    "ref_low": 27.7,
+    "ref_high": 32.9,
+    "flag": ""
+   },
+   {
+    "test_id": "mchc",
+    "printed_name": "Mean Corpuscular Hb Concentration",
+    "value": 33.1,
+    "unit": "g/dL",
+    "ref_low": 32.4,
+    "ref_high": 35.4,
+    "flag": ""
+   },
+   {
+    "test_id": "rdw",
+    "printed_name": "RDW-CV",
+    "value": 12.9,
+    "unit": "%",
+    "ref_low": 11.9,
+    "ref_high": 14.4,
+    "flag": ""
+   },
+   {
+    "test_id": "wbc",
+    "printed_name": "Total Leucocyte Count (TLC)",
+    "value": 3.65,
+    "unit": "10^3/\u00b5L",
+    "ref_low": 4.11,
+    "ref_high": 10.27,
+    "flag": "L"
+   },
+   {
+    "test_id": "neutrophils",
+    "printed_name": "Neutrophils",
+    "value": 51.0,
+    "unit": "%",
+    "ref_low": 41.0,
+    "ref_high": 82.0,
+    "flag": ""
+   },
+   {
+    "test_id": "lymphocytes",
+    "printed_name": "Lymphocytes",
+    "value": 35.0,
+    "unit": "%",
+    "ref_low": 21.0,
+    "ref_high": 41.0,
+    "flag": ""
+   },
+   {
+    "test_id": "monocytes",
+    "printed_name": "Monocytes",
+    "value": 7.0,
+    "unit": "%",
+    "ref_low": 2.0,
+    "ref_high": 10.0,
+    "flag": ""
+   },
+   {
+    "test_id": "eosinophils",
+    "printed_name": "Eosinophils",
+    "value": 2.0,
+    "unit": "%",
+    "ref_low": 1.0,
+    "ref_high": 6.0,
+    "flag": ""
+   },
+   {
+    "test_id": "basophils",
+    "printed_name": "Basophils",
+    "value": 0.0,
+    "unit": "%",
+    "ref_low": 0.0,
+    "ref_high": 2.0,
+    "flag": ""
+   },
+   {
+    "test_id": "platelets",
+    "printed_name": "Platelet Count (PLT)",
+    "value": 210.0,
+    "unit": "10^3/\u00b5L",
+    "ref_low": 154.0,
+    "ref_high": 421.0,
+    "flag": ""
+   },
+   {
+    "test_id": "esr",
+    "printed_name": "ESR (Westergren)",
+    "value": 10.0,
+    "unit": "mm/hr",
+    "ref_low": 0.0,
+    "ref_high": 15.0,
+    "flag": ""
+   },
+   {
+    "test_id": "glucose_fasting",
+    "printed_name": "Fasting Plasma Glucose",
+    "value": 74.0,
+    "unit": "mg/dL",
+    "ref_low": 72.0,
+    "ref_high": 102.0,
+    "flag": ""
+   },
+   {
+    "test_id": "glucose_pp",
+    "printed_name": "Post Prandial Blood Sugar",
+    "value": 64.0,
+    "unit": "mg/dL",
+    "ref_low": 72.0,
+    "ref_high": 143.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "hba1c",
+    "printed_name": "Glycated Hemoglobin (HbA1c)",
+    "value": 5.1,
+    "unit": "%",
+    "ref_low": 4.1,
+    "ref_high": 5.8,
+    "flag": ""
+   },
+   {
+    "test_id": "total_cholesterol",
+    "printed_name": "Cholesterol, Total",
+    "value": 294.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 200.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "triglycerides",
+    "printed_name": "Serum Triglycerides",
+    "value": 119.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 150.0,
+    "flag": ""
+   },
+   {
+    "test_id": "hdl",
+    "printed_name": "HDL Cholesterol - Direct",
+    "value": 63.0,
+    "unit": "mg/dL",
+    "ref_low": 40.0,
+    "ref_high": null,
+    "flag": ""
+   },
+   {
+    "test_id": "ldl",
+    "printed_name": "LDL Cholesterol (Calculated)",
+    "value": 67.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 100.0,
+    "flag": ""
+   },
+   {
+    "test_id": "vldl",
+    "printed_name": "VLDL (Calculated)",
+    "value": 51.0,
+    "unit": "mg/dL",
+    "ref_low": 5.0,
+    "ref_high": 41.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "non_hdl",
+    "printed_name": "Non HDL Cholesterol",
+    "value": 190.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 133.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "chol_hdl_ratio",
+    "printed_name": "Total Cholesterol / HDL Ratio",
+    "value": 4.2,
+    "unit": "",
+    "ref_low": null,
+    "ref_high": 5.1,
+    "flag": ""
+   },
+   {
+    "test_id": "t3_total",
+    "printed_name": "Triiodothyronine (T3)",
+    "value": 57.0,
+    "unit": "ng/dL",
+    "ref_low": 82.0,
+    "ref_high": 205.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "t4_total",
+    "printed_name": "Thyroxine (T4)",
+    "value": 9.4,
+    "unit": "\u00b5g/dL",
+    "ref_low": 5.2,
+    "ref_high": 14.5,
+    "flag": ""
+   },
+   {
+    "test_id": "tsh",
+    "printed_name": "TSH - Ultrasensitive",
+    "value": 0.28,
+    "unit": "\u00b5IU/mL",
+    "ref_low": 0.41,
+    "ref_high": 4.62,
+    "flag": "L"
+   }
+  ]
+ },
+ "synth_019.pdf": {
+  "meta": {
+   "id": "synth_019",
+   "layout": "lipid_bands",
+   "sex": "male",
+   "age": 64,
+   "date": "2026-04-10"
+  },
+  "results": [
+   {
+    "test_id": "urea",
+    "printed_name": "Blood Urea",
+    "value": 13.0,
+    "unit": "mg/dL",
+    "ref_low": 15.0,
+    "ref_high": 44.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "bun",
+    "printed_name": "Blood Urea Nitrogen (BUN)",
+    "value": 18.5,
+    "unit": "mg/dL",
+    "ref_low": 6.8,
+    "ref_high": 19.5,
+    "flag": ""
+   },
+   {
+    "test_id": "creatinine",
+    "printed_name": "Serum Creatinine",
+    "value": 0.55,
+    "unit": "mg/dL",
+    "ref_low": 0.68,
+    "ref_high": 1.27,
+    "flag": "L"
+   },
+   {
+    "test_id": "uric_acid",
+    "printed_name": "Serum Uric Acid",
+    "value": 6.2,
+    "unit": "mg/dL",
+    "ref_low": 3.4,
+    "ref_high": 7.0,
+    "flag": ""
+   },
+   {
+    "test_id": "sodium",
+    "printed_name": "Sodium (Na+)",
+    "value": 150.0,
+    "unit": "mmol/L",
+    "ref_low": 131.0,
+    "ref_high": 141.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "potassium",
+    "printed_name": "Potassium (K+)",
+    "value": 4.7,
+    "unit": "mmol/L",
+    "ref_low": 3.4,
+    "ref_high": 5.0,
+    "flag": ""
+   },
+   {
+    "test_id": "chloride",
+    "printed_name": "Chloride (Cl-)",
+    "value": 115.0,
+    "unit": "mmol/L",
+    "ref_low": 95.0,
+    "ref_high": 104.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "calcium",
+    "printed_name": "Serum Calcium",
+    "value": 11.1,
+    "unit": "mg/dL",
+    "ref_low": 8.3,
+    "ref_high": 10.2,
+    "flag": "H"
+   },
+   {
+    "test_id": "egfr",
+    "printed_name": "eGFR (CKD-EPI)",
+    "value": 126.0,
+    "unit": "mL/min/1.73m\u00b2",
+    "ref_low": 88.0,
+    "ref_high": null,
+    "flag": ""
+   },
+   {
+    "test_id": "total_cholesterol",
+    "printed_name": "Cholesterol, Total",
+    "value": 268.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 200.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "triglycerides",
+    "printed_name": "Serum Triglycerides",
+    "value": 210.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 150.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "hdl",
+    "printed_name": "HDL Cholesterol - Direct",
+    "value": 63.0,
+    "unit": "mg/dL",
+    "ref_low": 40.0,
+    "ref_high": null,
+    "flag": ""
+   },
+   {
+    "test_id": "ldl",
+    "printed_name": "LDL Cholesterol (Calculated)",
+    "value": 65.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 100.0,
+    "flag": ""
+   },
+   {
+    "test_id": "vldl",
+    "printed_name": "VLDL (Calculated)",
+    "value": 20.0,
+    "unit": "mg/dL",
+    "ref_low": 5.0,
+    "ref_high": 39.0,
+    "flag": ""
+   },
+   {
+    "test_id": "non_hdl",
+    "printed_name": "Non HDL Cholesterol",
+    "value": 70.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 126.0,
+    "flag": ""
+   },
+   {
+    "test_id": "chol_hdl_ratio",
+    "printed_name": "Total Cholesterol / HDL Ratio",
+    "value": 2.6,
+    "unit": "",
+    "ref_low": null,
+    "ref_high": 4.9,
+    "flag": ""
+   }
+  ]
+ },
+ "synth_020.pdf": {
+  "meta": {
+   "id": "synth_020",
+   "layout": "lipid_bands",
+   "sex": "female",
+   "age": 52,
+   "date": "2026-01-01"
+  },
+  "results": [
+   {
+    "test_id": "total_cholesterol",
+    "printed_name": "Cholesterol, Total",
+    "value": 115.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 200.0,
+    "flag": ""
+   },
+   {
+    "test_id": "triglycerides",
+    "printed_name": "Serum Triglycerides",
+    "value": 126.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 150.0,
+    "flag": ""
+   },
+   {
+    "test_id": "hdl",
+    "printed_name": "HDL Cholesterol - Direct",
+    "value": 58.0,
+    "unit": "mg/dL",
+    "ref_low": 50.0,
+    "ref_high": null,
+    "flag": ""
+   },
+   {
+    "test_id": "ldl",
+    "printed_name": "LDL Cholesterol (Calculated)",
+    "value": 89.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 100.0,
+    "flag": ""
+   },
+   {
+    "test_id": "vldl",
+    "printed_name": "VLDL (Calculated)",
+    "value": 50.0,
+    "unit": "mg/dL",
+    "ref_low": 5.0,
+    "ref_high": 41.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "non_hdl",
+    "printed_name": "Non HDL Cholesterol",
+    "value": 105.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 131.0,
+    "flag": ""
+   },
+   {
+    "test_id": "chol_hdl_ratio",
+    "printed_name": "Total Cholesterol / HDL Ratio",
+    "value": 2.9,
+    "unit": "",
+    "ref_low": null,
+    "ref_high": 5.1,
+    "flag": ""
+   },
+   {
+    "test_id": "bilirubin_total",
+    "printed_name": "Serum Bilirubin Total",
+    "value": 1.5,
+    "unit": "mg/dL",
+    "ref_low": 0.3,
+    "ref_high": 1.22,
+    "flag": "H"
+   },
+   {
+    "test_id": "bilirubin_direct",
+    "printed_name": "Bilirubin - Direct",
+    "value": 0.16,
+    "unit": "mg/dL",
+    "ref_low": 0.0,
+    "ref_high": 0.3,
+    "flag": ""
+   },
+   {
+    "test_id": "bilirubin_indirect",
+    "printed_name": "Bilirubin - Indirect",
+    "value": 1.36,
+    "unit": "mg/dL",
+    "ref_low": 0.1,
+    "ref_high": 1.01,
+    "flag": "H"
+   },
+   {
+    "test_id": "ast",
+    "printed_name": "Aspartate Aminotransferase (AST)",
+    "value": 66.0,
+    "unit": "U/L",
+    "ref_low": 0.0,
+    "ref_high": 35.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "alt",
+    "printed_name": "Alanine Aminotransferase (ALT)",
+    "value": 6.0,
+    "unit": "U/L",
+    "ref_low": 0.0,
+    "ref_high": 35.0,
+    "flag": ""
+   },
+   {
+    "test_id": "alp",
+    "printed_name": "Alkaline Phosphatase (ALP)",
+    "value": 46.0,
+    "unit": "U/L",
+    "ref_low": 30.0,
+    "ref_high": 122.0,
+    "flag": ""
+   },
+   {
+    "test_id": "ggt",
+    "printed_name": "Gamma Glutamyl Transferase",
+    "value": 34.0,
+    "unit": "U/L",
+    "ref_low": 0.0,
+    "ref_high": 38.0,
+    "flag": ""
+   },
+   {
+    "test_id": "total_protein",
+    "printed_name": "Serum Total Protein",
+    "value": 7.7,
+    "unit": "g/dL",
+    "ref_low": 6.5,
+    "ref_high": 8.4,
+    "flag": ""
+   },
+   {
+    "test_id": "albumin",
+    "printed_name": "Serum Albumin",
+    "value": 3.9,
+    "unit": "g/dL",
+    "ref_low": 3.5,
+    "ref_high": 5.3,
+    "flag": ""
+   },
+   {
+    "test_id": "globulin",
+    "printed_name": "Globulin",
+    "value": 2.3,
+    "unit": "g/dL",
+    "ref_low": 2.0,
+    "ref_high": 3.5,
+    "flag": ""
+   },
+   {
+    "test_id": "ag_ratio",
+    "printed_name": "Albumin/Globulin Ratio",
+    "value": 2.59,
+    "unit": "",
+    "ref_low": 1.01,
+    "ref_high": 2.13,
+    "flag": "H"
+   }
+  ]
+ },
+ "synth_021.pdf": {
+  "meta": {
+   "id": "synth_021",
+   "layout": "lipid_bands",
+   "sex": "female",
+   "age": 73,
+   "date": "2026-04-06"
+  },
+  "results": [
+   {
+    "test_id": "total_cholesterol",
+    "printed_name": "Cholesterol, Total",
+    "value": 157.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 200.0,
+    "flag": ""
+   },
+   {
+    "test_id": "triglycerides",
+    "printed_name": "Serum Triglycerides",
+    "value": 90.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 150.0,
+    "flag": ""
+   },
+   {
+    "test_id": "hdl",
+    "printed_name": "HDL Cholesterol - Direct",
+    "value": 100.0,
+    "unit": "mg/dL",
+    "ref_low": 50.0,
+    "ref_high": null,
+    "flag": ""
+   },
+   {
+    "test_id": "ldl",
+    "printed_name": "LDL Cholesterol (Calculated)",
+    "value": 61.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 100.0,
+    "flag": ""
+   },
+   {
+    "test_id": "vldl",
+    "printed_name": "VLDL (Calculated)",
+    "value": 34.0,
+    "unit": "mg/dL",
+    "ref_low": 5.0,
+    "ref_high": 40.0,
+    "flag": ""
+   },
+   {
+    "test_id": "non_hdl",
+    "printed_name": "Non HDL Cholesterol",
+    "value": 161.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 131.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "chol_hdl_ratio",
+    "printed_name": "Total Cholesterol / HDL Ratio",
+    "value": 2.9,
+    "unit": "",
+    "ref_low": null,
+    "ref_high": 5.1,
+    "flag": ""
+   },
+   {
+    "test_id": "vitamin_d",
+    "printed_name": "25-OH Vitamin D Total",
+    "value": 64.0,
+    "unit": "ng/mL",
+    "ref_low": 30.4,
+    "ref_high": 101.2,
+    "flag": ""
+   },
+   {
+    "test_id": "vitamin_b12",
+    "printed_name": "Vitamin B12 (Cyanocobalamin)",
+    "value": 138.0,
+    "unit": "pg/mL",
+    "ref_low": 202.0,
+    "ref_high": 911.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "iron",
+    "printed_name": "Iron",
+    "value": 125.0,
+    "unit": "\u00b5g/dL",
+    "ref_low": 51.0,
+    "ref_high": 172.0,
+    "flag": ""
+   },
+   {
+    "test_id": "ferritin",
+    "printed_name": "Serum Ferritin",
+    "value": 125.0,
+    "unit": "ng/mL",
+    "ref_low": 15.0,
+    "ref_high": 152.0,
+    "flag": ""
+   },
+   {
+    "test_id": "tibc",
+    "printed_name": "Total Iron Binding Capacity",
+    "value": 272.0,
+    "unit": "\u00b5g/dL",
+    "ref_low": 253.0,
+    "ref_high": 455.0,
+    "flag": ""
+   },
+   {
+    "test_id": "transferrin_saturation",
+    "printed_name": "% Transferrin Saturation",
+    "value": 45.0,
+    "unit": "%",
+    "ref_low": 20.0,
+    "ref_high": 51.0,
+    "flag": ""
+   },
+   {
+    "test_id": "crp",
+    "printed_name": "C-Reactive Protein (CRP)",
+    "value": 0.0,
+    "unit": "mg/L",
+    "ref_low": 0.0,
+    "ref_high": 5.1,
+    "flag": ""
+   }
+  ]
+ },
+ "synth_022.pdf": {
+  "meta": {
+   "id": "synth_022",
+   "layout": "lipid_bands",
+   "sex": "female",
+   "age": 45,
+   "date": "2026-07-22"
+  },
+  "results": [
+   {
+    "test_id": "total_cholesterol",
+    "printed_name": "Cholesterol, Total",
+    "value": 164.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 200.0,
+    "flag": ""
+   },
+   {
+    "test_id": "triglycerides",
+    "printed_name": "Serum Triglycerides",
+    "value": 117.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 150.0,
+    "flag": ""
+   },
+   {
+    "test_id": "hdl",
+    "printed_name": "HDL Cholesterol - Direct",
+    "value": 107.0,
+    "unit": "mg/dL",
+    "ref_low": 50.0,
+    "ref_high": null,
+    "flag": ""
+   },
+   {
+    "test_id": "ldl",
+    "printed_name": "LDL Cholesterol (Calculated)",
+    "value": 110.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 100.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "vldl",
+    "printed_name": "VLDL (Calculated)",
+    "value": 26.0,
+    "unit": "mg/dL",
+    "ref_low": 5.0,
+    "ref_high": 40.0,
+    "flag": ""
+   },
+   {
+    "test_id": "non_hdl",
+    "printed_name": "Non HDL Cholesterol",
+    "value": 98.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 129.0,
+    "flag": ""
+   },
+   {
+    "test_id": "chol_hdl_ratio",
+    "printed_name": "Total Cholesterol / HDL Ratio",
+    "value": 6.0,
+    "unit": "",
+    "ref_low": null,
+    "ref_high": 5.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "glucose_fasting",
+    "printed_name": "Fasting Plasma Glucose",
+    "value": 95.0,
+    "unit": "mg/dL",
+    "ref_low": 70.0,
+    "ref_high": 99.0,
+    "flag": ""
+   },
+   {
+    "test_id": "glucose_pp",
+    "printed_name": "Post Prandial Blood Sugar",
+    "value": 132.0,
+    "unit": "mg/dL",
+    "ref_low": 70.0,
+    "ref_high": 139.0,
+    "flag": ""
+   },
+   {
+    "test_id": "hba1c",
+    "printed_name": "Glycated Hemoglobin (HbA1c)",
+    "value": 4.8,
+    "unit": "%",
+    "ref_low": 4.0,
+    "ref_high": 5.6,
+    "flag": ""
+   },
+   {
+    "test_id": "t3_total",
+    "printed_name": "Triiodothyronine (T3)",
+    "value": 302.0,
+    "unit": "ng/dL",
+    "ref_low": 80.0,
+    "ref_high": 200.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "t4_total",
+    "printed_name": "Thyroxine (T4)",
+    "value": 3.6,
+    "unit": "\u00b5g/dL",
+    "ref_low": 5.1,
+    "ref_high": 14.1,
+    "flag": "L"
+   },
+   {
+    "test_id": "tsh",
+    "printed_name": "TSH - Ultrasensitive",
+    "value": 7.09,
+    "unit": "\u00b5IU/mL",
+    "ref_low": 0.4,
+    "ref_high": 4.5,
+    "flag": "H"
+   },
+   {
+    "test_id": "vitamin_d",
+    "printed_name": "25-OH Vitamin D Total",
+    "value": 82.6,
+    "unit": "ng/mL",
+    "ref_low": 30.0,
+    "ref_high": 100.1,
+    "flag": ""
+   },
+   {
+    "test_id": "vitamin_b12",
+    "printed_name": "Vitamin B12 (Cyanocobalamin)",
+    "value": 148.0,
+    "unit": "pg/mL",
+    "ref_low": 200.0,
+    "ref_high": 901.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "iron",
+    "printed_name": "Iron",
+    "value": 138.0,
+    "unit": "\u00b5g/dL",
+    "ref_low": 50.0,
+    "ref_high": 170.0,
+    "flag": ""
+   },
+   {
+    "test_id": "ferritin",
+    "printed_name": "Serum Ferritin",
+    "value": 136.0,
+    "unit": "ng/mL",
+    "ref_low": 15.0,
+    "ref_high": 150.0,
+    "flag": ""
+   },
+   {
+    "test_id": "tibc",
+    "printed_name": "Total Iron Binding Capacity",
+    "value": 374.0,
+    "unit": "\u00b5g/dL",
+    "ref_low": 250.0,
+    "ref_high": 450.0,
+    "flag": ""
+   },
+   {
+    "test_id": "transferrin_saturation",
+    "printed_name": "% Transferrin Saturation",
+    "value": 34.0,
+    "unit": "%",
+    "ref_low": 20.0,
+    "ref_high": 50.0,
+    "flag": ""
+   },
+   {
+    "test_id": "crp",
+    "printed_name": "C-Reactive Protein (CRP)",
+    "value": 1.4,
+    "unit": "mg/L",
+    "ref_low": 0.0,
+    "ref_high": 5.0,
+    "flag": ""
+   }
+  ]
+ },
+ "synth_023.pdf": {
+  "meta": {
+   "id": "synth_023",
+   "layout": "lipid_bands",
+   "sex": "male",
+   "age": 78,
+   "date": "2026-03-11"
+  },
+  "results": [
+   {
+    "test_id": "total_cholesterol",
+    "printed_name": "Cholesterol, Total",
+    "value": 129.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 200.0,
+    "flag": ""
+   },
+   {
+    "test_id": "triglycerides",
+    "printed_name": "Serum Triglycerides",
+    "value": 110.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 150.0,
+    "flag": ""
+   },
+   {
+    "test_id": "hdl",
+    "printed_name": "HDL Cholesterol - Direct",
+    "value": 58.0,
+    "unit": "mg/dL",
+    "ref_low": 40.0,
+    "ref_high": null,
+    "flag": ""
+   },
+   {
+    "test_id": "ldl",
+    "printed_name": "LDL Cholesterol (Calculated)",
+    "value": 59.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 100.0,
+    "flag": ""
+   },
+   {
+    "test_id": "vldl",
+    "printed_name": "VLDL (Calculated)",
+    "value": 4.0,
+    "unit": "mg/dL",
+    "ref_low": 5.0,
+    "ref_high": 39.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "non_hdl",
+    "printed_name": "Non HDL Cholesterol",
+    "value": 98.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 125.0,
+    "flag": ""
+   },
+   {
+    "test_id": "chol_hdl_ratio",
+    "printed_name": "Total Cholesterol / HDL Ratio",
+    "value": 2.9,
+    "unit": "",
+    "ref_low": null,
+    "ref_high": 4.8,
+    "flag": ""
+   },
+   {
+    "test_id": "bilirubin_total",
+    "printed_name": "Serum Bilirubin Total",
+    "value": 0.96,
+    "unit": "mg/dL",
+    "ref_low": 0.29,
+    "ref_high": 1.16,
+    "flag": ""
+   },
+   {
+    "test_id": "bilirubin_direct",
+    "printed_name": "Bilirubin - Direct",
+    "value": 0.44,
+    "unit": "mg/dL",
+    "ref_low": 0.0,
+    "ref_high": 0.29,
+    "flag": "H"
+   },
+   {
+    "test_id": "bilirubin_indirect",
+    "printed_name": "Bilirubin - Indirect",
+    "value": 0.63,
+    "unit": "mg/dL",
+    "ref_low": 0.1,
+    "ref_high": 0.97,
+    "flag": ""
+   },
+   {
+    "test_id": "ast",
+    "printed_name": "Aspartate Aminotransferase (AST)",
+    "value": 44.0,
+    "unit": "U/L",
+    "ref_low": 0.0,
+    "ref_high": 48.0,
+    "flag": ""
+   },
+   {
+    "test_id": "alt",
+    "printed_name": "Alanine Aminotransferase (ALT)",
+    "value": 0.0,
+    "unit": "U/L",
+    "ref_low": 0.0,
+    "ref_high": 48.0,
+    "flag": ""
+   },
+   {
+    "test_id": "alp",
+    "printed_name": "Alkaline Phosphatase (ALP)",
+    "value": 85.0,
+    "unit": "U/L",
+    "ref_low": 29.0,
+    "ref_high": 116.0,
+    "flag": ""
+   },
+   {
+    "test_id": "ggt",
+    "printed_name": "Gamma Glutamyl Transferase",
+    "value": 84.0,
+    "unit": "U/L",
+    "ref_low": 0.0,
+    "ref_high": 53.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "total_protein",
+    "printed_name": "Serum Total Protein",
+    "value": 8.7,
+    "unit": "g/dL",
+    "ref_low": 6.2,
+    "ref_high": 8.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "albumin",
+    "printed_name": "Serum Albumin",
+    "value": 4.6,
+    "unit": "g/dL",
+    "ref_low": 3.4,
+    "ref_high": 5.0,
+    "flag": ""
+   },
+   {
+    "test_id": "globulin",
+    "printed_name": "Globulin",
+    "value": 1.8,
+    "unit": "g/dL",
+    "ref_low": 1.9,
+    "ref_high": 3.4,
+    "flag": "L"
+   },
+   {
+    "test_id": "ag_ratio",
+    "printed_name": "Albumin/Globulin Ratio",
+    "value": 1.84,
+    "unit": "",
+    "ref_low": 0.97,
+    "ref_high": 2.03,
+    "flag": ""
+   },
+   {
+    "test_id": "hemoglobin",
+    "printed_name": "Haemoglobin (Hb)",
+    "value": 15.2,
+    "unit": "g/dL",
+    "ref_low": 12.6,
+    "ref_high": 16.4,
+    "flag": ""
+   },
+   {
+    "test_id": "rbc_count",
+    "printed_name": "Total RBC Count",
+    "value": 5.32,
+    "unit": "10^6/\u00b5L",
+    "ref_low": 4.35,
+    "ref_high": 5.32,
+    "flag": ""
+   },
+   {
+    "test_id": "hematocrit",
+    "printed_name": "Packed Cell Volume (PCV)",
+    "value": 43.0,
+    "unit": "%",
+    "ref_low": 38.7,
+    "ref_high": 48.3,
+    "flag": ""
+   },
+   {
+    "test_id": "mcv",
+    "printed_name": "Mean Corpuscular Volume (MCV)",
+    "value": 111.8,
+    "unit": "fL",
+    "ref_low": 80.2,
+    "ref_high": 97.6,
+    "flag": "H"
+   },
+   {
+    "test_id": "mch",
+    "printed_name": "Mean Corpuscular Hemoglobin (MCH)",
+    "value": 28.1,
+    "unit": "pg",
+    "ref_low": 26.1,
+    "ref_high": 30.9,
+    "flag": ""
+   },
+   {
+    "test_id": "mchc",
+    "printed_name": "Mean Corpuscular Hb Concentration",
+    "value": 33.5,
+    "unit": "g/dL",
+    "ref_low": 30.5,
+    "ref_high": 33.4,
+    "flag": "H"
+   },
+   {
+    "test_id": "rdw",
+    "printed_name": "RDW-CV",
+    "value": 12.4,
+    "unit": "%",
+    "ref_low": 11.2,
+    "ref_high": 13.5,
+    "flag": ""
+   },
+   {
+    "test_id": "wbc",
+    "printed_name": "Total Leucocyte Count (TLC)",
+    "value": 6.64,
+    "unit": "10^3/\u00b5L",
+    "ref_low": 3.87,
+    "ref_high": 9.67,
+    "flag": ""
+   },
+   {
+    "test_id": "neutrophils",
+    "printed_name": "Neutrophils",
+    "value": 66.0,
+    "unit": "%",
+    "ref_low": 39.0,
+    "ref_high": 77.0,
+    "flag": ""
+   },
+   {
+    "test_id": "lymphocytes",
+    "printed_name": "Lymphocytes",
+    "value": 48.0,
+    "unit": "%",
+    "ref_low": 19.0,
+    "ref_high": 39.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "monocytes",
+    "printed_name": "Monocytes",
+    "value": 3.0,
+    "unit": "%",
+    "ref_low": 2.0,
+    "ref_high": 10.0,
+    "flag": ""
+   },
+   {
+    "test_id": "eosinophils",
+    "printed_name": "Eosinophils",
+    "value": 1.0,
+    "unit": "%",
+    "ref_low": 1.0,
+    "ref_high": 6.0,
+    "flag": ""
+   },
+   {
+    "test_id": "basophils",
+    "printed_name": "Basophils",
+    "value": 1.0,
+    "unit": "%",
+    "ref_low": 0.0,
+    "ref_high": 2.0,
+    "flag": ""
+   },
+   {
+    "test_id": "platelets",
+    "printed_name": "Platelet Count (PLT)",
+    "value": 118.0,
+    "unit": "10^3/\u00b5L",
+    "ref_low": 145.0,
+    "ref_high": 396.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "esr",
+    "printed_name": "ESR (Westergren)",
+    "value": 3.0,
+    "unit": "mm/hr",
+    "ref_low": 0.0,
+    "ref_high": 15.0,
+    "flag": ""
+   }
+  ]
+ },
+ "synth_024.pdf": {
+  "meta": {
+   "id": "synth_024",
+   "layout": "SI",
+   "sex": "male",
+   "age": 69,
+   "date": "2026-03-26"
+  },
+  "results": [
+   {
+    "test_id": "bilirubin_total",
+    "printed_name": "Bilirubin Total",
+    "value": 14.0,
+    "unit": "\u00b5mol/L",
+    "ref_low": 5.0,
+    "ref_high": 21.0,
+    "flag": ""
+   },
+   {
+    "test_id": "bilirubin_direct",
+    "printed_name": "Bilirubin Direct",
+    "value": 1.0,
+    "unit": "\u00b5mol/L",
+    "ref_low": 0.0,
+    "ref_high": 5.0,
+    "flag": ""
+   },
+   {
+    "test_id": "bilirubin_indirect",
+    "printed_name": "Bilirubin Indirect",
+    "value": 1.0,
+    "unit": "\u00b5mol/L",
+    "ref_low": 2.0,
+    "ref_high": 17.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "ast",
+    "printed_name": "SGOT (AST)",
+    "value": 36.0,
+    "unit": "U/L",
+    "ref_low": 0.0,
+    "ref_high": 50.0,
+    "flag": ""
+   },
+   {
+    "test_id": "alt",
+    "printed_name": "SGPT (ALT)",
+    "value": 0.0,
+    "unit": "U/L",
+    "ref_low": 0.0,
+    "ref_high": 50.0,
+    "flag": ""
+   },
+   {
+    "test_id": "alp",
+    "printed_name": "Alkaline Phosphatase",
+    "value": 66.0,
+    "unit": "U/L",
+    "ref_low": 30.0,
+    "ref_high": 121.0,
+    "flag": ""
+   },
+   {
+    "test_id": "ggt",
+    "printed_name": "GGT",
+    "value": 0.0,
+    "unit": "U/L",
+    "ref_low": 0.0,
+    "ref_high": 55.0,
+    "flag": ""
+   },
+   {
+    "test_id": "total_protein",
+    "printed_name": "Total Protein",
+    "value": 79.0,
+    "unit": "g/L",
+    "ref_low": 64.0,
+    "ref_high": 83.0,
+    "flag": ""
+   },
+   {
+    "test_id": "albumin",
+    "printed_name": "Albumin",
+    "value": 32.0,
+    "unit": "g/L",
+    "ref_low": 35.0,
+    "ref_high": 52.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "globulin",
+    "printed_name": "Globulin",
+    "value": 29.0,
+    "unit": "g/L",
+    "ref_low": 20.0,
+    "ref_high": 35.0,
+    "flag": ""
+   },
+   {
+    "test_id": "ag_ratio",
+    "printed_name": "A/G Ratio",
+    "value": 2.81,
+    "unit": "",
+    "ref_low": 1.0,
+    "ref_high": 2.11,
+    "flag": "H"
+   },
+   {
+    "test_id": "t3_total",
+    "printed_name": "T3 Total",
+    "value": 2.0,
+    "unit": "nmol/L",
+    "ref_low": 1.2,
+    "ref_high": 3.1,
+    "flag": ""
+   },
+   {
+    "test_id": "t4_total",
+    "printed_name": "T4 Total",
+    "value": 43.9,
+    "unit": "nmol/L",
+    "ref_low": 65.9,
+    "ref_high": 182.3,
+    "flag": "L"
+   },
+   {
+    "test_id": "tsh",
+    "printed_name": "TSH",
+    "value": 0.27,
+    "unit": "\u00b5IU/mL",
+    "ref_low": 0.4,
+    "ref_high": 4.52,
+    "flag": "L"
+   }
+  ]
+ },
+ "synth_025.pdf": {
+  "meta": {
+   "id": "synth_025",
+   "layout": "SI",
+   "sex": "female",
+   "age": 74,
+   "date": "2026-10-24"
+  },
+  "results": [
+   {
+    "test_id": "glucose_fasting",
+    "printed_name": "Glucose Fasting",
+    "value": 4.87,
+    "unit": "mmol/L",
+    "ref_low": 3.83,
+    "ref_high": 5.42,
+    "flag": ""
+   },
+   {
+    "test_id": "glucose_pp",
+    "printed_name": "Glucose PP",
+    "value": 4.44,
+    "unit": "mmol/L",
+    "ref_low": 3.83,
+    "ref_high": 7.6,
+    "flag": ""
+   },
+   {
+    "test_id": "hba1c",
+    "printed_name": "HbA1c",
+    "value": 4.2,
+    "unit": "%",
+    "ref_low": 3.9,
+    "ref_high": 5.5,
+    "flag": ""
+   },
+   {
+    "test_id": "bilirubin_total",
+    "printed_name": "Bilirubin Total",
+    "value": 4.0,
+    "unit": "\u00b5mol/L",
+    "ref_low": 5.0,
+    "ref_high": 20.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "bilirubin_direct",
+    "printed_name": "Bilirubin Direct",
+    "value": 4.0,
+    "unit": "\u00b5mol/L",
+    "ref_low": 0.0,
+    "ref_high": 5.0,
+    "flag": ""
+   },
+   {
+    "test_id": "bilirubin_indirect",
+    "printed_name": "Bilirubin Indirect",
+    "value": 3.0,
+    "unit": "\u00b5mol/L",
+    "ref_low": 2.0,
+    "ref_high": 17.0,
+    "flag": ""
+   },
+   {
+    "test_id": "ast",
+    "printed_name": "SGOT (AST)",
+    "value": 20.0,
+    "unit": "U/L",
+    "ref_low": 0.0,
+    "ref_high": 34.0,
+    "flag": ""
+   },
+   {
+    "test_id": "alt",
+    "printed_name": "SGPT (ALT)",
+    "value": 31.0,
+    "unit": "U/L",
+    "ref_low": 0.0,
+    "ref_high": 34.0,
+    "flag": ""
+   },
+   {
+    "test_id": "alp",
+    "printed_name": "Alkaline Phosphatase",
+    "value": 69.0,
+    "unit": "U/L",
+    "ref_low": 30.0,
+    "ref_high": 118.0,
+    "flag": ""
+   },
+   {
+    "test_id": "ggt",
+    "printed_name": "GGT",
+    "value": 0.0,
+    "unit": "U/L",
+    "ref_low": 0.0,
+    "ref_high": 37.0,
+    "flag": ""
+   },
+   {
+    "test_id": "total_protein",
+    "printed_name": "Total Protein",
+    "value": 88.0,
+    "unit": "g/L",
+    "ref_low": 63.0,
+    "ref_high": 82.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "albumin",
+    "printed_name": "Albumin",
+    "value": 32.0,
+    "unit": "g/L",
+    "ref_low": 34.0,
+    "ref_high": 51.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "globulin",
+    "printed_name": "Globulin",
+    "value": 23.0,
+    "unit": "g/L",
+    "ref_low": 20.0,
+    "ref_high": 34.0,
+    "flag": ""
+   },
+   {
+    "test_id": "ag_ratio",
+    "printed_name": "A/G Ratio",
+    "value": 1.19,
+    "unit": "",
+    "ref_low": 0.99,
+    "ref_high": 2.07,
+    "flag": ""
+   },
+   {
+    "test_id": "hemoglobin",
+    "printed_name": "Hemoglobin",
+    "value": 126.0,
+    "unit": "g/L",
+    "ref_low": 118.0,
+    "ref_high": 148.0,
+    "flag": ""
+   },
+   {
+    "test_id": "rbc_count",
+    "printed_name": "RBC Count",
+    "value": 2.76,
+    "unit": "10^6/\u00b5L",
+    "ref_low": 3.74,
+    "ref_high": 4.73,
+    "flag": "L"
+   },
+   {
+    "test_id": "hematocrit",
+    "printed_name": "Hematocrit",
+    "value": 53.0,
+    "unit": "%",
+    "ref_low": 35.5,
+    "ref_high": 45.3,
+    "flag": "H"
+   },
+   {
+    "test_id": "mcv",
+    "printed_name": "MCV",
+    "value": 104.4,
+    "unit": "fL",
+    "ref_low": 81.8,
+    "ref_high": 99.5,
+    "flag": "H"
+   },
+   {
+    "test_id": "mch",
+    "printed_name": "MCH",
+    "value": 30.4,
+    "unit": "pg",
+    "ref_low": 26.6,
+    "ref_high": 31.5,
+    "flag": ""
+   },
+   {
+    "test_id": "mchc",
+    "printed_name": "MCHC",
+    "value": 33.6,
+    "unit": "g/dL",
+    "ref_low": 31.0,
+    "ref_high": 34.0,
+    "flag": ""
+   },
+   {
+    "test_id": "rdw",
+    "printed_name": "RDW",
+    "value": 8.7,
+    "unit": "%",
+    "ref_low": 11.4,
+    "ref_high": 13.8,
+    "flag": "L"
+   },
+   {
+    "test_id": "wbc",
+    "printed_name": "WBC Count",
+    "value": 6.8,
+    "unit": "10^9/L",
+    "ref_low": 3.9,
+    "ref_high": 9.9,
+    "flag": ""
+   },
+   {
+    "test_id": "neutrophils",
+    "printed_name": "Neutrophils",
+    "value": 52.0,
+    "unit": "%",
+    "ref_low": 39.0,
+    "ref_high": 79.0,
+    "flag": ""
+   },
+   {
+    "test_id": "lymphocytes",
+    "printed_name": "Lymphocytes",
+    "value": 33.0,
+    "unit": "%",
+    "ref_low": 20.0,
+    "ref_high": 39.0,
+    "flag": ""
+   },
+   {
+    "test_id": "monocytes",
+    "printed_name": "Monocytes",
+    "value": 2.0,
+    "unit": "%",
+    "ref_low": 2.0,
+    "ref_high": 10.0,
+    "flag": ""
+   },
+   {
+    "test_id": "eosinophils",
+    "printed_name": "Eosinophils",
+    "value": 5.0,
+    "unit": "%",
+    "ref_low": 1.0,
+    "ref_high": 6.0,
+    "flag": ""
+   },
+   {
+    "test_id": "basophils",
+    "printed_name": "Basophils",
+    "value": 0.0,
+    "unit": "%",
+    "ref_low": 0.0,
+    "ref_high": 2.0,
+    "flag": ""
+   },
+   {
+    "test_id": "platelets",
+    "printed_name": "Platelet Count",
+    "value": 210.5,
+    "unit": "10^9/L",
+    "ref_low": 147.8,
+    "ref_high": 404.0,
+    "flag": ""
+   },
+   {
+    "test_id": "esr",
+    "printed_name": "ESR",
+    "value": 10.0,
+    "unit": "mm/hr",
+    "ref_low": 0.0,
+    "ref_high": 20.0,
+    "flag": ""
+   }
+  ]
+ },
+ "synth_026.pdf": {
+  "meta": {
+   "id": "synth_026",
+   "layout": "SI",
+   "sex": "female",
+   "age": 62,
+   "date": "2026-05-28"
+  },
+  "results": [
+   {
+    "test_id": "glucose_fasting",
+    "printed_name": "Glucose Fasting",
+    "value": 4.86,
+    "unit": "mmol/L",
+    "ref_low": 3.84,
+    "ref_high": 5.44,
+    "flag": ""
+   },
+   {
+    "test_id": "glucose_pp",
+    "printed_name": "Glucose PP",
+    "value": 5.45,
+    "unit": "mmol/L",
+    "ref_low": 3.84,
+    "ref_high": 7.63,
+    "flag": ""
+   },
+   {
+    "test_id": "hba1c",
+    "printed_name": "HbA1c",
+    "value": 5.4,
+    "unit": "%",
+    "ref_low": 4.0,
+    "ref_high": 5.5,
+    "flag": ""
+   },
+   {
+    "test_id": "hemoglobin",
+    "printed_name": "Hemoglobin",
+    "value": 137.0,
+    "unit": "g/L",
+    "ref_low": 119.0,
+    "ref_high": 148.0,
+    "flag": ""
+   },
+   {
+    "test_id": "rbc_count",
+    "printed_name": "RBC Count",
+    "value": 5.0,
+    "unit": "10^6/\u00b5L",
+    "ref_low": 3.76,
+    "ref_high": 4.75,
+    "flag": "H"
+   },
+   {
+    "test_id": "hematocrit",
+    "printed_name": "Hematocrit",
+    "value": 42.6,
+    "unit": "%",
+    "ref_low": 35.6,
+    "ref_high": 45.5,
+    "flag": ""
+   },
+   {
+    "test_id": "mcv",
+    "printed_name": "MCV",
+    "value": 89.6,
+    "unit": "fL",
+    "ref_low": 82.1,
+    "ref_high": 99.9,
+    "flag": ""
+   },
+   {
+    "test_id": "mch",
+    "printed_name": "MCH",
+    "value": 31.4,
+    "unit": "pg",
+    "ref_low": 26.7,
+    "ref_high": 31.6,
+    "flag": ""
+   },
+   {
+    "test_id": "mchc",
+    "printed_name": "MCHC",
+    "value": 33.2,
+    "unit": "g/dL",
+    "ref_low": 31.2,
+    "ref_high": 34.1,
+    "flag": ""
+   },
+   {
+    "test_id": "rdw",
+    "printed_name": "RDW",
+    "value": 12.7,
+    "unit": "%",
+    "ref_low": 11.5,
+    "ref_high": 13.8,
+    "flag": ""
+   },
+   {
+    "test_id": "wbc",
+    "printed_name": "WBC Count",
+    "value": 6.4,
+    "unit": "10^9/L",
+    "ref_low": 4.0,
+    "ref_high": 9.9,
+    "flag": ""
+   },
+   {
+    "test_id": "neutrophils",
+    "printed_name": "Neutrophils",
+    "value": 63.0,
+    "unit": "%",
+    "ref_low": 40.0,
+    "ref_high": 79.0,
+    "flag": ""
+   },
+   {
+    "test_id": "lymphocytes",
+    "printed_name": "Lymphocytes",
+    "value": 35.0,
+    "unit": "%",
+    "ref_low": 20.0,
+    "ref_high": 40.0,
+    "flag": ""
+   },
+   {
+    "test_id": "monocytes",
+    "printed_name": "Monocytes",
+    "value": 11.0,
+    "unit": "%",
+    "ref_low": 2.0,
+    "ref_high": 10.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "eosinophils",
+    "printed_name": "Eosinophils",
+    "value": 8.0,
+    "unit": "%",
+    "ref_low": 1.0,
+    "ref_high": 6.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "basophils",
+    "printed_name": "Basophils",
+    "value": 2.0,
+    "unit": "%",
+    "ref_low": 0.0,
+    "ref_high": 2.0,
+    "flag": ""
+   },
+   {
+    "test_id": "platelets",
+    "printed_name": "Platelet Count",
+    "value": 184.8,
+    "unit": "10^9/L",
+    "ref_low": 148.4,
+    "ref_high": 405.5,
+    "flag": ""
+   },
+   {
+    "test_id": "esr",
+    "printed_name": "ESR",
+    "value": 15.0,
+    "unit": "mm/hr",
+    "ref_low": 0.0,
+    "ref_high": 20.0,
+    "flag": ""
+   }
+  ]
+ },
+ "synth_027.pdf": {
+  "meta": {
+   "id": "synth_027",
+   "layout": "SI",
+   "sex": "female",
+   "age": 41,
+   "date": "2026-04-24"
+  },
+  "results": [
+   {
+    "test_id": "hemoglobin",
+    "printed_name": "Hemoglobin",
+    "value": 171.0,
+    "unit": "g/L",
+    "ref_low": 123.0,
+    "ref_high": 154.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "rbc_count",
+    "printed_name": "RBC Count",
+    "value": 4.09,
+    "unit": "10^6/\u00b5L",
+    "ref_low": 3.89,
+    "ref_high": 4.91,
+    "flag": ""
+   },
+   {
+    "test_id": "hematocrit",
+    "printed_name": "Hematocrit",
+    "value": 42.4,
+    "unit": "%",
+    "ref_low": 36.9,
+    "ref_high": 47.1,
+    "flag": ""
+   },
+   {
+    "test_id": "mcv",
+    "printed_name": "MCV",
+    "value": 87.8,
+    "unit": "fL",
+    "ref_low": 85.0,
+    "ref_high": 103.4,
+    "flag": ""
+   },
+   {
+    "test_id": "mch",
+    "printed_name": "MCH",
+    "value": 35.6,
+    "unit": "pg",
+    "ref_low": 27.6,
+    "ref_high": 32.8,
+    "flag": "H"
+   },
+   {
+    "test_id": "mchc",
+    "printed_name": "MCHC",
+    "value": 32.9,
+    "unit": "g/dL",
+    "ref_low": 32.2,
+    "ref_high": 35.3,
+    "flag": ""
+   },
+   {
+    "test_id": "rdw",
+    "printed_name": "RDW",
+    "value": 8.1,
+    "unit": "%",
+    "ref_low": 11.9,
+    "ref_high": 14.3,
+    "flag": "L"
+   },
+   {
+    "test_id": "wbc",
+    "printed_name": "WBC Count",
+    "value": 5.7,
+    "unit": "10^9/L",
+    "ref_low": 4.1,
+    "ref_high": 10.2,
+    "flag": ""
+   },
+   {
+    "test_id": "neutrophils",
+    "printed_name": "Neutrophils",
+    "value": 73.0,
+    "unit": "%",
+    "ref_low": 41.0,
+    "ref_high": 82.0,
+    "flag": ""
+   },
+   {
+    "test_id": "lymphocytes",
+    "printed_name": "Lymphocytes",
+    "value": 30.0,
+    "unit": "%",
+    "ref_low": 20.0,
+    "ref_high": 41.0,
+    "flag": ""
+   },
+   {
+    "test_id": "monocytes",
+    "printed_name": "Monocytes",
+    "value": 7.0,
+    "unit": "%",
+    "ref_low": 2.0,
+    "ref_high": 10.0,
+    "flag": ""
+   },
+   {
+    "test_id": "eosinophils",
+    "printed_name": "Eosinophils",
+    "value": 7.0,
+    "unit": "%",
+    "ref_low": 1.0,
+    "ref_high": 6.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "basophils",
+    "printed_name": "Basophils",
+    "value": 3.0,
+    "unit": "%",
+    "ref_low": 0.0,
+    "ref_high": 2.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "platelets",
+    "printed_name": "Platelet Count",
+    "value": 293.4,
+    "unit": "10^9/L",
+    "ref_low": 153.6,
+    "ref_high": 419.8,
+    "flag": ""
+   },
+   {
+    "test_id": "esr",
+    "printed_name": "ESR",
+    "value": 10.0,
+    "unit": "mm/hr",
+    "ref_low": 0.0,
+    "ref_high": 20.0,
+    "flag": ""
+   },
+   {
+    "test_id": "urea",
+    "printed_name": "Urea",
+    "value": 4.49,
+    "unit": "mmol/L",
+    "ref_low": 2.56,
+    "ref_high": 7.67,
+    "flag": ""
+   },
+   {
+    "test_id": "bun",
+    "printed_name": "BUN",
+    "value": 5.2,
+    "unit": "mg/dL",
+    "ref_low": 7.2,
+    "ref_high": 20.5,
+    "flag": "L"
+   },
+   {
+    "test_id": "creatinine",
+    "printed_name": "Creatinine",
+    "value": 63.0,
+    "unit": "\u00b5mol/L",
+    "ref_low": 54.0,
+    "ref_high": 100.0,
+    "flag": ""
+   },
+   {
+    "test_id": "uric_acid",
+    "printed_name": "Uric Acid",
+    "value": 231.0,
+    "unit": "\u00b5mol/L",
+    "ref_low": 158.0,
+    "ref_high": 365.0,
+    "flag": ""
+   },
+   {
+    "test_id": "sodium",
+    "printed_name": "Sodium",
+    "value": 136.0,
+    "unit": "mmol/L",
+    "ref_low": 138.0,
+    "ref_high": 148.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "potassium",
+    "printed_name": "Potassium",
+    "value": 2.3,
+    "unit": "mmol/L",
+    "ref_low": 3.6,
+    "ref_high": 5.2,
+    "flag": "L"
+   },
+   {
+    "test_id": "chloride",
+    "printed_name": "Chloride",
+    "value": 102.0,
+    "unit": "mmol/L",
+    "ref_low": 100.0,
+    "ref_high": 110.0,
+    "flag": ""
+   },
+   {
+    "test_id": "calcium",
+    "printed_name": "Calcium",
+    "value": 2.28,
+    "unit": "mmol/L",
+    "ref_low": 2.17,
+    "ref_high": 2.68,
+    "flag": ""
+   },
+   {
+    "test_id": "egfr",
+    "printed_name": "eGFR",
+    "value": 122.0,
+    "unit": "mL/min/1.73m\u00b2",
+    "ref_low": 92.0,
+    "ref_high": null,
+    "flag": ""
+   },
+   {
+    "test_id": "t3_total",
+    "printed_name": "T3 Total",
+    "value": 2.5,
+    "unit": "nmol/L",
+    "ref_low": 1.3,
+    "ref_high": 3.1,
+    "flag": ""
+   },
+   {
+    "test_id": "t4_total",
+    "printed_name": "T4 Total",
+    "value": 166.5,
+    "unit": "nmol/L",
+    "ref_low": 67.2,
+    "ref_high": 185.8,
+    "flag": ""
+   },
+   {
+    "test_id": "tsh",
+    "printed_name": "TSH",
+    "value": 5.23,
+    "unit": "\u00b5IU/mL",
+    "ref_low": 0.41,
+    "ref_high": 4.61,
+    "flag": "H"
+   },
+   {
+    "test_id": "bilirubin_total",
+    "printed_name": "Bilirubin Total",
+    "value": 25.0,
+    "unit": "\u00b5mol/L",
+    "ref_low": 5.0,
+    "ref_high": 21.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "bilirubin_direct",
+    "printed_name": "Bilirubin Direct",
+    "value": 0.0,
+    "unit": "\u00b5mol/L",
+    "ref_low": 0.0,
+    "ref_high": 5.0,
+    "flag": ""
+   },
+   {
+    "test_id": "bilirubin_indirect",
+    "printed_name": "Bilirubin Indirect",
+    "value": 14.0,
+    "unit": "\u00b5mol/L",
+    "ref_low": 2.0,
+    "ref_high": 18.0,
+    "flag": ""
+   },
+   {
+    "test_id": "ast",
+    "printed_name": "SGOT (AST)",
+    "value": 30.0,
+    "unit": "U/L",
+    "ref_low": 0.0,
+    "ref_high": 36.0,
+    "flag": ""
+   },
+   {
+    "test_id": "alt",
+    "printed_name": "SGPT (ALT)",
+    "value": 5.0,
+    "unit": "U/L",
+    "ref_low": 0.0,
+    "ref_high": 36.0,
+    "flag": ""
+   },
+   {
+    "test_id": "alp",
+    "printed_name": "Alkaline Phosphatase",
+    "value": 68.0,
+    "unit": "U/L",
+    "ref_low": 31.0,
+    "ref_high": 123.0,
+    "flag": ""
+   },
+   {
+    "test_id": "ggt",
+    "printed_name": "GGT",
+    "value": 0.0,
+    "unit": "U/L",
+    "ref_low": 0.0,
+    "ref_high": 39.0,
+    "flag": ""
+   },
+   {
+    "test_id": "total_protein",
+    "printed_name": "Total Protein",
+    "value": 94.0,
+    "unit": "g/L",
+    "ref_low": 66.0,
+    "ref_high": 85.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "albumin",
+    "printed_name": "Albumin",
+    "value": 50.0,
+    "unit": "g/L",
+    "ref_low": 36.0,
+    "ref_high": 53.0,
+    "flag": ""
+   },
+   {
+    "test_id": "globulin",
+    "printed_name": "Globulin",
+    "value": 26.0,
+    "unit": "g/L",
+    "ref_low": 20.0,
+    "ref_high": 36.0,
+    "flag": ""
+   },
+   {
+    "test_id": "ag_ratio",
+    "printed_name": "A/G Ratio",
+    "value": 1.25,
+    "unit": "",
+    "ref_low": 1.02,
+    "ref_high": 2.15,
+    "flag": ""
+   }
+  ]
+ },
+ "synth_028.pdf": {
+  "meta": {
+   "id": "synth_028",
+   "layout": "SI",
+   "sex": "male",
+   "age": 21,
+   "date": "2026-11-07"
+  },
+  "results": [
+   {
+    "test_id": "total_cholesterol",
+    "printed_name": "Total Cholesterol",
+    "value": 2.71,
+    "unit": "mmol/L",
+    "ref_low": null,
+    "ref_high": 5.31,
+    "flag": ""
+   },
+   {
+    "test_id": "triglycerides",
+    "printed_name": "Triglycerides",
+    "value": 1.37,
+    "unit": "mmol/L",
+    "ref_low": null,
+    "ref_high": 1.74,
+    "flag": ""
+   },
+   {
+    "test_id": "hdl",
+    "printed_name": "HDL Cholesterol",
+    "value": 1.77,
+    "unit": "mmol/L",
+    "ref_low": 1.07,
+    "ref_high": null,
+    "flag": ""
+   },
+   {
+    "test_id": "ldl",
+    "printed_name": "LDL Cholesterol",
+    "value": 2.92,
+    "unit": "mmol/L",
+    "ref_low": null,
+    "ref_high": 2.64,
+    "flag": "H"
+   },
+   {
+    "test_id": "vldl",
+    "printed_name": "VLDL Cholesterol",
+    "value": 0.9,
+    "unit": "mmol/L",
+    "ref_low": 0.13,
+    "ref_high": 1.07,
+    "flag": ""
+   },
+   {
+    "test_id": "non_hdl",
+    "printed_name": "Non-HDL Cholesterol",
+    "value": 2.12,
+    "unit": "mmol/L",
+    "ref_low": null,
+    "ref_high": 3.44,
+    "flag": ""
+   },
+   {
+    "test_id": "chol_hdl_ratio",
+    "printed_name": "Chol/HDL Ratio",
+    "value": 4.2,
+    "unit": "",
+    "ref_low": null,
+    "ref_high": 5.2,
+    "flag": ""
+   },
+   {
+    "test_id": "hemoglobin",
+    "printed_name": "Hemoglobin",
+    "value": 108.0,
+    "unit": "g/L",
+    "ref_low": 134.0,
+    "ref_high": 176.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "rbc_count",
+    "printed_name": "RBC Count",
+    "value": 5.74,
+    "unit": "10^6/\u00b5L",
+    "ref_low": 4.65,
+    "ref_high": 5.68,
+    "flag": "H"
+   },
+   {
+    "test_id": "hematocrit",
+    "printed_name": "Hematocrit",
+    "value": 42.3,
+    "unit": "%",
+    "ref_low": 41.3,
+    "ref_high": 51.6,
+    "flag": ""
+   },
+   {
+    "test_id": "mcv",
+    "printed_name": "MCV",
+    "value": 105.6,
+    "unit": "fL",
+    "ref_low": 85.7,
+    "ref_high": 104.3,
+    "flag": "H"
+   },
+   {
+    "test_id": "mch",
+    "printed_name": "MCH",
+    "value": 27.6,
+    "unit": "pg",
+    "ref_low": 27.9,
+    "ref_high": 33.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "mchc",
+    "printed_name": "MCHC",
+    "value": 32.3,
+    "unit": "g/dL",
+    "ref_low": 32.5,
+    "ref_high": 35.6,
+    "flag": "L"
+   },
+   {
+    "test_id": "rdw",
+    "printed_name": "RDW",
+    "value": 7.8,
+    "unit": "%",
+    "ref_low": 12.0,
+    "ref_high": 14.5,
+    "flag": "L"
+   },
+   {
+    "test_id": "wbc",
+    "printed_name": "WBC Count",
+    "value": 15.1,
+    "unit": "10^9/L",
+    "ref_low": 4.1,
+    "ref_high": 10.3,
+    "flag": "H"
+   },
+   {
+    "test_id": "neutrophils",
+    "printed_name": "Neutrophils",
+    "value": 72.0,
+    "unit": "%",
+    "ref_low": 41.0,
+    "ref_high": 83.0,
+    "flag": ""
+   },
+   {
+    "test_id": "lymphocytes",
+    "printed_name": "Lymphocytes",
+    "value": 16.0,
+    "unit": "%",
+    "ref_low": 21.0,
+    "ref_high": 41.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "monocytes",
+    "printed_name": "Monocytes",
+    "value": 1.0,
+    "unit": "%",
+    "ref_low": 2.0,
+    "ref_high": 10.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "eosinophils",
+    "printed_name": "Eosinophils",
+    "value": 4.0,
+    "unit": "%",
+    "ref_low": 1.0,
+    "ref_high": 6.0,
+    "flag": ""
+   },
+   {
+    "test_id": "basophils",
+    "printed_name": "Basophils",
+    "value": 1.0,
+    "unit": "%",
+    "ref_low": 0.0,
+    "ref_high": 2.0,
+    "flag": ""
+   },
+   {
+    "test_id": "platelets",
+    "printed_name": "Platelet Count",
+    "value": 275.3,
+    "unit": "10^9/L",
+    "ref_low": 154.9,
+    "ref_high": 423.3,
+    "flag": ""
+   },
+   {
+    "test_id": "esr",
+    "printed_name": "ESR",
+    "value": 3.0,
+    "unit": "mm/hr",
+    "ref_low": 0.0,
+    "ref_high": 15.0,
+    "flag": ""
+   },
+   {
+    "test_id": "urea",
+    "printed_name": "Urea",
+    "value": 5.21,
+    "unit": "mmol/L",
+    "ref_low": 2.58,
+    "ref_high": 7.74,
+    "flag": ""
+   },
+   {
+    "test_id": "bun",
+    "printed_name": "BUN",
+    "value": 4.8,
+    "unit": "mg/dL",
+    "ref_low": 7.2,
+    "ref_high": 20.6,
+    "flag": "L"
+   },
+   {
+    "test_id": "creatinine",
+    "printed_name": "Creatinine",
+    "value": 139.0,
+    "unit": "\u00b5mol/L",
+    "ref_low": 64.0,
+    "ref_high": 119.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "uric_acid",
+    "printed_name": "Uric Acid",
+    "value": 506.0,
+    "unit": "\u00b5mol/L",
+    "ref_low": 215.0,
+    "ref_high": 442.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "sodium",
+    "printed_name": "Sodium",
+    "value": 139.0,
+    "unit": "mmol/L",
+    "ref_low": 139.0,
+    "ref_high": 150.0,
+    "flag": ""
+   },
+   {
+    "test_id": "potassium",
+    "printed_name": "Potassium",
+    "value": 5.9,
+    "unit": "mmol/L",
+    "ref_low": 3.6,
+    "ref_high": 5.3,
+    "flag": "H"
+   },
+   {
+    "test_id": "chloride",
+    "printed_name": "Chloride",
+    "value": 105.0,
+    "unit": "mmol/L",
+    "ref_low": 101.0,
+    "ref_high": 110.0,
+    "flag": ""
+   },
+   {
+    "test_id": "calcium",
+    "printed_name": "Calcium",
+    "value": 1.39,
+    "unit": "mmol/L",
+    "ref_low": 2.19,
+    "ref_high": 2.7,
+    "flag": "L"
+   },
+   {
+    "test_id": "egfr",
+    "printed_name": "eGFR",
+    "value": 61.0,
+    "unit": "mL/min/1.73m\u00b2",
+    "ref_low": 93.0,
+    "ref_high": null,
+    "flag": "L"
+   }
+  ]
+ },
+ "synth_029.pdf": {
+  "meta": {
+   "id": "synth_029",
+   "layout": "SI",
+   "sex": "female",
+   "age": 72,
+   "date": "2026-11-09"
+  },
+  "results": [
+   {
+    "test_id": "hemoglobin",
+    "printed_name": "Hemoglobin",
+    "value": 129.0,
+    "unit": "g/L",
+    "ref_low": 125.0,
+    "ref_high": 156.0,
+    "flag": ""
+   },
+   {
+    "test_id": "rbc_count",
+    "printed_name": "RBC Count",
+    "value": 5.13,
+    "unit": "10^6/\u00b5L",
+    "ref_low": 3.94,
+    "ref_high": 4.98,
+    "flag": "H"
+   },
+   {
+    "test_id": "hematocrit",
+    "printed_name": "Hematocrit",
+    "value": 40.3,
+    "unit": "%",
+    "ref_low": 37.4,
+    "ref_high": 47.7,
+    "flag": ""
+   },
+   {
+    "test_id": "mcv",
+    "printed_name": "MCV",
+    "value": 114.9,
+    "unit": "fL",
+    "ref_low": 86.1,
+    "ref_high": 104.8,
+    "flag": "H"
+   },
+   {
+    "test_id": "mch",
+    "printed_name": "MCH",
+    "value": 28.1,
+    "unit": "pg",
+    "ref_low": 28.0,
+    "ref_high": 33.2,
+    "flag": ""
+   },
+   {
+    "test_id": "mchc",
+    "printed_name": "MCHC",
+    "value": 32.9,
+    "unit": "g/dL",
+    "ref_low": 32.7,
+    "ref_high": 35.8,
+    "flag": ""
+   },
+   {
+    "test_id": "rdw",
+    "printed_name": "RDW",
+    "value": 12.8,
+    "unit": "%",
+    "ref_low": 12.0,
+    "ref_high": 14.5,
+    "flag": ""
+   },
+   {
+    "test_id": "wbc",
+    "printed_name": "WBC Count",
+    "value": 8.4,
+    "unit": "10^9/L",
+    "ref_low": 4.2,
+    "ref_high": 10.4,
+    "flag": ""
+   },
+   {
+    "test_id": "neutrophils",
+    "printed_name": "Neutrophils",
+    "value": 53.0,
+    "unit": "%",
+    "ref_low": 42.0,
+    "ref_high": 83.0,
+    "flag": ""
+   },
+   {
+    "test_id": "lymphocytes",
+    "printed_name": "Lymphocytes",
+    "value": 23.0,
+    "unit": "%",
+    "ref_low": 21.0,
+    "ref_high": 42.0,
+    "flag": ""
+   },
+   {
+    "test_id": "monocytes",
+    "printed_name": "Monocytes",
+    "value": 5.0,
+    "unit": "%",
+    "ref_low": 2.0,
+    "ref_high": 10.0,
+    "flag": ""
+   },
+   {
+    "test_id": "eosinophils",
+    "printed_name": "Eosinophils",
+    "value": 10.0,
+    "unit": "%",
+    "ref_low": 1.0,
+    "ref_high": 6.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "basophils",
+    "printed_name": "Basophils",
+    "value": 1.0,
+    "unit": "%",
+    "ref_low": 0.0,
+    "ref_high": 2.0,
+    "flag": ""
+   },
+   {
+    "test_id": "platelets",
+    "printed_name": "Platelet Count",
+    "value": 566.1,
+    "unit": "10^9/L",
+    "ref_low": 155.6,
+    "ref_high": 425.4,
+    "flag": "H"
+   },
+   {
+    "test_id": "esr",
+    "printed_name": "ESR",
+    "value": 16.0,
+    "unit": "mm/hr",
+    "ref_low": 0.0,
+    "ref_high": 21.0,
+    "flag": ""
+   },
+   {
+    "test_id": "total_cholesterol",
+    "printed_name": "Total Cholesterol",
+    "value": 5.86,
+    "unit": "mmol/L",
+    "ref_low": null,
+    "ref_high": 5.34,
+    "flag": "H"
+   },
+   {
+    "test_id": "triglycerides",
+    "printed_name": "Triglycerides",
+    "value": 1.31,
+    "unit": "mmol/L",
+    "ref_low": null,
+    "ref_high": 1.75,
+    "flag": ""
+   },
+   {
+    "test_id": "hdl",
+    "printed_name": "HDL Cholesterol",
+    "value": 2.72,
+    "unit": "mmol/L",
+    "ref_low": 1.34,
+    "ref_high": null,
+    "flag": ""
+   },
+   {
+    "test_id": "ldl",
+    "printed_name": "LDL Cholesterol",
+    "value": 3.5,
+    "unit": "mmol/L",
+    "ref_low": null,
+    "ref_high": 2.66,
+    "flag": "H"
+   },
+   {
+    "test_id": "vldl",
+    "printed_name": "VLDL Cholesterol",
+    "value": 0.83,
+    "unit": "mmol/L",
+    "ref_low": 0.13,
+    "ref_high": 1.07,
+    "flag": ""
+   },
+   {
+    "test_id": "non_hdl",
+    "printed_name": "Non-HDL Cholesterol",
+    "value": 2.45,
+    "unit": "mmol/L",
+    "ref_low": null,
+    "ref_high": 3.46,
+    "flag": ""
+   },
+   {
+    "test_id": "chol_hdl_ratio",
+    "printed_name": "Chol/HDL Ratio",
+    "value": 3.1,
+    "unit": "",
+    "ref_low": null,
+    "ref_high": 5.2,
+    "flag": ""
+   },
+   {
+    "test_id": "glucose_fasting",
+    "printed_name": "Glucose Fasting",
+    "value": 5.26,
+    "unit": "mmol/L",
+    "ref_low": 4.03,
+    "ref_high": 5.7,
+    "flag": ""
+   },
+   {
+    "test_id": "glucose_pp",
+    "printed_name": "Glucose PP",
+    "value": 3.14,
+    "unit": "mmol/L",
+    "ref_low": 4.03,
+    "ref_high": 8.01,
+    "flag": "L"
+   },
+   {
+    "test_id": "hba1c",
+    "printed_name": "HbA1c",
+    "value": 4.3,
+    "unit": "%",
+    "ref_low": 4.2,
+    "ref_high": 5.8,
+    "flag": ""
+   }
+  ]
+ },
+ "synth_000_scan.pdf": {
+  "meta": {
+   "id": "synth_000_scan",
+   "layout": "L1+scan",
+   "sex": "female",
+   "age": 28,
+   "date": "2026-11-03"
+  },
+  "results": [
+   {
+    "test_id": "t3_total",
+    "printed_name": "T3 Total",
+    "value": 61.0,
+    "unit": "ng/dL",
+    "ref_low": 82.0,
+    "ref_high": 205.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "t4_total",
+    "printed_name": "T4 Total",
+    "value": 7.5,
+    "unit": "\u00b5g/dL",
+    "ref_low": 5.2,
+    "ref_high": 14.5,
+    "flag": ""
+   },
+   {
+    "test_id": "tsh",
+    "printed_name": "TSH",
+    "value": 0.32,
+    "unit": "\u00b5IU/mL",
+    "ref_low": 0.41,
+    "ref_high": 4.62,
+    "flag": "L"
+   },
+   {
+    "test_id": "hemoglobin",
+    "printed_name": "Hemoglobin",
+    "value": 16.7,
+    "unit": "g/dL",
+    "ref_low": 12.3,
+    "ref_high": 15.4,
+    "flag": "H"
+   },
+   {
+    "test_id": "rbc_count",
+    "printed_name": "RBC Count",
+    "value": 2.92,
+    "unit": "10^6/\u00b5L",
+    "ref_low": 3.9,
+    "ref_high": 4.92,
+    "flag": "L"
+   },
+   {
+    "test_id": "hematocrit",
+    "printed_name": "Hematocrit",
+    "value": 42.0,
+    "unit": "%",
+    "ref_low": 36.9,
+    "ref_high": 47.2,
+    "flag": ""
+   },
+   {
+    "test_id": "mcv",
+    "printed_name": "MCV",
+    "value": 85.7,
+    "unit": "fL",
+    "ref_low": 85.1,
+    "ref_high": 103.6,
+    "flag": ""
+   },
+   {
+    "test_id": "mch",
+    "printed_name": "MCH",
+    "value": 27.7,
+    "unit": "pg",
+    "ref_low": 27.7,
+    "ref_high": 32.8,
+    "flag": ""
+   },
+   {
+    "test_id": "mchc",
+    "printed_name": "MCHC",
+    "value": 36.2,
+    "unit": "g/dL",
+    "ref_low": 32.3,
+    "ref_high": 35.4,
+    "flag": "H"
+   },
+   {
+    "test_id": "rdw",
+    "printed_name": "RDW",
+    "value": 9.4,
+    "unit": "%",
+    "ref_low": 11.9,
+    "ref_high": 14.4,
+    "flag": "L"
+   },
+   {
+    "test_id": "wbc",
+    "printed_name": "WBC Count",
+    "value": 7.34,
+    "unit": "10^3/\u00b5L",
+    "ref_low": 4.1,
+    "ref_high": 10.26,
+    "flag": ""
+   },
+   {
+    "test_id": "neutrophils",
+    "printed_name": "Neutrophils",
+    "value": 66.0,
+    "unit": "%",
+    "ref_low": 41.0,
+    "ref_high": 82.0,
+    "flag": ""
+   },
+   {
+    "test_id": "lymphocytes",
+    "printed_name": "Lymphocytes",
+    "value": 15.0,
+    "unit": "%",
+    "ref_low": 21.0,
+    "ref_high": 41.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "monocytes",
+    "printed_name": "Monocytes",
+    "value": 12.0,
+    "unit": "%",
+    "ref_low": 2.0,
+    "ref_high": 10.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "eosinophils",
+    "printed_name": "Eosinophils",
+    "value": 4.0,
+    "unit": "%",
+    "ref_low": 1.0,
+    "ref_high": 6.0,
+    "flag": ""
+   },
+   {
+    "test_id": "basophils",
+    "printed_name": "Basophils",
+    "value": 1.0,
+    "unit": "%",
+    "ref_low": 0.0,
+    "ref_high": 2.0,
+    "flag": ""
+   },
+   {
+    "test_id": "platelets",
+    "printed_name": "Platelet Count",
+    "value": 338.0,
+    "unit": "10^3/\u00b5L",
+    "ref_low": 154.0,
+    "ref_high": 421.0,
+    "flag": ""
+   },
+   {
+    "test_id": "esr",
+    "printed_name": "ESR",
+    "value": 17.0,
+    "unit": "mm/hr",
+    "ref_low": 0.0,
+    "ref_high": 21.0,
+    "flag": ""
+   },
+   {
+    "test_id": "vitamin_d",
+    "printed_name": "Vitamin D (25-OH)",
+    "value": 151.4,
+    "unit": "ng/mL",
+    "ref_low": 30.8,
+    "ref_high": 102.6,
+    "flag": "H"
+   },
+   {
+    "test_id": "vitamin_b12",
+    "printed_name": "Vitamin B12",
+    "value": 168.0,
+    "unit": "pg/mL",
+    "ref_low": 205.0,
+    "ref_high": 923.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "iron",
+    "printed_name": "Serum Iron",
+    "value": 95.0,
+    "unit": "\u00b5g/dL",
+    "ref_low": 51.0,
+    "ref_high": 174.0,
+    "flag": ""
+   },
+   {
+    "test_id": "ferritin",
+    "printed_name": "Ferritin",
+    "value": 94.0,
+    "unit": "ng/mL",
+    "ref_low": 15.0,
+    "ref_high": 154.0,
+    "flag": ""
+   },
+   {
+    "test_id": "tibc",
+    "printed_name": "TIBC",
+    "value": 195.0,
+    "unit": "\u00b5g/dL",
+    "ref_low": 256.0,
+    "ref_high": 462.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "transferrin_saturation",
+    "printed_name": "Transferrin Saturation",
+    "value": 62.0,
+    "unit": "%",
+    "ref_low": 21.0,
+    "ref_high": 51.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "crp",
+    "printed_name": "CRP",
+    "value": 2.2,
+    "unit": "mg/L",
+    "ref_low": 0.0,
+    "ref_high": 5.1,
+    "flag": ""
+   }
+  ]
+ },
+ "synth_005_scan.pdf": {
+  "meta": {
+   "id": "synth_005_scan",
+   "layout": "L1+scan",
+   "sex": "male",
+   "age": 19,
+   "date": "2026-06-13"
+  },
+  "results": [
+   {
+    "test_id": "t3_total",
+    "printed_name": "T3 Total",
+    "value": 97.0,
+    "unit": "ng/dL",
+    "ref_low": 82.0,
+    "ref_high": 206.0,
+    "flag": ""
+   },
+   {
+    "test_id": "t4_total",
+    "printed_name": "T4 Total",
+    "value": 8.7,
+    "unit": "\u00b5g/dL",
+    "ref_low": 5.3,
+    "ref_high": 14.5,
+    "flag": ""
+   },
+   {
+    "test_id": "tsh",
+    "printed_name": "TSH",
+    "value": 3.99,
+    "unit": "\u00b5IU/mL",
+    "ref_low": 0.41,
+    "ref_high": 4.64,
+    "flag": ""
+   },
+   {
+    "test_id": "vitamin_d",
+    "printed_name": "Vitamin D (25-OH)",
+    "value": 75.8,
+    "unit": "ng/mL",
+    "ref_low": 30.9,
+    "ref_high": 103.0,
+    "flag": ""
+   },
+   {
+    "test_id": "vitamin_b12",
+    "printed_name": "Vitamin B12",
+    "value": 174.0,
+    "unit": "pg/mL",
+    "ref_low": 206.0,
+    "ref_high": 927.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "iron",
+    "printed_name": "Serum Iron",
+    "value": 192.0,
+    "unit": "\u00b5g/dL",
+    "ref_low": 67.0,
+    "ref_high": 180.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "ferritin",
+    "printed_name": "Ferritin",
+    "value": 164.0,
+    "unit": "ng/mL",
+    "ref_low": 31.0,
+    "ref_high": 412.0,
+    "flag": ""
+   },
+   {
+    "test_id": "tibc",
+    "printed_name": "TIBC",
+    "value": 322.0,
+    "unit": "\u00b5g/dL",
+    "ref_low": 258.0,
+    "ref_high": 464.0,
+    "flag": ""
+   },
+   {
+    "test_id": "transferrin_saturation",
+    "printed_name": "Transferrin Saturation",
+    "value": 14.0,
+    "unit": "%",
+    "ref_low": 21.0,
+    "ref_high": 52.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "crp",
+    "printed_name": "CRP",
+    "value": 6.4,
+    "unit": "mg/L",
+    "ref_low": 0.0,
+    "ref_high": 5.2,
+    "flag": "H"
+   }
+  ]
+ },
+ "synth_010_scan.pdf": {
+  "meta": {
+   "id": "synth_010_scan",
+   "layout": "L2+scan",
+   "sex": "female",
+   "age": 34,
+   "date": "2026-10-07"
+  },
+  "results": [
+   {
+    "test_id": "glucose_fasting",
+    "printed_name": "Fasting Plasma Glucose",
+    "value": 75.0,
+    "unit": "mg/dl",
+    "ref_low": 68.0,
+    "ref_high": 96.0,
+    "flag": ""
+   },
+   {
+    "test_id": "glucose_pp",
+    "printed_name": "Post Prandial Blood Sugar",
+    "value": 116.0,
+    "unit": "mg/dl",
+    "ref_low": 68.0,
+    "ref_high": 135.0,
+    "flag": ""
+   },
+   {
+    "test_id": "hba1c",
+    "printed_name": "Glycated Hemoglobin (HbA1c)",
+    "value": 5.3,
+    "unit": "%",
+    "ref_low": 3.9,
+    "ref_high": 5.4,
+    "flag": ""
+   },
+   {
+    "test_id": "vitamin_d",
+    "printed_name": "25-OH Vitamin D Total",
+    "value": 21.3,
+    "unit": "ng/ml",
+    "ref_low": 29.2,
+    "ref_high": 97.2,
+    "flag": "L"
+   },
+   {
+    "test_id": "vitamin_b12",
+    "printed_name": "Vitamin B12 (Cyanocobalamin)",
+    "value": 177.0,
+    "unit": "pg/ml",
+    "ref_low": 194.0,
+    "ref_high": 875.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "iron",
+    "printed_name": "Iron",
+    "value": 66.0,
+    "unit": "ug/dl",
+    "ref_low": 49.0,
+    "ref_high": 165.0,
+    "flag": ""
+   },
+   {
+    "test_id": "ferritin",
+    "printed_name": "Serum Ferritin",
+    "value": 132.0,
+    "unit": "ng/ml",
+    "ref_low": 15.0,
+    "ref_high": 146.0,
+    "flag": ""
+   },
+   {
+    "test_id": "tibc",
+    "printed_name": "Total Iron Binding Capacity",
+    "value": 355.0,
+    "unit": "ug/dl",
+    "ref_low": 243.0,
+    "ref_high": 437.0,
+    "flag": ""
+   },
+   {
+    "test_id": "transferrin_saturation",
+    "printed_name": "% Transferrin Saturation",
+    "value": 41.0,
+    "unit": "%",
+    "ref_low": 19.0,
+    "ref_high": 49.0,
+    "flag": ""
+   },
+   {
+    "test_id": "crp",
+    "printed_name": "C-Reactive Protein (CRP)",
+    "value": 0.0,
+    "unit": "mg/L",
+    "ref_low": 0.0,
+    "ref_high": 4.9,
+    "flag": ""
+   }
+  ]
+ },
+ "synth_015_scan.pdf": {
+  "meta": {
+   "id": "synth_015_scan",
+   "layout": "L3+scan",
+   "sex": "male",
+   "age": 61,
+   "date": "2026-08-18"
+  },
+  "results": [
+   {
+    "test_id": "hemoglobin",
+    "printed_name": "Hemoglobin",
+    "value": 15.9,
+    "unit": "gm/dl",
+    "ref_low": 13.0,
+    "ref_high": 16.9,
+    "flag": ""
+   },
+   {
+    "test_id": "rbc_count",
+    "printed_name": "RBC Count",
+    "value": 4.85,
+    "unit": "mill/cumm",
+    "ref_low": 4.48,
+    "ref_high": 5.48,
+    "flag": ""
+   },
+   {
+    "test_id": "hematocrit",
+    "printed_name": "Hematocrit",
+    "value": 54.4,
+    "unit": "%",
+    "ref_low": 39.9,
+    "ref_high": 49.8,
+    "flag": "H"
+   },
+   {
+    "test_id": "mcv",
+    "printed_name": "MCV",
+    "value": 92.1,
+    "unit": "fl",
+    "ref_low": 82.7,
+    "ref_high": 100.6,
+    "flag": ""
+   },
+   {
+    "test_id": "mch",
+    "printed_name": "MCH",
+    "value": 32.8,
+    "unit": "pg",
+    "ref_low": 26.9,
+    "ref_high": 31.9,
+    "flag": "H"
+   },
+   {
+    "test_id": "mchc",
+    "printed_name": "MCHC",
+    "value": 32.9,
+    "unit": "gm/dl",
+    "ref_low": 31.4,
+    "ref_high": 34.4,
+    "flag": ""
+   },
+   {
+    "test_id": "rdw",
+    "printed_name": "RDW",
+    "value": 13.0,
+    "unit": "%",
+    "ref_low": 11.6,
+    "ref_high": 14.0,
+    "flag": ""
+   },
+   {
+    "test_id": "wbc",
+    "printed_name": "WBC Count",
+    "value": 8615.0,
+    "unit": "/cumm",
+    "ref_low": 3986.0,
+    "ref_high": 9965.0,
+    "flag": ""
+   },
+   {
+    "test_id": "neutrophils",
+    "printed_name": "Neutrophils",
+    "value": 57.0,
+    "unit": "%",
+    "ref_low": 40.0,
+    "ref_high": 80.0,
+    "flag": ""
+   },
+   {
+    "test_id": "lymphocytes",
+    "printed_name": "Lymphocytes",
+    "value": 16.0,
+    "unit": "%",
+    "ref_low": 20.0,
+    "ref_high": 40.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "monocytes",
+    "printed_name": "Monocytes",
+    "value": 8.0,
+    "unit": "%",
+    "ref_low": 2.0,
+    "ref_high": 10.0,
+    "flag": ""
+   },
+   {
+    "test_id": "eosinophils",
+    "printed_name": "Eosinophils",
+    "value": 4.0,
+    "unit": "%",
+    "ref_low": 1.0,
+    "ref_high": 6.0,
+    "flag": ""
+   },
+   {
+    "test_id": "basophils",
+    "printed_name": "Basophils",
+    "value": 0.0,
+    "unit": "%",
+    "ref_low": 0.0,
+    "ref_high": 2.0,
+    "flag": ""
+   },
+   {
+    "test_id": "platelets",
+    "printed_name": "Platelet Count",
+    "value": 2.41,
+    "unit": "lakhs/cumm",
+    "ref_low": 1.49,
+    "ref_high": 4.09,
+    "flag": ""
+   },
+   {
+    "test_id": "esr",
+    "printed_name": "ESR",
+    "value": 2.0,
+    "unit": "mm/1st hr",
+    "ref_low": 0.0,
+    "ref_high": 15.0,
+    "flag": ""
+   },
+   {
+    "test_id": "bilirubin_total",
+    "printed_name": "Bilirubin Total",
+    "value": 0.95,
+    "unit": "mg/dl",
+    "ref_low": 0.3,
+    "ref_high": 1.2,
+    "flag": ""
+   },
+   {
+    "test_id": "bilirubin_direct",
+    "printed_name": "Bilirubin Direct",
+    "value": 0.01,
+    "unit": "mg/dl",
+    "ref_low": 0.0,
+    "ref_high": 0.3,
+    "flag": ""
+   },
+   {
+    "test_id": "bilirubin_indirect",
+    "printed_name": "Bilirubin Indirect",
+    "value": 0.69,
+    "unit": "mg/dl",
+    "ref_low": 0.1,
+    "ref_high": 1.0,
+    "flag": ""
+   },
+   {
+    "test_id": "ast",
+    "printed_name": "SGOT (AST)",
+    "value": 0.0,
+    "unit": "IU/L",
+    "ref_low": 0.0,
+    "ref_high": 50.0,
+    "flag": ""
+   },
+   {
+    "test_id": "alt",
+    "printed_name": "SGPT (ALT)",
+    "value": 17.0,
+    "unit": "IU/L",
+    "ref_low": 0.0,
+    "ref_high": 50.0,
+    "flag": ""
+   },
+   {
+    "test_id": "alp",
+    "printed_name": "Alkaline Phosphatase",
+    "value": 96.0,
+    "unit": "IU/L",
+    "ref_low": 30.0,
+    "ref_high": 120.0,
+    "flag": ""
+   },
+   {
+    "test_id": "ggt",
+    "printed_name": "GGT",
+    "value": 37.0,
+    "unit": "IU/L",
+    "ref_low": 0.0,
+    "ref_high": 55.0,
+    "flag": ""
+   },
+   {
+    "test_id": "total_protein",
+    "printed_name": "Total Protein",
+    "value": 9.8,
+    "unit": "gm/dl",
+    "ref_low": 6.4,
+    "ref_high": 8.3,
+    "flag": "H"
+   },
+   {
+    "test_id": "albumin",
+    "printed_name": "Albumin",
+    "value": 4.0,
+    "unit": "gm/dl",
+    "ref_low": 3.5,
+    "ref_high": 5.2,
+    "flag": ""
+   },
+   {
+    "test_id": "globulin",
+    "printed_name": "Globulin",
+    "value": 2.9,
+    "unit": "gm/dl",
+    "ref_low": 2.0,
+    "ref_high": 3.5,
+    "flag": ""
+   },
+   {
+    "test_id": "ag_ratio",
+    "printed_name": "A/G Ratio",
+    "value": 1.51,
+    "unit": "Ratio",
+    "ref_low": 1.0,
+    "ref_high": 2.09,
+    "flag": ""
+   },
+   {
+    "test_id": "urea",
+    "printed_name": "Urea",
+    "value": 71.0,
+    "unit": "mg/dl",
+    "ref_low": 15.0,
+    "ref_high": 45.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "bun",
+    "printed_name": "BUN",
+    "value": 14.5,
+    "unit": "mg/dl",
+    "ref_low": 7.0,
+    "ref_high": 19.9,
+    "flag": ""
+   },
+   {
+    "test_id": "creatinine",
+    "printed_name": "Creatinine",
+    "value": 0.87,
+    "unit": "mg/dl",
+    "ref_low": 0.7,
+    "ref_high": 1.3,
+    "flag": ""
+   },
+   {
+    "test_id": "uric_acid",
+    "printed_name": "Uric Acid",
+    "value": 4.5,
+    "unit": "mg/dl",
+    "ref_low": 3.5,
+    "ref_high": 7.2,
+    "flag": ""
+   },
+   {
+    "test_id": "sodium",
+    "printed_name": "Sodium",
+    "value": 141.0,
+    "unit": "mEq/L",
+    "ref_low": 135.0,
+    "ref_high": 144.0,
+    "flag": ""
+   },
+   {
+    "test_id": "potassium",
+    "printed_name": "Potassium",
+    "value": 5.7,
+    "unit": "mEq/L",
+    "ref_low": 3.5,
+    "ref_high": 5.1,
+    "flag": "H"
+   },
+   {
+    "test_id": "chloride",
+    "printed_name": "Chloride",
+    "value": 105.0,
+    "unit": "mEq/L",
+    "ref_low": 98.0,
+    "ref_high": 107.0,
+    "flag": ""
+   },
+   {
+    "test_id": "calcium",
+    "printed_name": "Calcium",
+    "value": 12.0,
+    "unit": "mg/dl",
+    "ref_low": 8.5,
+    "ref_high": 10.5,
+    "flag": "H"
+   },
+   {
+    "test_id": "egfr",
+    "printed_name": "eGFR",
+    "value": 62.0,
+    "unit": "ml/min/1.73m2",
+    "ref_low": 90.0,
+    "ref_high": null,
+    "flag": "L"
+   }
+  ]
+ },
+ "synth_020_scan.pdf": {
+  "meta": {
+   "id": "synth_020_scan",
+   "layout": "lipid_bands+scan",
+   "sex": "female",
+   "age": 52,
+   "date": "2026-01-01"
+  },
+  "results": [
+   {
+    "test_id": "total_cholesterol",
+    "printed_name": "Cholesterol, Total",
+    "value": 115.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 200.0,
+    "flag": ""
+   },
+   {
+    "test_id": "triglycerides",
+    "printed_name": "Serum Triglycerides",
+    "value": 126.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 150.0,
+    "flag": ""
+   },
+   {
+    "test_id": "hdl",
+    "printed_name": "HDL Cholesterol - Direct",
+    "value": 58.0,
+    "unit": "mg/dL",
+    "ref_low": 50.0,
+    "ref_high": null,
+    "flag": ""
+   },
+   {
+    "test_id": "ldl",
+    "printed_name": "LDL Cholesterol (Calculated)",
+    "value": 89.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 100.0,
+    "flag": ""
+   },
+   {
+    "test_id": "vldl",
+    "printed_name": "VLDL (Calculated)",
+    "value": 50.0,
+    "unit": "mg/dL",
+    "ref_low": 5.0,
+    "ref_high": 41.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "non_hdl",
+    "printed_name": "Non HDL Cholesterol",
+    "value": 105.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 131.0,
+    "flag": ""
+   },
+   {
+    "test_id": "chol_hdl_ratio",
+    "printed_name": "Total Cholesterol / HDL Ratio",
+    "value": 2.9,
+    "unit": "",
+    "ref_low": null,
+    "ref_high": 5.1,
+    "flag": ""
+   },
+   {
+    "test_id": "bilirubin_total",
+    "printed_name": "Serum Bilirubin Total",
+    "value": 1.5,
+    "unit": "mg/dL",
+    "ref_low": 0.3,
+    "ref_high": 1.22,
+    "flag": "H"
+   },
+   {
+    "test_id": "bilirubin_direct",
+    "printed_name": "Bilirubin - Direct",
+    "value": 0.16,
+    "unit": "mg/dL",
+    "ref_low": 0.0,
+    "ref_high": 0.3,
+    "flag": ""
+   },
+   {
+    "test_id": "bilirubin_indirect",
+    "printed_name": "Bilirubin - Indirect",
+    "value": 1.36,
+    "unit": "mg/dL",
+    "ref_low": 0.1,
+    "ref_high": 1.01,
+    "flag": "H"
+   },
+   {
+    "test_id": "ast",
+    "printed_name": "Aspartate Aminotransferase (AST)",
+    "value": 66.0,
+    "unit": "U/L",
+    "ref_low": 0.0,
+    "ref_high": 35.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "alt",
+    "printed_name": "Alanine Aminotransferase (ALT)",
+    "value": 6.0,
+    "unit": "U/L",
+    "ref_low": 0.0,
+    "ref_high": 35.0,
+    "flag": ""
+   },
+   {
+    "test_id": "alp",
+    "printed_name": "Alkaline Phosphatase (ALP)",
+    "value": 46.0,
+    "unit": "U/L",
+    "ref_low": 30.0,
+    "ref_high": 122.0,
+    "flag": ""
+   },
+   {
+    "test_id": "ggt",
+    "printed_name": "Gamma Glutamyl Transferase",
+    "value": 34.0,
+    "unit": "U/L",
+    "ref_low": 0.0,
+    "ref_high": 38.0,
+    "flag": ""
+   },
+   {
+    "test_id": "total_protein",
+    "printed_name": "Serum Total Protein",
+    "value": 7.7,
+    "unit": "g/dL",
+    "ref_low": 6.5,
+    "ref_high": 8.4,
+    "flag": ""
+   },
+   {
+    "test_id": "albumin",
+    "printed_name": "Serum Albumin",
+    "value": 3.9,
+    "unit": "g/dL",
+    "ref_low": 3.5,
+    "ref_high": 5.3,
+    "flag": ""
+   },
+   {
+    "test_id": "globulin",
+    "printed_name": "Globulin",
+    "value": 2.3,
+    "unit": "g/dL",
+    "ref_low": 2.0,
+    "ref_high": 3.5,
+    "flag": ""
+   },
+   {
+    "test_id": "ag_ratio",
+    "printed_name": "Albumin/Globulin Ratio",
+    "value": 2.59,
+    "unit": "",
+    "ref_low": 1.01,
+    "ref_high": 2.13,
+    "flag": "H"
+   }
+  ]
+ },
+ "synth_025_scan.pdf": {
+  "meta": {
+   "id": "synth_025_scan",
+   "layout": "SI+scan",
+   "sex": "female",
+   "age": 74,
+   "date": "2026-10-24"
+  },
+  "results": [
+   {
+    "test_id": "glucose_fasting",
+    "printed_name": "Glucose Fasting",
+    "value": 4.87,
+    "unit": "mmol/L",
+    "ref_low": 3.83,
+    "ref_high": 5.42,
+    "flag": ""
+   },
+   {
+    "test_id": "glucose_pp",
+    "printed_name": "Glucose PP",
+    "value": 4.44,
+    "unit": "mmol/L",
+    "ref_low": 3.83,
+    "ref_high": 7.6,
+    "flag": ""
+   },
+   {
+    "test_id": "hba1c",
+    "printed_name": "HbA1c",
+    "value": 4.2,
+    "unit": "%",
+    "ref_low": 3.9,
+    "ref_high": 5.5,
+    "flag": ""
+   },
+   {
+    "test_id": "bilirubin_total",
+    "printed_name": "Bilirubin Total",
+    "value": 4.0,
+    "unit": "\u00b5mol/L",
+    "ref_low": 5.0,
+    "ref_high": 20.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "bilirubin_direct",
+    "printed_name": "Bilirubin Direct",
+    "value": 4.0,
+    "unit": "\u00b5mol/L",
+    "ref_low": 0.0,
+    "ref_high": 5.0,
+    "flag": ""
+   },
+   {
+    "test_id": "bilirubin_indirect",
+    "printed_name": "Bilirubin Indirect",
+    "value": 3.0,
+    "unit": "\u00b5mol/L",
+    "ref_low": 2.0,
+    "ref_high": 17.0,
+    "flag": ""
+   },
+   {
+    "test_id": "ast",
+    "printed_name": "SGOT (AST)",
+    "value": 20.0,
+    "unit": "U/L",
+    "ref_low": 0.0,
+    "ref_high": 34.0,
+    "flag": ""
+   },
+   {
+    "test_id": "alt",
+    "printed_name": "SGPT (ALT)",
+    "value": 31.0,
+    "unit": "U/L",
+    "ref_low": 0.0,
+    "ref_high": 34.0,
+    "flag": ""
+   },
+   {
+    "test_id": "alp",
+    "printed_name": "Alkaline Phosphatase",
+    "value": 69.0,
+    "unit": "U/L",
+    "ref_low": 30.0,
+    "ref_high": 118.0,
+    "flag": ""
+   },
+   {
+    "test_id": "ggt",
+    "printed_name": "GGT",
+    "value": 0.0,
+    "unit": "U/L",
+    "ref_low": 0.0,
+    "ref_high": 37.0,
+    "flag": ""
+   },
+   {
+    "test_id": "total_protein",
+    "printed_name": "Total Protein",
+    "value": 88.0,
+    "unit": "g/L",
+    "ref_low": 63.0,
+    "ref_high": 82.0,
+    "flag": "H"
+   },
+   {
+    "test_id": "albumin",
+    "printed_name": "Albumin",
+    "value": 32.0,
+    "unit": "g/L",
+    "ref_low": 34.0,
+    "ref_high": 51.0,
+    "flag": "L"
+   },
+   {
+    "test_id": "globulin",
+    "printed_name": "Globulin",
+    "value": 23.0,
+    "unit": "g/L",
+    "ref_low": 20.0,
+    "ref_high": 34.0,
+    "flag": ""
+   },
+   {
+    "test_id": "ag_ratio",
+    "printed_name": "A/G Ratio",
+    "value": 1.19,
+    "unit": "",
+    "ref_low": 0.99,
+    "ref_high": 2.07,
+    "flag": ""
+   },
+   {
+    "test_id": "hemoglobin",
+    "printed_name": "Hemoglobin",
+    "value": 126.0,
+    "unit": "g/L",
+    "ref_low": 118.0,
+    "ref_high": 148.0,
+    "flag": ""
+   },
+   {
+    "test_id": "rbc_count",
+    "printed_name": "RBC Count",
+    "value": 2.76,
+    "unit": "10^6/\u00b5L",
+    "ref_low": 3.74,
+    "ref_high": 4.73,
+    "flag": "L"
+   },
+   {
+    "test_id": "hematocrit",
+    "printed_name": "Hematocrit",
+    "value": 53.0,
+    "unit": "%",
+    "ref_low": 35.5,
+    "ref_high": 45.3,
+    "flag": "H"
+   },
+   {
+    "test_id": "mcv",
+    "printed_name": "MCV",
+    "value": 104.4,
+    "unit": "fL",
+    "ref_low": 81.8,
+    "ref_high": 99.5,
+    "flag": "H"
+   },
+   {
+    "test_id": "mch",
+    "printed_name": "MCH",
+    "value": 30.4,
+    "unit": "pg",
+    "ref_low": 26.6,
+    "ref_high": 31.5,
+    "flag": ""
+   },
+   {
+    "test_id": "mchc",
+    "printed_name": "MCHC",
+    "value": 33.6,
+    "unit": "g/dL",
+    "ref_low": 31.0,
+    "ref_high": 34.0,
+    "flag": ""
+   },
+   {
+    "test_id": "rdw",
+    "printed_name": "RDW",
+    "value": 8.7,
+    "unit": "%",
+    "ref_low": 11.4,
+    "ref_high": 13.8,
+    "flag": "L"
+   },
+   {
+    "test_id": "wbc",
+    "printed_name": "WBC Count",
+    "value": 6.8,
+    "unit": "10^9/L",
+    "ref_low": 3.9,
+    "ref_high": 9.9,
+    "flag": ""
+   },
+   {
+    "test_id": "neutrophils",
+    "printed_name": "Neutrophils",
+    "value": 52.0,
+    "unit": "%",
+    "ref_low": 39.0,
+    "ref_high": 79.0,
+    "flag": ""
+   },
+   {
+    "test_id": "lymphocytes",
+    "printed_name": "Lymphocytes",
+    "value": 33.0,
+    "unit": "%",
+    "ref_low": 20.0,
+    "ref_high": 39.0,
+    "flag": ""
+   },
+   {
+    "test_id": "monocytes",
+    "printed_name": "Monocytes",
+    "value": 2.0,
+    "unit": "%",
+    "ref_low": 2.0,
+    "ref_high": 10.0,
+    "flag": ""
+   },
+   {
+    "test_id": "eosinophils",
+    "printed_name": "Eosinophils",
+    "value": 5.0,
+    "unit": "%",
+    "ref_low": 1.0,
+    "ref_high": 6.0,
+    "flag": ""
+   },
+   {
+    "test_id": "basophils",
+    "printed_name": "Basophils",
+    "value": 0.0,
+    "unit": "%",
+    "ref_low": 0.0,
+    "ref_high": 2.0,
+    "flag": ""
+   },
+   {
+    "test_id": "platelets",
+    "printed_name": "Platelet Count",
+    "value": 210.5,
+    "unit": "10^9/L",
+    "ref_low": 147.8,
+    "ref_high": 404.0,
+    "flag": ""
+   },
+   {
+    "test_id": "esr",
+    "printed_name": "ESR",
+    "value": 10.0,
+    "unit": "mm/hr",
+    "ref_low": 0.0,
+    "ref_high": 20.0,
+    "flag": ""
+   }
+  ]
+ }
+}
